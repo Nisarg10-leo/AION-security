@@ -1,0 +1,37 @@
+{
+  "loader_version": "d004b-nexus-loader/v1",
+  "scope": "f78a0c274f37dcc589ccaafaea9a1375004241f7a5a396ab559b12201f3749b2",
+  "sequence": 6,
+  "result": {
+    "combined_id": "synthetic:veritas:nexus-combined-main",
+    "guardrail_id": null,
+    "guardrail_status": null,
+    "proof_count": 13,
+    "status": "MITIGATED_UNDER_POLICY"
+  },
+  "expected_counts": {
+    "nodes": 1043,
+    "edges": 2704,
+    "files_sha256": {
+      "nodes.csv": "c8a473ef591645f63c0811a2606564839aa30217d79b612dd69cba0cbd290186",
+      "edges.csv": "b24c8d3223f9a83801490a6f466b09fcbd25f15d49cfef14fcb410dc30343dab",
+      "load.cypher": "a3f81f15f80d548980ce6449c3e1589a5532808dff2991505d951bccb486a227",
+      "scope-manifest.json": "7c2c8fd7511c2ccd9448057679f303db9aa48b00c31f539f29ce4d947ad1a6a3",
+      "ontology-map.json": "176a4ef01b126559aec9eae64f9908b2822397e2a6937df0ce8870610ff1758a"
+    }
+  },
+  "actual_counts": {
+    "nodes": 1043,
+    "edges": 2704
+  },
+  "cross_scope_edges": 0,
+  "neo4j": {
+    "name": "Neo4j Kernel",
+    "versions": [
+      "5.26.35"
+    ],
+    "edition": "community"
+  },
+  "database": "neo4j",
+  "duration_seconds": 2.781
+}

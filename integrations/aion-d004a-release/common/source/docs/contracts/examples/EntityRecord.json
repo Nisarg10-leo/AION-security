@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "entity_id": "synthetic:library:item",
+  "type_id": "https://example.test/aion/library/Book",
+  "label": "Fixture Book"
+}

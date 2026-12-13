@@ -1,0 +1,803 @@
+{
+  "schema_version": "5.0",
+  "base_version": "https://example.test/aion/library/synapse-v1",
+  "base_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+  "snapshot_fingerprint": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+  "through_sequence": 1,
+  "query": {
+    "schema_version": "3.0",
+    "known_at": null,
+    "through_sequence": 1,
+    "valid_at": "2026-01-10T00:00:00Z",
+    "unknown_mode": "exclude",
+    "ontology_version": "https://example.test/aion/library/synapse-v1"
+  },
+  "original_rule_pin": {
+    "rule_set_id": "library:reasoning",
+    "version": "1",
+    "fingerprint": "1d1ffd98fafa6156efa10d5e6fedc87f9f4f64d1647d771e4f406cfcf1605b49"
+  },
+  "assessments": [
+    {
+      "schema_version": "5.0",
+      "gap_id": "gap:316fce321267bf47ee8715032d34e0e847e54bd6cc6f68210c95203c6c68613f",
+      "base_version": "https://example.test/aion/library/synapse-v1",
+      "base_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "snapshot_fingerprint": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+      "observation": {
+        "observation_id": "obs-qualified",
+        "semantic_key": "qualified",
+        "requirement": {
+          "kind": "qualified",
+          "subject_id": "synthetic:library:item",
+          "object": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          },
+          "qualifier": {
+            "kind": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "128"
+          }
+        },
+        "original_term": null,
+        "original_description": "synthetic structured source observation",
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "source_times": {
+          "published_at": "2026-01-12T00:00:00Z",
+          "modified_at": "2026-01-15T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "valid_time": {
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z",
+          "end": "2026-02-01T00:00:00Z"
+        },
+        "validity": null,
+        "evidence_ids": [
+          "synthetic:library:evidence-1",
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported"
+      },
+      "mappings": [],
+      "failed_requirements": [
+        "reviewed typed requirement lacks a matching representation"
+      ],
+      "competency_questions": [
+        "dev-other-qualified"
+      ],
+      "alternatives": [
+        "an unregistered equivalent could exist outside the declared fragment"
+      ],
+      "affected_ids": [
+        "synthetic:library:item",
+        "synthetic:library:site-a"
+      ],
+      "state": "SUPPORTED_SCHEMA_GAP",
+      "next_action": "generate isolated candidates"
+    },
+    {
+      "schema_version": "5.0",
+      "gap_id": "gap:39eb94506620c01f480a99ec947c40f71def778459ea9057f5b2136300152138",
+      "base_version": "https://example.test/aion/library/synapse-v1",
+      "base_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "snapshot_fingerprint": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+      "observation": {
+        "observation_id": "obs-alias",
+        "semantic_key": "alias",
+        "requirement": {
+          "kind": "binary",
+          "subject_id": "synthetic:library:item",
+          "object": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        },
+        "original_term": "https://example.test/aion/library/synonym",
+        "original_description": "synthetic structured source observation",
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "source_times": {
+          "published_at": "2026-01-12T00:00:00Z",
+          "modified_at": "2026-01-15T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "valid_time": {
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z",
+          "end": "2026-02-01T00:00:00Z"
+        },
+        "validity": null,
+        "evidence_ids": [
+          "synthetic:library:evidence-1",
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported"
+      },
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://example.test/aion/library/heldAt"
+        }
+      ],
+      "failed_requirements": [],
+      "competency_questions": [],
+      "alternatives": [],
+      "affected_ids": [
+        "https://example.test/aion/library/synonym",
+        "synthetic:library:item",
+        "synthetic:library:site-a"
+      ],
+      "state": "NO_GAP",
+      "next_action": "reuse the existing representation"
+    }
+  ],
+  "ranked": [
+    {
+      "candidate_id": "candidate:ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+      "proposal": {
+        "operations": [
+          {
+            "op": "add_datatype_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "http://www.w3.org/2001/XMLSchema#integer"
+          },
+          {
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "https://example.test/aion/library/Branch"
+          },
+          {
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "https://example.test/aion/library/ReferenceBook"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+          }
+        ],
+        "mappings": [
+          {
+            "semantic_key": "qualified",
+            "representation": {
+              "kind": "qualified",
+              "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+              "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+              "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+              "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+            }
+          }
+        ]
+      },
+      "candidate_fingerprint": "9e26e93e7fa1766e43707e25053bd2a8bcb6fa9f859b0900c0fe35da89cb0c2f",
+      "candidate_version": "https://example.test/aion/library/plasticity/version/ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+      "gates_failed": [],
+      "observation_ids": [
+        "obs-alias",
+        "obs-qualified"
+      ],
+      "competency_ids": [
+        "dev-other-qualified"
+      ],
+      "reinterpretations": [
+        {
+          "observation": {
+            "observation_id": "obs-qualified",
+            "semantic_key": "qualified",
+            "requirement": {
+              "kind": "qualified",
+              "subject_id": "synthetic:library:item",
+              "object": {
+                "kind": "entity",
+                "entity_id": "synthetic:library:site-a"
+              },
+              "qualifier": {
+                "kind": "literal",
+                "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+                "value": "128"
+              }
+            },
+            "original_term": null,
+            "original_description": "synthetic structured source observation",
+            "source_id": "synthetic:library:notebook-a",
+            "source_record_id": "entry-1",
+            "source_fingerprint": {
+              "snapshot_id": "fixture-snapshot-1",
+              "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+            },
+            "source_times": {
+              "published_at": "2026-01-12T00:00:00Z",
+              "modified_at": "2026-01-15T00:00:00Z",
+              "retrieved_at": "2026-01-21T00:00:00Z"
+            },
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "valid_time": {
+              "kind": "known",
+              "start": "2026-01-01T00:00:00Z",
+              "end": "2026-02-01T00:00:00Z"
+            },
+            "validity": null,
+            "evidence_ids": [
+              "synthetic:library:evidence-1",
+              "synthetic:library:evidence-2"
+            ],
+            "extraction_method": "synthetic.manual",
+            "epistemic_status": "reported"
+          },
+          "representation": {
+            "kind": "qualified",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+          },
+          "entity_ids": [
+            "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35"
+          ],
+          "claim_ids": [
+            "sandbox:933ac6406de09bea4ce3d80bc4381857c7dcc7c83333ce28080469edd1f7d33d",
+            "sandbox:5623331bbd06e1f839319b6a223e4ea112d33169da2ae83b3dc5e1d821a62288",
+            "sandbox:1f6292c1961f38b0b39eb0bcc3f3d11ba04304c4536621d787d12b30c8bc5c48"
+          ],
+          "claims": [
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:933ac6406de09bea4ce3d80bc4381857c7dcc7c83333ce28080469edd1f7d33d",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+                  "object": {
+                    "kind": "entity",
+                    "entity_id": "synthetic:library:item"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:5623331bbd06e1f839319b6a223e4ea112d33169da2ae83b3dc5e1d821a62288",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+                  "object": {
+                    "kind": "entity",
+                    "entity_id": "synthetic:library:site-a"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:1f6292c1961f38b0b39eb0bcc3f3d11ba04304c4536621d787d12b30c8bc5c48",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+                  "object": {
+                    "kind": "literal",
+                    "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+                    "value": "128"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            }
+          ],
+          "entities": [
+            {
+              "record": {
+                "schema_version": "1.0",
+                "entity_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+                "label": null
+              },
+              "additional_types": []
+            }
+          ],
+          "scope": "experimental_only"
+        }
+      ],
+      "preserved_assertions": 5,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "preserved_conclusions": 5,
+      "unexpected_conclusions": 0,
+      "lost_conclusions": 0,
+      "proof_graph_preserved": true,
+      "added_definitions": [
+        "class https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+        "predicate https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+        "predicate https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+        "predicate https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403"
+      ],
+      "added_classes": 1,
+      "added_properties": 3,
+      "provenance_preserved": 1,
+      "candidate_rule_pin": {
+        "rule_set_id": "library:reasoning",
+        "version": "1",
+        "fingerprint": "364ba195f1951125919ddd290305575ab1df5f6d15c02d779e67077f73b07c3a"
+      },
+      "supplemental_rule_ids": [],
+      "supplemental_pin": null,
+      "supplemental_new_conclusions": 0,
+      "supplemental_status": "NOT_REQUESTED"
+    },
+    {
+      "candidate_id": "candidate:a1d5b410d4aab2e87be68bf665c8c263c45e019302d8a89519ed3c85da629ee5",
+      "proposal": {
+        "operations": [
+          {
+            "op": "add_constraint",
+            "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "minimum": 1,
+            "maximum": 1
+          },
+          {
+            "op": "add_constraint",
+            "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+            "minimum": 1,
+            "maximum": 1
+          },
+          {
+            "op": "add_constraint",
+            "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "minimum": 1,
+            "maximum": 1
+          },
+          {
+            "op": "add_datatype_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "http://www.w3.org/2001/XMLSchema#integer"
+          },
+          {
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "https://example.test/aion/library/Branch"
+          },
+          {
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "range": "https://example.test/aion/library/ReferenceBook"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+          }
+        ],
+        "mappings": [
+          {
+            "semantic_key": "qualified",
+            "representation": {
+              "kind": "qualified",
+              "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+              "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+              "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+              "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+            }
+          }
+        ]
+      },
+      "candidate_fingerprint": "627daa60870431856e738fd1bebe783de03c4f8bcc4165cb045dc84130f7e621",
+      "candidate_version": "https://example.test/aion/library/plasticity/version/a1d5b410d4aab2e87be68bf665c8c263c45e019302d8a89519ed3c85da629ee5",
+      "gates_failed": [],
+      "observation_ids": [
+        "obs-alias",
+        "obs-qualified"
+      ],
+      "competency_ids": [
+        "dev-other-qualified"
+      ],
+      "reinterpretations": [
+        {
+          "observation": {
+            "observation_id": "obs-qualified",
+            "semantic_key": "qualified",
+            "requirement": {
+              "kind": "qualified",
+              "subject_id": "synthetic:library:item",
+              "object": {
+                "kind": "entity",
+                "entity_id": "synthetic:library:site-a"
+              },
+              "qualifier": {
+                "kind": "literal",
+                "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+                "value": "128"
+              }
+            },
+            "original_term": null,
+            "original_description": "synthetic structured source observation",
+            "source_id": "synthetic:library:notebook-a",
+            "source_record_id": "entry-1",
+            "source_fingerprint": {
+              "snapshot_id": "fixture-snapshot-1",
+              "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+            },
+            "source_times": {
+              "published_at": "2026-01-12T00:00:00Z",
+              "modified_at": "2026-01-15T00:00:00Z",
+              "retrieved_at": "2026-01-21T00:00:00Z"
+            },
+            "recorded_at": "2026-01-06T12:00:00Z",
+            "valid_time": {
+              "kind": "known",
+              "start": "2026-01-01T00:00:00Z",
+              "end": "2026-02-01T00:00:00Z"
+            },
+            "validity": null,
+            "evidence_ids": [
+              "synthetic:library:evidence-1",
+              "synthetic:library:evidence-2"
+            ],
+            "extraction_method": "synthetic.manual",
+            "epistemic_status": "reported"
+          },
+          "representation": {
+            "kind": "qualified",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+          },
+          "entity_ids": [
+            "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35"
+          ],
+          "claim_ids": [
+            "sandbox:933ac6406de09bea4ce3d80bc4381857c7dcc7c83333ce28080469edd1f7d33d",
+            "sandbox:5623331bbd06e1f839319b6a223e4ea112d33169da2ae83b3dc5e1d821a62288",
+            "sandbox:1f6292c1961f38b0b39eb0bcc3f3d11ba04304c4536621d787d12b30c8bc5c48"
+          ],
+          "claims": [
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:933ac6406de09bea4ce3d80bc4381857c7dcc7c83333ce28080469edd1f7d33d",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+                  "object": {
+                    "kind": "entity",
+                    "entity_id": "synthetic:library:item"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/a1d5b410d4aab2e87be68bf665c8c263c45e019302d8a89519ed3c85da629ee5",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:5623331bbd06e1f839319b6a223e4ea112d33169da2ae83b3dc5e1d821a62288",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+                  "object": {
+                    "kind": "entity",
+                    "entity_id": "synthetic:library:site-a"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/a1d5b410d4aab2e87be68bf665c8c263c45e019302d8a89519ed3c85da629ee5",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "record": {
+                  "schema_version": "1.0",
+                  "claim_id": "sandbox:1f6292c1961f38b0b39eb0bcc3f3d11ba04304c4536621d787d12b30c8bc5c48",
+                  "subject_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                  "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+                  "object": {
+                    "kind": "literal",
+                    "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+                    "value": "128"
+                  },
+                  "source_id": "synthetic:library:notebook-a",
+                  "source_record_id": "entry-1",
+                  "source_fingerprint": {
+                    "snapshot_id": "fixture-snapshot-1",
+                    "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+                  },
+                  "evidence_ids": [
+                    "synthetic:library:evidence-1",
+                    "synthetic:library:evidence-2"
+                  ],
+                  "extraction_method": "synthetic.manual",
+                  "epistemic_status": "reported",
+                  "valid_time": {
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z",
+                    "end": "2026-02-01T00:00:00Z"
+                  },
+                  "transaction_time": {
+                    "recorded_at": "2026-01-06T12:00:00Z",
+                    "superseded_at": null
+                  },
+                  "ontology_version": "https://example.test/aion/library/plasticity/version/a1d5b410d4aab2e87be68bf665c8c263c45e019302d8a89519ed3c85da629ee5",
+                  "derivation_ids": [],
+                  "contradiction_ids": []
+                },
+                "metadata": {
+                  "experimental_observation_id": "obs-qualified"
+                }
+              },
+              "source_times": {
+                "published_at": "2026-01-12T00:00:00Z",
+                "modified_at": "2026-01-15T00:00:00Z",
+                "retrieved_at": "2026-01-21T00:00:00Z"
+              },
+              "validity": null
+            }
+          ],
+          "entities": [
+            {
+              "record": {
+                "schema_version": "1.0",
+                "entity_id": "sandbox:2eddbc558859492ddd61a7d2288a192d02dc245036cd7bb46e72a66934befe35",
+                "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+                "label": null
+              },
+              "additional_types": []
+            }
+          ],
+          "scope": "experimental_only"
+        }
+      ],
+      "preserved_assertions": 5,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "preserved_conclusions": 5,
+      "unexpected_conclusions": 0,
+      "lost_conclusions": 0,
+      "proof_graph_preserved": true,
+      "added_definitions": [
+        "cardinality https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25 https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+        "cardinality https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25 https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+        "cardinality https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25 https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+        "class https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+        "predicate https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+        "predicate https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+        "predicate https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403"
+      ],
+      "added_classes": 1,
+      "added_properties": 3,
+      "provenance_preserved": 1,
+      "candidate_rule_pin": {
+        "rule_set_id": "library:reasoning",
+        "version": "1",
+        "fingerprint": "f38eec9066c1c488a966f6b2b5fa592b7a2a6e2ccd4660d66bf4c717f8fe1cca"
+      },
+      "supplemental_rule_ids": [],
+      "supplemental_pin": null,
+      "supplemental_new_conclusions": 0,
+      "supplemental_status": "NOT_REQUESTED"
+    },
+    {
+      "candidate_id": "NO_CHANGE",
+      "proposal": {
+        "operations": [],
+        "mappings": []
+      },
+      "candidate_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "candidate_version": "https://example.test/aion/library/synapse-v1",
+      "gates_failed": [],
+      "observation_ids": [
+        "obs-alias"
+      ],
+      "competency_ids": [],
+      "reinterpretations": [],
+      "preserved_assertions": 5,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "preserved_conclusions": 5,
+      "unexpected_conclusions": 0,
+      "lost_conclusions": 0,
+      "proof_graph_preserved": true,
+      "added_definitions": [],
+      "added_classes": 0,
+      "added_properties": 0,
+      "provenance_preserved": 0,
+      "candidate_rule_pin": {
+        "rule_set_id": "library:reasoning",
+        "version": "1",
+        "fingerprint": "1d1ffd98fafa6156efa10d5e6fedc87f9f4f64d1647d771e4f406cfcf1605b49"
+      },
+      "supplemental_rule_ids": [],
+      "supplemental_pin": null,
+      "supplemental_new_conclusions": 0,
+      "supplemental_status": "NOT_REQUESTED"
+    }
+  ],
+  "recommendation": "candidate:ead763b41ea2774c7e904d07cacfe4ce07fe71f3fecce537cdcc7861e6eb5711",
+  "isolated": true,
+  "incomplete": false,
+  "redundant_candidates": 0,
+  "unresolved_observations": []
+}

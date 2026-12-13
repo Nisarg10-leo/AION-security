@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "proposals_in_catalog_order": [
+    "synthetic:prevent:remove-checkout-primary",
+    "synthetic:prevent:remove-payments-monitor",
+    "synthetic:prevent:new-checkout-profile",
+    "synthetic:prevent:report-label"
+  ],
+  "expectations": {
+    "initial": ["BLOCK_UNDER_MODELED_POLICY", "BLOCK_UNDER_MODELED_POLICY", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"],
+    "unrelated": ["BLOCK_UNDER_MODELED_POLICY", "BLOCK_UNDER_MODELED_POLICY", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"],
+    "unsupported": ["BLOCK_UNDER_MODELED_POLICY", "BLOCK_UNDER_MODELED_POLICY", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"],
+    "verified": ["PASS_UNDER_MODELED_POLICY", "BLOCK_UNDER_MODELED_POLICY", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"],
+    "withdrawn": ["BLOCK_UNDER_MODELED_POLICY", "BLOCK_UNDER_MODELED_POLICY", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"],
+    "expired": ["REVIEW_REQUIRED", "REVIEW_REQUIRED", "INSUFFICIENT_EVIDENCE", "PASS_UNDER_MODELED_POLICY"]
+  },
+  "expected_checkout_guardrail_lifecycle": ["ACTIVE", "RETIRED", "ACTIVE", "HELD_FOR_REVIEW"]
+}

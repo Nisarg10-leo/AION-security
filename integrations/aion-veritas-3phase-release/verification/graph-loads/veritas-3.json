@@ -1,0 +1,35 @@
+{
+  "load_version": "person3-local-loader/v1",
+  "scope": "01c84c67f6c54a4027005fe7c081abc3683ea31802c75169a4e481a83c856736",
+  "scenario": "veritas",
+  "scope_sequence": 3,
+  "valid_at": "2026-02-15T12:00:00Z",
+  "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+  "rule_pin": {
+    "fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+    "rule_set_id": "cybersecurity:veritas",
+    "version": "1"
+  },
+  "snapshot_fingerprint": "f3fc432cd1bbc9fc73f2ee5a7d82e100464cf6f57a41959a051e8386640fd8eb",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "source_export_sha256": {
+    "nodes.csv": "df66c6602aace52d26942babc91d82e669a4da33580661a57fbeda1847e37503",
+    "edges.csv": "15ed2539f5b796b09aaa69793a92072f1450141d5dcde1a8ec7ffc56a2af4beb",
+    "ontology-map.json": "3f9e217e827dcf7d12904e59da87d56f182b08f4072a528320d699c0b3df0e49",
+    "load.cypher": "d9017d0799438a23adc7b90a50ca0b32b96820197c8a696894359c2cbd87f906",
+    "scope-manifest.json": "31cca6441c9aa482fdf61a12a6c6f048987f884abab026a34da8489385064f82"
+  },
+  "neo4j": {
+    "name": "Neo4j Kernel",
+    "versions": [
+      "5.26.35"
+    ],
+    "edition": "community"
+  },
+  "database": "neo4j",
+  "import_directory": "/home/krish/Documents/Codex/2026-12-11/files-pasted-by-the-user-project/work/unification/downloads/neo4j-community-5.26.35/import",
+  "loaded_nodes": 777,
+  "loaded_edges": 2117,
+  "cross_scope_edges": 0,
+  "duration_seconds": 4.049
+}

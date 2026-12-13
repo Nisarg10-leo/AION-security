@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AION VERITAS · Decision Assurance</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/veritas.js"></script>
+</head>
+<body>
+<header>
+  <div class="header-wrap">
+    <a class="brand" href="/" aria-label="AION VERITAS home"><b>A</b><span>AION <small>VERITAS</small></span></a>
+    <nav aria-label="Pipeline phases"><a href="#inventory">01 Inventory</a><a href="#quarantine">02 Quarantine</a><a href="#assurance">03 Assurance</a></nav>
+    <span id="connect" class="chip">Connecting to Core</span>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Neuro-symbolic DevSecOps</div>
+    <h1>Security decision assurance</h1>
+    <p>Review an SBOM, inspect quarantined evidence, and see how a verified control change affects modeled policy decisions.</p>
+    <div class="actions">
+      <button id="simulate" class="primary">1. Simulate WAF loss (T2)</button>
+      <button id="review">2. Test proposal gate</button>
+      <button id="patch">3. Review Ivanti patches</button>
+      <button id="reset" class="quiet">Reset T1</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+  <div class="stats">
+    <article><span>New advisories</span><strong id="delta">—</strong><small>Core control simulation</small></article>
+    <article><span>Shared protection</span><strong id="control">—</strong><small>Synthetic checkout control</small></article>
+    <article><span>Decisions needing review</span><strong id="broken">—</strong><small>Modeled decision status</small></article>
+  </div>
+  <section class="card" id="assurance">
+    <div class="card-heading"><div><div class="eyebrow">Phase 03 · Core reasoning</div><h2>Control dependency</h2></div><span id="stage" class="chip">T1</span></div>
+    <p>The WAF button runs a synthetic test of the Core's shared checkout boundary. The diagram shows evidence dependencies for the modeled decisions.</p>
+    <svg viewBox="0 0 750 155" role="img" aria-labelledby="diagram-title" class="diagram">
+      <title id="diagram-title">Decision evidence dependencies</title>
+      <path d="M221 56 H286 V35 H337 M286 56 V99 H337" class="link-line"/>
+      <rect x="5" y="17" width="216" height="80" rx="12" class="node"/>
+      <text x="22" y="48">Shared checkout control</text>
+      <text x="22" y="72" id="svg-control" class="small">Loading</text>
+      <g data-decision="DEC-001" tabindex="0" role="button" aria-label="Inspect DEC-001">
+        <rect x="337" y="7" width="181" height="57" rx="10" class="node"/>
+        <text x="351" y="30">DEC-001</text><text id="svg-1" x="351" y="49" class="small">Loading</text>
+      </g>
+      <g data-decision="DEC-002" tabindex="0" role="button" aria-label="Inspect DEC-002">
+        <rect x="337" y="73" width="181" height="57" rx="10" class="node"/>
+        <text x="351" y="96">DEC-002</text><text id="svg-2" x="351" y="115" class="small">Loading</text>
+      </g>
+      <g data-decision="DEC-003" tabindex="0" role="button" aria-label="Inspect independent DEC-003">
+        <rect x="553" y="39" width="193" height="72" rx="10" class="node independent"/>
+        <text x="568" y="67">DEC-003 · Independent</text><text id="svg-3" x="568" y="89" class="small">Loading</text>
+      </g>
+    </svg>
+    <p id="decision-detail" class="decision-detail" aria-live="polite">Select a decision to inspect its Core record.</p>
+    <div id="guardrail" class="notice" hidden></div>
+    <button id="lifecycle">Inspect guardrail lifecycle</button>
+    <div id="lifecycle-result"></div>
+  </section>
+  <div class="grid">
+    <section class="card" id="inventory">
+      <div class="eyebrow">Phase 01 · Foundation</div><h2>SBOM inventory</h2>
+      <p id="inventory-meta">Reading pinned snapshot…</p><div id="inventory-rows"></div>
+    </section>
+    <section class="card" id="quarantine">
+      <div class="eyebrow">Phase 02 · Review only</div><h2>Evidence quarantine</h2>
+      <p id="provider">Run the proposal gate to inspect structural, scope and provenance checks.</p>
+      <div id="proposal-rows"></div>
+    </section>
+    <section class="card" id="patches">
+      <div class="eyebrow">Phase 03 · Advisory triage</div><h2>Ivanti patch review</h2>
+      <p>Two public advisories were disclosed together in January 2024. The cases vary synthetic patch evidence.</p>
+      <div id="patch-rows"></div>
+    </section>
+    <section class="card" id="mitigation">
+      <div class="eyebrow">Phase 03 · Counterfactual</div><h2>Remediation budget</h2>
+      <label for="budget">Maximum downtime in minutes</label>
+      <div class="actions"><input id="budget" type="number" min="0" max="240" value="30"><button id="optimize">Evaluate options</button></div>
+      <div id="option-rows"></div>
+    </section>
+  </div>
+</main>
+<footer>Frozen Core ad9f36e · Controlled demonstration · Results reflect modeled policy</footer>
+</body>
+</html>

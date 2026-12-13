@@ -1,0 +1,48 @@
+digraph VERITAS {
+  graph [rankdir=TB, pad=.36, nodesep=.28, ranksep=.74, fontname="DejaVu Sans",
+         labelloc=t, bgcolor="white", fontsize=18, label="VERITAS · Typed decision assurance\nBlue dashed = approved rule output  |  Blue fill = reused D001 class"];
+  node [shape=box, style="rounded,filled", color="#668ca2", fillcolor="#f5fbfb",
+        fontname="DejaVu Sans", fontsize=10, margin=".13,.10"];
+  edge [fontname="DejaVu Sans", color="#52707d", fontsize=8, arrowsize=.65];
+  ApplicabilityStatement [label="ApplicabilityStatement\lstatementConfiguration · string\lstatementSourceFamily · string\lstatementVerdict · string\l"];
+  BusinessAsset [label="BusinessAsset\lassetCriticality · string\l"];
+  BusinessConstraint [label="BusinessConstraint"];
+  ControlEffectivenessEvidence [label="ControlEffectivenessEvidence\lattestationConfiguration · string\lattestationMethod · string\lattestationSourceFamily · string\lattestationVerdict · string\l"];
+  CounterfactualScenario [label="CounterfactualScenario"];
+  DecisionAssumption [label="DecisionAssumption"];
+  Deployment [label="Deployment"];
+  EvidenceRequirement [label="EvidenceRequirement\lrequirementMaxAgeDays · integer\lrequirementMinSourceFamilies · integer\l"];
+  ExposureAssessment [label="ExposureAssessment\lassessmentConfiguration · string\lassessmentPrerequisite · string\l"];
+  RemediationOption [label="RemediationOption\loptionConfiguration · string\loptionEffect · string\l"];
+  RiskAcceptanceDecision [label="RiskAcceptanceDecision\ldecisionMadeAt · string\ldecisionOntologyPin · string\ldecisionOwner · string\ldecisionPolicy · string\ldecisionResidualRisk · string\ldecisionReviewBy · string\ldecisionRevision · integer\ldecisionRulePin · string\l"];
+  SecurityControl [label="SecurityControl"];
+  Service [label="Service"];
+  ExposureAssessment -> BusinessAsset [label="assessmentAsset"];
+  ExposureAssessment -> Deployment [label="assessmentDeployment"];
+  ExposureAssessment -> PackageVersion [label="assessmentHasAffectedRelease", style=dashed, color="#2c55a7", fontcolor="#2c55a7", constraint=false];
+  ExposureAssessment -> BusinessAsset [label="assessmentHasVerifiedAsset", style=dashed, color="#2c55a7", fontcolor="#2c55a7", constraint=false];
+  ExposureAssessment -> PackageVersion [label="assessmentRelease"];
+  ExposureAssessment -> Vulnerability [label="assessmentVulnerability"];
+  DecisionAssumption -> SecurityControl [label="assumptionAlternativeControl"];
+  DecisionAssumption -> SecurityControl [label="assumptionControl"];
+  DecisionAssumption -> EvidenceRequirement [label="assumptionEvidenceRequirement"];
+  ControlEffectivenessEvidence -> DecisionAssumption [label="attestationAddressesAssumption"];
+  ControlEffectivenessEvidence -> SecurityControl [label="attestationControl"];
+  ControlEffectivenessEvidence -> ExposureAssessment [label="attestationForExposure"];
+  ControlEffectivenessEvidence -> PackageVersion [label="attestationRelease"];
+  RiskAcceptanceDecision -> ExposureAssessment [label="decisionForAssessment"];
+  RiskAcceptanceDecision -> DecisionAssumption [label="decisionRequiresAssumption"];
+  Deployment -> PackageVersion [label="deploymentHasResolvedVersion", style=dashed, color="#2c55a7", fontcolor="#2c55a7", constraint=false];
+  Deployment -> Service [label="deploymentHostsService"];
+  Deployment -> SoftwareRepository [label="deploymentUsesRepository"];
+  RemediationOption -> ExposureAssessment [label="optionAddresses"];
+  RemediationOption -> PackageVersion [label="optionOriginalRelease"];
+  RemediationOption -> PackageVersion [label="optionReplacementRelease"];
+  RemediationOption -> DecisionAssumption [label="optionRestoresAssumption"];
+  Service -> BusinessAsset [label="serviceSupportsAsset"];
+  ApplicabilityStatement -> ExposureAssessment [label="statementForAssessment"];
+  ApplicabilityStatement -> PackageVersion [label="statementRelease"];
+  PackageVersion [fillcolor="#dceefe"];
+  SoftwareRepository [fillcolor="#dceefe"];
+  Vulnerability [fillcolor="#dceefe"];
+}

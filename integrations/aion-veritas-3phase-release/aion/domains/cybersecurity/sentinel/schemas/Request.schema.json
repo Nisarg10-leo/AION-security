@@ -1,0 +1,343 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_cost_units": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Cost Units",
+          "type": "integer"
+        },
+        "estimated_downtime_minutes": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Downtime Minutes",
+          "type": "integer"
+        },
+        "option_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Option Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "option_id",
+        "estimated_cost_units",
+        "estimated_downtime_minutes"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "ChangeQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "change_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Change Id",
+          "type": "string"
+        },
+        "op": {
+          "const": "evaluate_proposed_change",
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "change_id"
+      ],
+      "title": "ChangeQuery",
+      "type": "object"
+    },
+    "HistoryQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "decision_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Decision Id",
+          "type": "string"
+        },
+        "op": {
+          "const": "reconstruct_historical_decision",
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "decision_id"
+      ],
+      "title": "HistoryQuery",
+      "type": "object"
+    },
+    "ListQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "enum": [
+            "list_vulnerability_findings",
+            "list_combined_assessments",
+            "list_preventive_guardrails",
+            "inspect_quarantine"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope"
+      ],
+      "title": "ListQuery",
+      "type": "object"
+    },
+    "Options": {
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "items": {
+            "$ref": "#/$defs/Action"
+          },
+          "maxItems": 8,
+          "minItems": 1,
+          "title": "Actions",
+          "type": "array"
+        },
+        "compatible_pairs": {
+          "default": [],
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+                "type": "string"
+              },
+              {
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+                "type": "string"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 28,
+          "title": "Compatible Pairs",
+          "type": "array"
+        },
+        "downtime_model": {
+          "enum": [
+            "serial",
+            "parallel"
+          ],
+          "title": "Downtime Model",
+          "type": "string"
+        },
+        "max_cost_units": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Max Cost Units",
+          "type": "integer"
+        },
+        "max_downtime_minutes": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Max Downtime Minutes",
+          "type": "integer"
+        },
+        "required_assessment_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Required Assessment Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "actions",
+        "required_assessment_ids",
+        "max_downtime_minutes",
+        "max_cost_units",
+        "downtime_model"
+      ],
+      "title": "Options",
+      "type": "object"
+    },
+    "OptionsQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "compare_defensive_options",
+          "title": "Op",
+          "type": "string"
+        },
+        "options": {
+          "$ref": "#/$defs/Options"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "options"
+      ],
+      "title": "OptionsQuery",
+      "type": "object"
+    },
+    "ProofQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "combined_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Combined Id",
+          "type": "string"
+        },
+        "op": {
+          "const": "inspect_supporting_proofs",
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "combined_id"
+      ],
+      "title": "ProofQuery",
+      "type": "object"
+    },
+    "ReplayQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "commit_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Commit Id",
+          "type": "string"
+        },
+        "op": {
+          "const": "replay_evidence_event",
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "commit_id"
+      ],
+      "title": "ReplayQuery",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "through_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Through Sequence",
+          "type": "integer"
+        },
+        "valid_at": {
+          "format": "date-time",
+          "title": "Valid At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_at",
+        "through_sequence"
+      ],
+      "title": "Scope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "query": {
+      "discriminator": {
+        "mapping": {
+          "compare_defensive_options": "#/$defs/OptionsQuery",
+          "evaluate_proposed_change": "#/$defs/ChangeQuery",
+          "inspect_quarantine": "#/$defs/ListQuery",
+          "inspect_supporting_proofs": "#/$defs/ProofQuery",
+          "list_combined_assessments": "#/$defs/ListQuery",
+          "list_preventive_guardrails": "#/$defs/ListQuery",
+          "list_vulnerability_findings": "#/$defs/ListQuery",
+          "reconstruct_historical_decision": "#/$defs/HistoryQuery",
+          "replay_evidence_event": "#/$defs/ReplayQuery"
+        },
+        "propertyName": "op"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/ListQuery"
+        },
+        {
+          "$ref": "#/$defs/ProofQuery"
+        },
+        {
+          "$ref": "#/$defs/ChangeQuery"
+        },
+        {
+          "$ref": "#/$defs/ReplayQuery"
+        },
+        {
+          "$ref": "#/$defs/HistoryQuery"
+        },
+        {
+          "$ref": "#/$defs/OptionsQuery"
+        }
+      ],
+      "title": "Query"
+    },
+    "schema_version": {
+      "const": "sentinel.1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "query"
+  ],
+  "title": "Request",
+  "type": "object"
+}

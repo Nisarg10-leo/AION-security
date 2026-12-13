@@ -1,0 +1,75 @@
+@prefix a: <urn:aion:veritas-demo:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ra: <urn:aion:repository-assessment#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+a: a owl:Ontology ;
+    rdfs:comment "Application vocabulary for inventory, advisory provenance and defensive evidence review. Frozen Core continues to author decisions." .
+
+a:Advisory a owl:Class ; rdfs:comment "Threat intelligence reference." .
+a:ReviewProposal a owl:Class ; rdfs:comment "Quarantined defensive evidence proposal." .
+a:Snapshot a owl:Class ; rdfs:comment "Hash-pinned observed source." .
+a:Package a owl:Class .
+a:Service a owl:Class .
+a:Control a owl:Class .
+a:Asset a owl:Class .
+a:IAMRole a owl:Class .
+a:RiskAcceptanceDecision a owl:Class ; rdfs:comment "Read-only reference to an authoritative Core decision." .
+a:Guardrail a owl:Class ; rdfs:comment "Read-only reference to an authoritative PREVENT result." .
+a:RemediationOption a owl:Class ; rdfs:comment "Read-only reference to an evidenced Core option." .
+a:reviewsAdvisory a owl:ObjectProperty ; rdfs:domain a:ReviewProposal ; rdfs:range a:Advisory .
+a:reviewsService a owl:ObjectProperty ; rdfs:domain a:ReviewProposal ; rdfs:range a:Service .
+a:usesPackage a owl:ObjectProperty ; rdfs:domain a:Service ; rdfs:range a:Package .
+a:canReach a owl:ObjectProperty ; rdfs:domain a:Service ; rdfs:range a:Service .
+a:reliesOn a owl:ObjectProperty ; rdfs:domain a:Service ; rdfs:range a:Control .
+a:protectsAsset a owl:ObjectProperty ; rdfs:domain a:Service ; rdfs:range a:Asset .
+a:usesRole a owl:ObjectProperty ; rdfs:domain a:Service ; rdfs:range a:IAMRole .
+a:fromSnapshot a owl:ObjectProperty ; rdfs:domain a:Advisory ; rdfs:range a:Snapshot .
+
+# Dynamic repository assessment vocabulary. Instances are read from GitHub and OSV,
+# then persisted and returned through the local Neo4j graph.
+ra:Repository a owl:Class ; rdfs:comment "A public GitHub repository at an immutable commit." .
+ra:Assessment a owl:Class ; rdfs:comment "One time-bounded repository assessment." .
+ra:ManifestSnapshot a owl:Class ; rdfs:comment "A bounded manifest blob pinned to a repository commit and content digest." .
+ra:DependencyOccurrence a owl:Class ; rdfs:comment "One dependency occurrence from a parsed manifest, including its directness and parent relationships." .
+ra:Dependency a owl:Class ; rdfs:comment "An exact package release found in a supported manifest." .
+ra:AdvisoryQuery a owl:Class ; rdfs:comment "An attributed live query for an exact package version." .
+ra:Advisory a owl:Class ; rdfs:comment "A vulnerability record returned by OSV." .
+ra:AdvisoryRevision a owl:Class ; rdfs:comment "A source-versioned advisory record." .
+ra:Evidence a owl:Class ; rdfs:comment "An OSV record or cited advisory reference." .
+ra:CryptographicAsset a owl:Class ; rdfs:comment "A sanitized CycloneDX CBOM asset inventory entry; this class does not assert safety or compliance." .
+ra:SourceFileSnapshot a owl:Class ; rdfs:comment "A source or configuration file pinned to an immutable repository commit; raw contents are not retained in the assessment graph." .
+ra:SourceReviewSignal a owl:Class ; rdfs:comment "A language-agnostic heuristic indicating a source location for human review; it is not a confirmed vulnerability." .
+
+ra:assessesRepository a owl:ObjectProperty ; rdfs:domain ra:Assessment ; rdfs:range ra:Repository .
+ra:containsManifest a owl:ObjectProperty ; rdfs:domain ra:Repository ; rdfs:range ra:ManifestSnapshot .
+ra:assessesManifest a owl:ObjectProperty ; rdfs:domain ra:Assessment ; rdfs:range ra:ManifestSnapshot .
+ra:identifiesOccurrence a owl:ObjectProperty ; rdfs:domain ra:ManifestSnapshot ; rdfs:range ra:DependencyOccurrence .
+ra:resolvesTo a owl:ObjectProperty ; rdfs:domain ra:DependencyOccurrence ; rdfs:range ra:Dependency .
+ra:dependsOnOccurrence a owl:ObjectProperty ; rdfs:domain ra:DependencyOccurrence ; rdfs:range ra:DependencyOccurrence ; rdfs:comment "Manifest-declared parent occurrence to child occurrence relationship." .
+ra:containsDependency a owl:ObjectProperty ; rdfs:domain ra:Repository ; rdfs:range ra:Dependency .
+ra:assessesDependency a owl:ObjectProperty ; rdfs:domain ra:Assessment ; rdfs:range ra:Dependency .
+ra:evaluatedBy a owl:ObjectProperty ; rdfs:domain ra:Dependency ; rdfs:range ra:AdvisoryQuery .
+ra:returnsAdvisory a owl:ObjectProperty ; rdfs:domain ra:AdvisoryQuery ; rdfs:range ra:AdvisoryRevision .
+ra:revisionOf a owl:ObjectProperty ; rdfs:domain ra:AdvisoryRevision ; rdfs:range ra:Advisory .
+ra:supportedBy a owl:ObjectProperty ; rdfs:domain ra:AdvisoryRevision ; rdfs:range ra:Evidence .
+ra:inventoriesCryptographicAsset a owl:ObjectProperty ; rdfs:domain ra:ManifestSnapshot ; rdfs:range ra:CryptographicAsset .
+ra:usesCryptographicAsset a owl:ObjectProperty ; rdfs:domain ra:CryptographicAsset ; rdfs:range ra:CryptographicAsset .
+ra:containsSourceFile a owl:ObjectProperty ; rdfs:domain ra:Repository ; rdfs:range ra:SourceFileSnapshot .
+ra:assessesSourceFile a owl:ObjectProperty ; rdfs:domain ra:Assessment ; rdfs:range ra:SourceFileSnapshot .
+ra:flagsSourceSignal a owl:ObjectProperty ; rdfs:domain ra:SourceFileSnapshot ; rdfs:range ra:SourceReviewSignal .
+
+ra:path a owl:DatatypeProperty ; rdfs:domain ra:ManifestSnapshot ; rdfs:range xsd:string .
+ra:contentSha256 a owl:DatatypeProperty ; rdfs:domain ra:ManifestSnapshot ; rdfs:range xsd:string .
+ra:gitBlobSha a owl:DatatypeProperty ; rdfs:domain ra:ManifestSnapshot ; rdfs:range xsd:string .
+ra:package a owl:DatatypeProperty ; rdfs:domain ra:DependencyOccurrence ; rdfs:range xsd:string .
+ra:direct a owl:DatatypeProperty ; rdfs:domain ra:DependencyOccurrence ; rdfs:range xsd:boolean .
+ra:resolutionStatus a owl:DatatypeProperty ; rdfs:domain ra:DependencyOccurrence ; rdfs:range xsd:string .
+ra:assetType a owl:DatatypeProperty ; rdfs:domain ra:CryptographicAsset ; rdfs:range xsd:string .
+ra:propertiesJson a owl:DatatypeProperty ; rdfs:domain ra:CryptographicAsset ; rdfs:range xsd:string .
+ra:reportedFixedVersion a owl:DatatypeProperty ; rdfs:domain ra:AdvisoryRevision ; rdfs:range xsd:string ; rdfs:comment "A package version OSV reports in a fixed event for the matching ecosystem and package. It is a candidate for human review, not a guarantee of compatibility or safety." .
+ra:sourceLanguage a owl:DatatypeProperty ; rdfs:domain ra:SourceFileSnapshot ; rdfs:range xsd:string .
+ra:lineNumber a owl:DatatypeProperty ; rdfs:domain ra:SourceReviewSignal ; rdfs:range xsd:positiveInteger .
+ra:reviewRule a owl:DatatypeProperty ; rdfs:domain ra:SourceReviewSignal ; rdfs:range xsd:string .
+ra:reviewRationale a owl:DatatypeProperty ; rdfs:domain ra:SourceReviewSignal ; rdfs:range xsd:string .

@@ -1,0 +1,1245 @@
+{
+  "bounds": {
+    "max_events": 4096,
+    "max_log_bytes": 8388608,
+    "max_operations": 256,
+    "synapse": {
+      "max_facts": 2048,
+      "max_justifications": 4096,
+      "max_steps": 200000
+    }
+  },
+  "environment": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cpu": "AMD Ryzen 5 5600H with Radeon Graphics",
+    "logical_cpus": 12,
+    "packaging": "26.4",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "pydantic": "2.14.4",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  },
+  "method": {
+    "clock": "perf_counter_ns; reported in milliseconds",
+    "measured_samples": 5,
+    "order": "Alternate full-first and incremental-first. Fresh replay and untimed initial assessment per run.",
+    "p50": "median",
+    "p95": "nearest rank",
+    "profile": "One additional cProfile run per path and configuration, excluded from latencies. Inclusive stages overlap.",
+    "timed": "Authorized evidence transaction commit through completed decision view.",
+    "warmups_per_method_and_configuration": 2
+  },
+  "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+  "results": [
+    {
+      "affected_decisions": 1,
+      "baseline_fact_count": 430,
+      "commits": 4,
+      "decisions": 10,
+      "entities": 90,
+      "evidence": 20,
+      "initial_operations": 541,
+      "ledger_bytes": 859970,
+      "mode": "localized",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 56.804,
+              "self_ms": 0.673
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 1.983,
+              "self_ms": 0.134
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 8.344,
+              "self_ms": 0.641
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 18.554,
+              "self_ms": 0.282
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 12.278,
+              "self_ms": 1.415
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 250.172,
+              "self_ms": 0.105
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 21.09,
+              "self_ms": 2.593
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 57.148,
+              "self_ms": 0.511
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.064,
+              "self_ms": 0.134
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 10,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 234.471,
+              "self_ms": 0.375
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 0.312,
+              "self_ms": 0.238
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 8.873,
+              "self_ms": 0.861
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:scheduled_closure",
+              "inclusive_ms": 0.054,
+              "self_ms": 0.007
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 0.059,
+              "self_ms": 0.025
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 551.293,
+              "self_ms": 0.222
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 24.037,
+              "self_ms": 2.729
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 27,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 478.25,
+          "p95_ms": 488.087,
+          "samples_ms": [
+            488.087,
+            464.92,
+            466.282,
+            478.25,
+            485.522
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 619.787,
+          "p95_ms": 641.331,
+          "samples_ms": [
+            630.337,
+            615.5,
+            619.376,
+            619.787,
+            641.331
+          ]
+        }
+      },
+      "update_operations": 1,
+      "visible_claims": 430,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 10
+        },
+        "incremental": {
+          "proof_components_evaluated": 1,
+          "proof_components_reused": 48,
+          "reassessed": 1
+        }
+      }
+    },
+    {
+      "affected_decisions": 10,
+      "baseline_fact_count": 430,
+      "commits": 4,
+      "decisions": 10,
+      "entities": 90,
+      "evidence": 20,
+      "initial_operations": 541,
+      "ledger_bytes": 859970,
+      "mode": "broad",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 84.001,
+              "self_ms": 0.478
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 1.99,
+              "self_ms": 0.15
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 9.099,
+              "self_ms": 0.927
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 18.034,
+              "self_ms": 0.279
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 19.115,
+              "self_ms": 2.324
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 256.525,
+              "self_ms": 0.087
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 33.306,
+              "self_ms": 3.977
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 94.766,
+              "self_ms": 0.85
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.387,
+              "self_ms": 0.154
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 10,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 251.6,
+              "self_ms": 0.387
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 0.314,
+              "self_ms": 0.239
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 9.269,
+              "self_ms": 0.997
+            }
+          ],
+          "inference": [],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 473.611,
+              "self_ms": 0.186
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 20.65,
+              "self_ms": 2.628
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 27,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 502.07,
+          "p95_ms": 540.169,
+          "samples_ms": [
+            463.751,
+            527.546,
+            540.169,
+            467.481,
+            502.07
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 620.444,
+          "p95_ms": 660.119,
+          "samples_ms": [
+            660.119,
+            632.423,
+            618.746,
+            616.671,
+            620.444
+          ]
+        }
+      },
+      "update_operations": 10,
+      "visible_claims": 430,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 10
+        },
+        "incremental": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 48,
+          "reassessed": 10
+        }
+      }
+    },
+    {
+      "affected_decisions": 1,
+      "baseline_fact_count": 1670,
+      "commits": 11,
+      "decisions": 50,
+      "entities": 290,
+      "evidence": 60,
+      "initial_operations": 2021,
+      "ledger_bytes": 3178174,
+      "mode": "localized",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 218.046,
+              "self_ms": 3.091
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.117,
+              "self_ms": 0.135
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 32.591,
+              "self_ms": 3.131
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 197.391,
+              "self_ms": 1.112
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 94.207,
+              "self_ms": 6.797
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 1099.116,
+              "self_ms": 0.464
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 71.655,
+              "self_ms": 10.681
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 356.19,
+              "self_ms": 3.565
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.109,
+              "self_ms": 0.147
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 50,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 5946.349,
+              "self_ms": 2.426
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 1.582,
+              "self_ms": 1.499
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 36.221,
+              "self_ms": 3.815
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:scheduled_closure",
+              "inclusive_ms": 0.191,
+              "self_ms": 0.01
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 0.195,
+              "self_ms": 0.063
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 2412.213,
+              "self_ms": 1.686
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 73.683,
+              "self_ms": 11.605
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 107,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 5878.354,
+          "p95_ms": 5892.128,
+          "samples_ms": [
+            5824.553,
+            5878.354,
+            5738.691,
+            5890.408,
+            5892.128
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 6836.055,
+          "p95_ms": 7301.451,
+          "samples_ms": [
+            6941.257,
+            6836.055,
+            6773.045,
+            6738.796,
+            7301.451
+          ]
+        }
+      },
+      "update_operations": 1,
+      "visible_claims": 1670,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 50
+        },
+        "incremental": {
+          "proof_components_evaluated": 1,
+          "proof_components_reused": 48,
+          "reassessed": 1
+        }
+      }
+    },
+    {
+      "affected_decisions": 50,
+      "baseline_fact_count": 1670,
+      "commits": 11,
+      "decisions": 50,
+      "entities": 290,
+      "evidence": 60,
+      "initial_operations": 2021,
+      "ledger_bytes": 3178174,
+      "mode": "broad",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 322.242,
+              "self_ms": 2.511
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.25,
+              "self_ms": 0.142
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 37.662,
+              "self_ms": 3.637
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 195.948,
+              "self_ms": 1.822
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 96.23,
+              "self_ms": 7.401
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 1041.568,
+              "self_ms": 0.525
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 74.321,
+              "self_ms": 11.161
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 325.159,
+              "self_ms": 2.741
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.081,
+              "self_ms": 0.134
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 50,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 5732.379,
+              "self_ms": 2.22
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 1.26,
+              "self_ms": 1.176
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 34.58,
+              "self_ms": 3.653
+            }
+          ],
+          "inference": [],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 2203.561,
+              "self_ms": 0.863
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 206.864,
+              "self_ms": 10.946
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 107,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 5676.29,
+          "p95_ms": 5931.913,
+          "samples_ms": [
+            5931.913,
+            5676.29,
+            5589.894,
+            5816.314,
+            5589.699
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 6884.153,
+          "p95_ms": 6984.5,
+          "samples_ms": [
+            6984.5,
+            6884.153,
+            6983.708,
+            6691.722,
+            6814.608
+          ]
+        }
+      },
+      "update_operations": 50,
+      "visible_claims": 1670,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 50
+        },
+        "incremental": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 48,
+          "reassessed": 50
+        }
+      }
+    },
+    {
+      "affected_decisions": 1,
+      "baseline_fact_count": 1918,
+      "commits": 12,
+      "decisions": 58,
+      "entities": 330,
+      "evidence": 68,
+      "initial_operations": 2317,
+      "ledger_bytes": 3641749,
+      "mode": "localized",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 372.269,
+              "self_ms": 3.787
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 4.182,
+              "self_ms": 0.163
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 44.559,
+              "self_ms": 4.481
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 260.638,
+              "self_ms": 1.319
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 123.207,
+              "self_ms": 7.503
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 1315.835,
+              "self_ms": 0.708
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 86.74,
+              "self_ms": 13.171
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 244.87,
+              "self_ms": 4.078
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.177,
+              "self_ms": 0.138
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 58,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 8329.53,
+              "self_ms": 2.944
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 1.381,
+              "self_ms": 1.303
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 43.487,
+              "self_ms": 5.305
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:scheduled_closure",
+              "inclusive_ms": 0.215,
+              "self_ms": 0.008
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 0.225,
+              "self_ms": 0.072
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 2662.085,
+              "self_ms": 1.921
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 85.9,
+              "self_ms": 13.0
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 123,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 7889.619,
+          "p95_ms": 7909.818,
+          "samples_ms": [
+            7618.835,
+            7909.818,
+            7698.474,
+            7889.619,
+            7903.167
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 9292.182,
+          "p95_ms": 9983.776,
+          "samples_ms": [
+            9258.435,
+            9006.777,
+            9305.692,
+            9983.776,
+            9292.182
+          ]
+        }
+      },
+      "update_operations": 1,
+      "visible_claims": 1918,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 58
+        },
+        "incremental": {
+          "proof_components_evaluated": 1,
+          "proof_components_reused": 48,
+          "reassessed": 1
+        }
+      }
+    },
+    {
+      "affected_decisions": 58,
+      "baseline_fact_count": 1918,
+      "commits": 12,
+      "decisions": 58,
+      "entities": 330,
+      "evidence": 68,
+      "initial_operations": 2317,
+      "ledger_bytes": 3641749,
+      "mode": "broad",
+      "outcomes_equal": true,
+      "per_decision_operations": 37,
+      "profiles": {
+        "full": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 355.086,
+              "self_ms": 3.676
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.113,
+              "self_ms": 0.136
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 37.723,
+              "self_ms": 3.853
+            }
+          ],
+          "inference": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:reference_closure",
+              "inclusive_ms": 251.225,
+              "self_ms": 1.28
+            },
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:normalize",
+              "inclusive_ms": 112.717,
+              "self_ms": 8.304
+            }
+          ],
+          "knowledge_snapshot": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 1321.232,
+              "self_ms": 0.377
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 84.88,
+              "self_ms": 12.388
+            }
+          ]
+        },
+        "incremental": {
+          "admission_validation": [
+            {
+              "calls": 1,
+              "function": "mnemosyne/projection.py:validate_admissions",
+              "inclusive_ms": 249.511,
+              "self_ms": 3.14
+            }
+          ],
+          "domain_validation": [
+            {
+              "calls": 1,
+              "function": "cybersecurity/domain.py:validate",
+              "inclusive_ms": 2.229,
+              "self_ms": 0.141
+            }
+          ],
+          "evidence_and_dependency_index": [
+            {
+              "calls": 58,
+              "function": "veritas/engine.py:inputs",
+              "inclusive_ms": 8041.254,
+              "self_ms": 2.705
+            },
+            {
+              "calls": 1,
+              "function": "synapse/maintenance.py:_partitions",
+              "inclusive_ms": 1.258,
+              "self_ms": 1.186
+            },
+            {
+              "calls": 1,
+              "function": "veritas/engine.py:__init__",
+              "inclusive_ms": 38.153,
+              "self_ms": 4.182
+            }
+          ],
+          "inference": [],
+          "knowledge_snapshot": [
+            {
+              "calls": 2,
+              "function": "mnemosyne/store.py:reasoning_snapshot",
+              "inclusive_ms": 2706.068,
+              "self_ms": 0.817
+            }
+          ],
+          "rule_input_preparation": [
+            {
+              "calls": 1,
+              "function": "synapse/evaluator.py:prepare_snapshot",
+              "inclusive_ms": 82.568,
+              "self_ms": 12.088
+            }
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "supported_conclusions": 123,
+      "timing": {
+        "full": {
+          "n": 5,
+          "p50_ms": 7626.09,
+          "p95_ms": 7815.072,
+          "samples_ms": [
+            7626.09,
+            7815.072,
+            7521.103,
+            7756.944,
+            7601.744
+          ]
+        },
+        "incremental": {
+          "n": 5,
+          "p50_ms": 9111.752,
+          "p95_ms": 9495.537,
+          "samples_ms": [
+            9041.515,
+            9339.226,
+            9495.537,
+            9040.217,
+            9111.752
+          ]
+        }
+      },
+      "update_operations": 58,
+      "visible_claims": 1918,
+      "work": {
+        "full": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 0,
+          "reassessed": 58
+        },
+        "incremental": {
+          "proof_components_evaluated": 0,
+          "proof_components_reused": 48,
+          "reassessed": 58
+        }
+      }
+    },
+    {
+      "baseline_fact_count": 1949,
+      "commits": 12,
+      "decisions": 59,
+      "entities": 335,
+      "evidence": 69,
+      "incremental": "EVALUATION_INCOMPLETE",
+      "initial_operations": 2354,
+      "ledger_bytes": 3699688,
+      "mode": "localized",
+      "per_decision_operations": 37,
+      "planned_update_operations": 1,
+      "reasons": [
+        "ground fact budget exceeded"
+      ],
+      "reference": "EVALUATION_INCOMPLETE",
+      "status": "LIMIT_REACHED",
+      "supported_conclusions": 0,
+      "update_operations": null,
+      "visible_claims": 1949
+    },
+    {
+      "baseline_fact_count": 1949,
+      "commits": 12,
+      "decisions": 59,
+      "entities": 335,
+      "evidence": 69,
+      "incremental": "EVALUATION_INCOMPLETE",
+      "initial_operations": 2354,
+      "ledger_bytes": 3699688,
+      "mode": "broad",
+      "per_decision_operations": 37,
+      "planned_update_operations": 59,
+      "reasons": [
+        "ground fact budget exceeded"
+      ],
+      "reference": "EVALUATION_INCOMPLETE",
+      "status": "LIMIT_REACHED",
+      "supported_conclusions": 0,
+      "update_operations": null,
+      "visible_claims": 1949
+    },
+    {
+      "baseline_fact_count": 3220,
+      "commits": 19,
+      "decisions": 100,
+      "entities": 540,
+      "evidence": 110,
+      "incremental": "EVALUATION_INCOMPLETE",
+      "initial_operations": 3871,
+      "ledger_bytes": 6075817,
+      "mode": "localized",
+      "per_decision_operations": 37,
+      "planned_update_operations": 1,
+      "reasons": [
+        "ground fact budget exceeded"
+      ],
+      "reference": "EVALUATION_INCOMPLETE",
+      "status": "LIMIT_REACHED",
+      "supported_conclusions": 0,
+      "update_operations": null,
+      "visible_claims": 3220
+    },
+    {
+      "baseline_fact_count": 3220,
+      "commits": 19,
+      "decisions": 100,
+      "entities": 540,
+      "evidence": 110,
+      "incremental": "EVALUATION_INCOMPLETE",
+      "initial_operations": 3871,
+      "ledger_bytes": 6075817,
+      "mode": "broad",
+      "per_decision_operations": 37,
+      "planned_update_operations": 100,
+      "reasons": [
+        "ground fact budget exceeded"
+      ],
+      "reference": "EVALUATION_INCOMPLETE",
+      "status": "LIMIT_REACHED",
+      "supported_conclusions": 0,
+      "update_operations": null,
+      "visible_claims": 3220
+    },
+    {
+      "decisions": 250,
+      "initial_operations": 9421,
+      "mode": "localized",
+      "observed_engine_rejection_at_first_exceeding_size": "CORTEX rejected: input_limit",
+      "per_decision_operations": 37,
+      "planned_update_operations": 1,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    },
+    {
+      "decisions": 250,
+      "initial_operations": 9421,
+      "mode": "broad",
+      "observed_engine_rejection_at_first_exceeding_size": "CORTEX rejected: input_limit",
+      "per_decision_operations": 37,
+      "planned_update_operations": 250,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    },
+    {
+      "decisions": 500,
+      "initial_operations": 18671,
+      "mode": "localized",
+      "observed_engine_rejection_at_first_exceeding_size": null,
+      "per_decision_operations": 37,
+      "planned_update_operations": 1,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    },
+    {
+      "decisions": 500,
+      "initial_operations": 18671,
+      "mode": "broad",
+      "observed_engine_rejection_at_first_exceeding_size": null,
+      "per_decision_operations": 37,
+      "planned_update_operations": 500,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    },
+    {
+      "decisions": 1000,
+      "initial_operations": 37171,
+      "mode": "localized",
+      "observed_engine_rejection_at_first_exceeding_size": null,
+      "per_decision_operations": 37,
+      "planned_update_operations": 1,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    },
+    {
+      "decisions": 1000,
+      "initial_operations": 37171,
+      "mode": "broad",
+      "observed_engine_rejection_at_first_exceeding_size": null,
+      "per_decision_operations": 37,
+      "planned_update_operations": 1000,
+      "reason": "Required initial operations exceed the 4096 event cap.",
+      "status": "LIMIT_REACHED",
+      "update_operations": null
+    }
+  ]
+}

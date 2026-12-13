@@ -1,0 +1,347 @@
+{
+  "$defs": {
+    "Assumption": {
+      "additionalProperties": false,
+      "properties": {
+        "assumption_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assumption Id",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "control_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Control Id",
+          "type": "string"
+        },
+        "independent_sources": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Independent Sources",
+          "type": "array"
+        },
+        "state": {
+          "enum": [
+            "SUPPORTED",
+            "INEFFECTIVE",
+            "MISSING",
+            "STALE",
+            "CONFLICTING"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "support_expires_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Support Expires At"
+        },
+        "supporting_controls": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Supporting Controls",
+          "type": "array"
+        }
+      },
+      "required": [
+        "assumption_id",
+        "control_id",
+        "state",
+        "independent_sources",
+        "supporting_controls",
+        "citations"
+      ],
+      "title": "Assumption",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed At"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_revision": {
+          "minLength": 1,
+          "title": "Source Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_revision",
+        "observed_at"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "Exposure": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_supported": {
+          "title": "Applicability Supported",
+          "type": "boolean"
+        },
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "asset_relevance_supported": {
+          "title": "Asset Relevance Supported",
+          "type": "boolean"
+        },
+        "business_asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Business Asset Id",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "deployment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Deployment Id",
+          "type": "string"
+        },
+        "proof_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Proof Ids",
+          "type": "array"
+        },
+        "reasons": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "release_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Release Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "POTENTIAL_EXPOSURE",
+            "MITIGATED_UNDER_POLICY",
+            "INSUFFICIENT_EVIDENCE",
+            "CONFLICTING_EVIDENCE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "vulnerability_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Vulnerability Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "assessment_id",
+        "deployment_id",
+        "vulnerability_id",
+        "release_id",
+        "business_asset_id",
+        "status",
+        "applicability_supported",
+        "asset_relevance_supported",
+        "reasons",
+        "citations",
+        "proof_ids"
+      ],
+      "title": "Exposure",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "assumptions": {
+      "items": {
+        "$ref": "#/$defs/Assumption"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRef"
+      },
+      "title": "Citations",
+      "type": "array"
+    },
+    "decision_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Decision Id",
+      "type": "string"
+    },
+    "exposure": {
+      "$ref": "#/$defs/Exposure"
+    },
+    "made_at": {
+      "format": "date-time",
+      "title": "Made At",
+      "type": "string"
+    },
+    "owner": {
+      "minLength": 1,
+      "title": "Owner",
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Reasons",
+      "type": "array"
+    },
+    "recorded_ontology_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Recorded Ontology Fingerprint",
+      "type": "string"
+    },
+    "recorded_policy": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Recorded Policy",
+      "type": "string"
+    },
+    "recorded_rule_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Recorded Rule Fingerprint",
+      "type": "string"
+    },
+    "residual_risk": {
+      "minLength": 1,
+      "title": "Residual Risk",
+      "type": "string"
+    },
+    "review_by": {
+      "format": "date-time",
+      "title": "Review By",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "SUPPORTED_UNDER_POLICY",
+        "REVIEW_REQUIRED",
+        "INSUFFICIENT_EVIDENCE",
+        "CONFLICTING_EVIDENCE",
+        "EXPIRED",
+        "OUT_OF_SCOPE"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "decision_id",
+    "revision",
+    "owner",
+    "made_at",
+    "review_by",
+    "residual_risk",
+    "recorded_policy",
+    "recorded_ontology_fingerprint",
+    "recorded_rule_fingerprint",
+    "status",
+    "exposure",
+    "assumptions",
+    "reasons",
+    "citations"
+  ],
+  "title": "Decision",
+  "type": "object"
+}

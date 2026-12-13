@@ -1,0 +1,1 @@
+{"operations":[{"claim_id":"d001:claim:4481c7b419d7ed564bb7a2fa4560ea0169c17314f2d21a010d6efaebfddcffd3","ontology_version":"https://aion.example/cybersecurity/nexus-v1","reason":"Synthetic review withdrew the selected assertion.","type":"claim_retracted"}],"request_id":"synthetic:veritas:nexus-first-withdrawal","schema_version":"3.0"}

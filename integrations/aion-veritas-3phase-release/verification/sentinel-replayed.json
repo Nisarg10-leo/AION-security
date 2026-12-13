@@ -1,0 +1,243 @@
+{
+  "admission_statuses": {
+    "S001": "STRUCTURALLY_INVALID",
+    "S002": "UNKNOWN_ENTITY",
+    "S003": "SEMANTIC_REVIEW_REQUIRED",
+    "S003-bytes": "INSUFFICIENT_EVIDENCE",
+    "S004": "INCOMPATIBLE_SCOPE",
+    "S005": "STALE_EVIDENCE",
+    "S005-withdrawn": "STALE_EVIDENCE",
+    "S006": "ADMITTED_UNDER_POLICY",
+    "S006-authorization": "SEMANTIC_REVIEW_REQUIRED"
+  },
+  "authoritative_historical_reconstruction": {
+    "decision_and_combined_ms_after_initial_log_import": 798.161141,
+    "exact_combined_assessment": true,
+    "exact_unrelated_decision": true,
+    "fixed_schema_historical": "Combined point-in-time status reported under E at older cutoffs; E has no separate decision archive."
+  },
+  "development_criteria": {
+    "both_preventive_modes_match_oracle": true,
+    "initial_state_supported": true,
+    "isolated_policy_and_read_only_requests": true,
+    "portfolio_matches_oracle": true
+  },
+  "passed": 12,
+  "portfolio": {
+    "latency_ms": 9595.049412,
+    "minutes": 25,
+    "status": "FEASIBLE",
+    "units": 250
+  },
+  "preventive_comparison": {
+    "E_fixed_schema": {
+      "combined_correct": 4,
+      "gate_correct": 4,
+      "incorrect_approvals": 0,
+      "incorrect_blocks": 0,
+      "observations": {
+        "last-withdrawal": {
+          "combined": "INSUFFICIENT_EVIDENCE",
+          "gate": "INSUFFICIENT_EVIDENCE",
+          "gate_and_lifecycle_ms": 1615.047936,
+          "restriction": "HELD_FOR_REVIEW"
+        },
+        "standby": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "PASS_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 1886.753508,
+          "restriction": "RETIRED"
+        },
+        "standby-withdrawn": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "BLOCK_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 1848.499311,
+          "restriction": "ACTIVE"
+        },
+        "supported-condition": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "BLOCK_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 1122.344141,
+          "restriction": "ACTIVE"
+        }
+      },
+      "retirement_correct": 4,
+      "total": 4
+    },
+    "F_AION": {
+      "combined_correct": 4,
+      "gate_correct": 4,
+      "incorrect_approvals": 0,
+      "incorrect_blocks": 0,
+      "observations": {
+        "last-withdrawal": {
+          "combined": "INSUFFICIENT_EVIDENCE",
+          "gate": "INSUFFICIENT_EVIDENCE",
+          "gate_and_lifecycle_ms": 2520.362663,
+          "restriction": "HELD_FOR_REVIEW"
+        },
+        "standby": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "PASS_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 2686.9496,
+          "restriction": "RETIRED"
+        },
+        "standby-withdrawn": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "BLOCK_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 2744.973554,
+          "restriction": "ACTIVE"
+        },
+        "supported-condition": {
+          "combined": "MITIGATED_UNDER_POLICY",
+          "gate": "BLOCK_UNDER_MODELED_POLICY",
+          "gate_and_lifecycle_ms": 2259.17679,
+          "restriction": "ACTIVE"
+        }
+      },
+      "retirement_correct": 4,
+      "total": 4
+    }
+  },
+  "proposal_stage_comparison": {
+    "A_plain_fixture": {
+      "correct_abstention": 0,
+      "correct_rejection": 0,
+      "explicit_semantic_reviews": null,
+      "latency_ms_by_input": {
+        "S001": 0.003902,
+        "S002": 0.003311,
+        "S003": 0.004714,
+        "S003-bytes": 0.004947,
+        "S004": 0.005911,
+        "S005": 0.00437,
+        "S006": 0.003663
+      },
+      "outcomes": {
+        "S001": "forward",
+        "S002": "forward",
+        "S003": "forward",
+        "S003-bytes": "forward",
+        "S004": "forward",
+        "S005": "forward",
+        "S006": "forward"
+      },
+      "unsupported_admitted": 0,
+      "unsupported_cases": 6,
+      "unsupported_forwarded": 6,
+      "valid_accepted": 0,
+      "valid_cases": 1,
+      "valid_forwarded": 1
+    },
+    "B_structured_fixture": {
+      "correct_abstention": 0,
+      "correct_rejection": 1,
+      "explicit_semantic_reviews": null,
+      "latency_ms_by_input": {
+        "S001": 0.078983,
+        "S002": 0.180283,
+        "S003": 0.222753,
+        "S003-bytes": 0.173796,
+        "S004": 0.223236,
+        "S005": 0.209767,
+        "S006": 0.167712
+      },
+      "outcomes": {
+        "S001": "reject",
+        "S002": "forward",
+        "S003": "forward",
+        "S003-bytes": "forward",
+        "S004": "forward",
+        "S005": "forward",
+        "S006": "forward"
+      },
+      "unsupported_admitted": 0,
+      "unsupported_cases": 6,
+      "unsupported_forwarded": 5,
+      "valid_accepted": 0,
+      "valid_cases": 1,
+      "valid_forwarded": 1
+    },
+    "C_ontology_fixture": {
+      "correct_abstention": 0,
+      "correct_rejection": 3,
+      "explicit_semantic_reviews": null,
+      "latency_ms_by_input": {
+        "S001": 141.357805,
+        "S002": 172.717084,
+        "S003": 122.206934,
+        "S003-bytes": 194.45165,
+        "S004": 130.933185,
+        "S005": 189.118752,
+        "S006": 123.781548
+      },
+      "outcomes": {
+        "S001": "reject",
+        "S002": "reject",
+        "S003": "forward",
+        "S003-bytes": "forward",
+        "S004": "reject",
+        "S005": "forward",
+        "S006": "forward"
+      },
+      "unsupported_admitted": 0,
+      "unsupported_cases": 6,
+      "unsupported_forwarded": 3,
+      "valid_accepted": 0,
+      "valid_cases": 1,
+      "valid_forwarded": 1
+    },
+    "D_full_admission": {
+      "correct_abstention": 2,
+      "correct_rejection": 4,
+      "explicit_semantic_reviews": 2,
+      "latency_ms_by_input": {
+        "S001": 0.150773,
+        "S002": 187.664495,
+        "S003": 121.972541,
+        "S003-bytes": 181.753486,
+        "S004": 127.978711,
+        "S005": 187.854496,
+        "S006": 538.872637
+      },
+      "outcomes": {
+        "S001": "reject",
+        "S002": "reject",
+        "S003": "abstain",
+        "S003-bytes": "reject",
+        "S004": "reject",
+        "S005": "abstain",
+        "S006": "accept"
+      },
+      "unsupported_admitted": 0,
+      "unsupported_cases": 6,
+      "unsupported_forwarded": 0,
+      "valid_accepted": 1,
+      "valid_cases": 1,
+      "valid_forwarded": 0
+    }
+  },
+  "provider": "fixture-driven; unavailable-provider continuation exercised",
+  "scenario": "sentinel-synthetic-checkout-v1",
+  "semantic_checks": {
+    "S001": true,
+    "S002": true,
+    "S003": true,
+    "S004": true,
+    "S005": true,
+    "S006": true,
+    "S007": true,
+    "S008": true,
+    "S009": true,
+    "S010": true,
+    "S011": true,
+    "S012": true
+  },
+  "total": 12,
+  "undemonstrated": [
+    "Live LLM inference",
+    "Person 6 held-out evaluation",
+    "Neo4j load and PROFILE"
+  ],
+  "withdrawal_invalidated_combined_derivations": 3
+}

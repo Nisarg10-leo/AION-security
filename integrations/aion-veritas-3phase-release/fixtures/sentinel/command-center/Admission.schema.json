@@ -1,0 +1,351 @@
+{
+  "$defs": {
+    "Assertion": {
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "condition_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Condition Id",
+          "type": "string"
+        },
+        "configuration": {
+          "maxLength": 120,
+          "minLength": 1,
+          "title": "Configuration",
+          "type": "string"
+        },
+        "deployment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Deployment Id",
+          "type": "string"
+        },
+        "predicate": {
+          "const": "confirm_shared_assurance_review",
+          "title": "Predicate",
+          "type": "string"
+        }
+      },
+      "required": [
+        "predicate",
+        "condition_id",
+        "deployment_id",
+        "asset_id",
+        "configuration"
+      ],
+      "title": "Assertion",
+      "type": "object"
+    },
+    "Candidate": {
+      "additionalProperties": false,
+      "properties": {
+        "admission_state": {
+          "const": "UNTRUSTED",
+          "title": "Admission State",
+          "type": "string"
+        },
+        "candidate_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "proposal": {
+          "$ref": "#/$defs/Proposal"
+        },
+        "schema_version": {
+          "const": "sentinel.1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "candidate_id",
+        "admission_state",
+        "proposal"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "Passage": {
+      "additionalProperties": false,
+      "properties": {
+        "end_byte": {
+          "exclusiveMinimum": 0,
+          "maximum": 65536,
+          "title": "End Byte",
+          "type": "integer"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "excerpt": {
+          "maxLength": 512,
+          "minLength": 1,
+          "title": "Excerpt",
+          "type": "string"
+        },
+        "source_fingerprint": {
+          "$ref": "#/$defs/SourceFingerprint"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "start_byte": {
+          "maximum": 65536,
+          "minimum": 0,
+          "title": "Start Byte",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_fingerprint",
+        "start_byte",
+        "end_byte",
+        "excerpt"
+      ],
+      "title": "Passage",
+      "type": "object"
+    },
+    "Proposal": {
+      "additionalProperties": false,
+      "properties": {
+        "assertion": {
+          "$ref": "#/$defs/Assertion"
+        },
+        "extraction_model": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Extraction Model",
+          "type": "string"
+        },
+        "extraction_provenance": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Extraction Provenance",
+          "type": "string"
+        },
+        "passage": {
+          "$ref": "#/$defs/Passage"
+        }
+      },
+      "required": [
+        "assertion",
+        "passage",
+        "extraction_model",
+        "extraction_provenance"
+      ],
+      "title": "Proposal",
+      "type": "object"
+    },
+    "Receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "commit_sequence": {
+          "title": "Commit Sequence",
+          "type": "integer"
+        },
+        "disposition_claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Disposition Claim Id",
+          "type": "string"
+        },
+        "evidence_expires_at": {
+          "format": "date-time",
+          "title": "Evidence Expires At",
+          "type": "string"
+        },
+        "interpretation_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Interpretation Sha256",
+          "type": "string"
+        },
+        "review_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Review Id",
+          "type": "string"
+        },
+        "reviewer_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Reviewer Id",
+          "type": "string"
+        },
+        "witness_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Witness Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "review_id",
+        "reviewer_id",
+        "interpretation_sha256",
+        "witness_id",
+        "disposition_claim_id",
+        "commit_sequence",
+        "evidence_expires_at"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    },
+    "SourceFingerprint": {
+      "additionalProperties": false,
+      "properties": {
+        "content_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Sha256"
+        },
+        "snapshot_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot Id"
+        }
+      },
+      "title": "SourceFingerprint",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "candidate": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Candidate"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "input_sequence": {
+      "title": "Input Sequence",
+      "type": "integer"
+    },
+    "input_valid_at": {
+      "format": "date-time",
+      "title": "Input Valid At",
+      "type": "string"
+    },
+    "ledger_snapshot_fingerprint": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ledger Snapshot Fingerprint"
+    },
+    "reason": {
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    },
+    "receipt": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Receipt"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "schema_version": {
+      "const": "sentinel.1",
+      "default": "sentinel.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "STRUCTURALLY_INVALID",
+        "UNKNOWN_ENTITY",
+        "INCOMPATIBLE_SCOPE",
+        "STALE_EVIDENCE",
+        "INSUFFICIENT_EVIDENCE",
+        "SEMANTIC_REVIEW_REQUIRED",
+        "ADMITTED_UNDER_POLICY"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "wire_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Wire Sha256",
+      "type": "string"
+    }
+  },
+  "required": [
+    "wire_sha256",
+    "status",
+    "reason",
+    "input_sequence",
+    "input_valid_at"
+  ],
+  "title": "Admission",
+  "type": "object"
+}

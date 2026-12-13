@@ -1,0 +1,9 @@
+# Ontology registry
+
+The process-local append-only catalog is keyed by domain ID and ontology version IRI. Exact re-registration is idempotent. Reusing a domain/version with changed canonical content is rejected. The domain retains its ontology IRI and namespace. Namespace prefixes terminate in `/`, `#` or `:`. Declarations and ontology/version IRIs use that namespace. Separate domains cannot register overlapping prefixes. Record IDs resolve within their kind and the pipeline's domain/version binding.
+
+A snapshot combines a v1 ontology definition with the namespace, subclass edges, disjoint pairs, cardinalities and protected IDs. The registry validates references, cycles, disjoint ancestors and conflicting inherited cardinalities. It exposes declarations and ancestry through immutable maps.
+
+The canonical fingerprint is lower-case SHA-256 of the normalized v2 snapshot JSON. The serializer sorts declarations, edges, disjoint pairs, shapes, protected IDs and JSON members. IRI spellings are exact. Turtle prefixes, triple order, shape display IDs, blank-node labels and the direction of a symmetric disjoint triple do not affect the hash. The raw Turtle digest is separate. Semantic aliases, redundant subclass edges and alternative axiomatizations are not normalized to equivalence.
+
+Comparison reports added, removed and changed definitions for classes, predicates, inheritance, disjointness, cardinality and protection. A protected class retains its ancestry, applicable shapes and disjointness relationships. A protected predicate retains its signature, participating hierarchy memberships, associated shapes and disjointness rules. Protection carries forward, and registration compares against all prior snapshots for the domain. A candidate can add an unprotected subclass without changing its protected parent's own definition. Registrations and comparisons leave the caller's explicit pipeline version selection intact.

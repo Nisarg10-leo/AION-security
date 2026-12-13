@@ -1,0 +1,1 @@
+{"operations":[{"claim_id":"d001:claim:417765c93a9e17fbb49b3f211ebeaa05e6ecc6fa795698b57e3da1369a1379a5","ontology_version":"https://aion.example/cybersecurity/veritas-v1","reason":"Recorded source attestation is no longer eligible","type":"claim_retracted"}],"request_id":"synthetic:veritas:missing-control","schema_version":"3.0"}

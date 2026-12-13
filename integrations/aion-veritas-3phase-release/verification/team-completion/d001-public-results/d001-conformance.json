@@ -1,0 +1,6009 @@
+{
+  "claim_evidence": [
+    {
+      "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "evidence_ids": [
+        "synthetic:d001:evidence-conditions"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "evidence_ids": [
+        "synthetic:d001:evidence-a1"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "evidence_ids": [
+        "synthetic:d001:evidence-intel"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ]
+    },
+    {
+      "claim_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "evidence_ids": [
+        "synthetic:d001:evidence-b1"
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "diagnostics_truncated": false,
+  "domain_id": "cybersecurity",
+  "evidence": [
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-a1",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-b1",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-conditions",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-intel",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-inventory",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-qualified-a",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-qualified-a-question",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-qualified-b",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    },
+    {
+      "authenticity": "unverified",
+      "evidence_id": "synthetic:d001:evidence-qualified-b-question",
+      "integrity": "verified",
+      "reference": "verified",
+      "semantic_support": "unverified"
+    }
+  ],
+  "ontology_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+  "ontology_version": "https://aion.example/cybersecurity/v1",
+  "outcome": "VALIDATED",
+  "rules": [
+    {
+      "reason": null,
+      "record_id": null,
+      "rule": "contract",
+      "status": "passed",
+      "target": "batch"
+    },
+    {
+      "reason": null,
+      "record_id": null,
+      "rule": "version",
+      "status": "passed",
+      "target": "batch"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-inventory",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-inventory",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-a1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-a1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-b1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-b1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-intel",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-intel",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-conditions",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-conditions",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-a-question",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-a-question",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-b-question",
+      "rule": "identity",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:evidence-qualified-b-question",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "evidence"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:vulnerability",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:vulnerability",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-direct",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-direct",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-transitive",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-transitive",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-unrelated",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:repo-unrelated",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:package:42aab0ba8fb4fbc411c4163b4340d6c9fcf7bc3f74a1ec69ea0aa1db5daa7305",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:package:42aab0ba8fb4fbc411c4163b4340d6c9fcf7bc3f74a1ec69ea0aa1db5daa7305",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:28b820061de7bdd619111d66fef17a31630ca02e107eb9c41b25e660fe3af59e",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:28b820061de7bdd619111d66fef17a31630ca02e107eb9c41b25e660fe3af59e",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:0ad147b7949c8b81291550fdc4307c59ae8aebac10b73812d54033a31482e58f",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:version:0ad147b7949c8b81291550fdc4307c59ae8aebac10b73812d54033a31482e58f",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:direct-occurrence",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:direct-occurrence",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:parent-occurrence",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:parent-occurrence",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:middle-occurrence",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:middle-occurrence",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:child-occurrence",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:child-occurrence",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:advisory-a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:advisory-a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:advisory-b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:advisory-b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:revision-a1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:revision-a1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:range-a1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:range-a1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-a1-0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-a1-0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-a1-1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-a1-1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:revision-b1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:revision-b1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:range-b1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:range-b1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-b1-0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-b1-0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-b1-1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:event-b1-1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:weakness",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:weakness",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:weakness-alternate",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:weakness-alternate",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:remediation",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:remediation",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-replacement",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-replacement",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-old",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-old",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-active",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-active",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-deprecated",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:technique-deprecated",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:association",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:association",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-a2",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-a2",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-b2",
+      "rule": "identity",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "synthetic:d001:setting-b2",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "entity"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "identity",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "version",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:76bc7d1751c522d73e2c8a063bf7526ccee04d8418a44d44ff3b1a0e65badca0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d725c295e55c9b056beb9bd4ef88e1ceeac2c3c328fa2c72c739f02e6573731f",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:18a04e38152e44a0475aeb954244c469423db60c5a70898bf65b4127f10fdf06",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:da733af717b73ff98f87e04858e283fd8f80da671b4d4422b18d6fc833f24e34",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f2c1ae364eec48564b302c7e7219f83f72b3e99bc3398ab7fc9c079ae55d55a4",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68ebc243d48912be5d14f2776a7c3d6368a8b7d12b66434caf70a10363095eb0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:29f1251ce150727c3da71778325d92db185c156e4753455cad778233a648df89",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60a7877e9752f417c402e15bba3f1b5d5f17347f0d7c0ee6dd2e8f688a89d463",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:edd16eaf6d7527060b4727b46fdd1039515fa744048c56614af30e5d03ef8ba1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d8cfa218a4c04c06141f38c3fc4c406afafb852bd39808dcc8153bdf4695840d",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:71d00c433a15d07ac4902eff1e9337a66213de6f40b5014d9b8fd0118d3ab90b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:566934881289adec8110ceb652bf51d5096792faab52b94f7552a0a6a3261537",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fdca5ed9df4970e9a196ed61e6b3a8cb031875584eb8bb909eef409484ea66cd",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e922f23b70c92d0528b488b00e5f11e068bbc582d5fe7fd92a283e7d0a5254b3",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0fe67411bd0d3a17a623992f1ddbff64ce93da70d70861e66fd260803d2bf9a9",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2af6741c7ecfc496f8dc8af091143a1205f7ff7d428c43f5db678c1658c89047",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:17a53152ef515ab19acfe2ff0dded45a83fe8d020e2b06ee4b1c92b35e2e60f5",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3c99a5ab193299ff1126701688687617c5b975efa020d9f18b9f9d6a6b52f37c",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7a1c918cfae3345f3e7e547ced4b5c701e6ba23f87b127f1ce53927343209faa",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0d7222135060baf6537da2e3444845b8c65649bf1b95241fa640eaaaa1098d29",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f96922795401702bfb05d3f8edc994a64207730c736c22f6d7aa0f27b5fa7228",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7de23670e6d4862ba73191a5a31efd0a475bc621ed540ef055a1fbfee5dfa24a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3876cb10494a73894243ed94d1bd91ebe449c63d65bf42bbeff258e3e4564722",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f501111d38f5eb57268f9663f6c9dc0e2a4010f7c9c3805fbaaa18d9ac514f16",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d9e7905ca8974cd863b6fdc15871c22ca4aaed918eefac1d56b05c28bc38e2b3",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e5e66891e2e78a96852c5b3b174eee7005cbeec4608e699ceea878d648f8ef5b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4902559ffd8570388fabf1774234f18cd9920a5d8cf00557c76f49d4b2f99259",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36b32b099dab9c63b43eb4e15fa07c2586d99c8093d9ef9d3a6769bc9e6e0407",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:aa96f05c0100126b6538ec5b320f9c7fbe01abd1d28786408422762fff8bbf83",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:224104090dbcebf236db8e66e831648ea3b3012d976254dccd4ee13c04924fcc",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a110a5ef788cd6e2df734d3002dc42777b0190ed86324507a3fb73a45691d9b0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2463b5d8d3e042ef8969feffa09bb2e40c22e310bef6f44e0181fbe18053dff2",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:896a2439d4a30c960cbd52a18483a28d44575b5b8ad5e3028e1e93616ac5f0e8",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:562b33f81737b741f33c7a1181d7ab587a11319830ca3a3cf0a2079cfb48e670",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5adec5ec843b6b551127e37bf49d14bf4f2aba35f41911638bfc7df7f51c1d91",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7dac191f8f39eec4969056ccc0221334387a144e0ed57207587918da2e6d5a98",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5c6bf898f78042ec6a94351297334325c214f9150542e589845c0dee08bb775d",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:3552eca344650dc7a6ef17f31b8fbe4d00008e174a95835bdac9ca16952aa533",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:946a0d87e3dce48cfc11037b2b5342a711e1dd51099a67ea961d2656bc56476c",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1a201e552dc7478e35084e2f495596358cfd2910654f8c15ae17ab74dcfc12a8",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:978ca0b0e6e1e1e6c66cc71fa72142ad9a970008f3873f20a0f06e814d824d8a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e127d236ca99e0957fec909772768684e3656b3075d99e230554c41e099dcab7",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:37c372b513f8c58859c7e9e61675d2d56ef59980bcfc13ae12858406695b1f5a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:bba7fe7e655e991f427475df027e368f524dcfad1935e93b40708ecfc4a51c3e",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d900e28c315a67d7ec4d21927e97f75b26bb03781d5daf252edb71327f9bf289",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2d52b53b353846052cf43f3cba77f8ed261f313d3462748f33cb57ea70396bec",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:d1cfd5c0019a1cb5a90190aaa0d3e3ae81642c3e9186a2104b2351ca3dd08846",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c426957cb3229ba82855f82110cb1a35085227e7178a8b6ad806778931ffd396",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:db6d7081170fde178cd89f9d9d797af7efa32cc1f7ef0a068c9d60d64264c0fb",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9e70abb0f107e3173bc0703d909140e17596978698af6b99daa11f24b42db60b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:36e9ac6c51fe5945ae430b1c0e69f7c6e56086a125522de78d36fba7ce7fde30",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:07a0676a7b6838c6a581708dd4c1b95e2e2ccd43ac0fcbc4232f8cc0aba44665",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ddf4f2e6d8a57b3c806f535b9387870b457bfc0bff43a2d3557fcfe7a4519e7b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b5c07a34c60807c014b76ee72f3a81246b731b8b60dd33ffd8382951ba8f2a6",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0e810a83ee92259beb3265222508f0521fda45eccd1cb67f20c31940e4f56218",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ff623a84801426156343b7d08cf4fb367a3cb8ab0c966a516157d2258ed4bb0b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9296dc50393063f9b4408cdb57396c1e919debefc839c518fc7bf1f112c4a0da",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:dc443ab484c585176984c14e08b3cfa2bb44bb9e56cf003fd250afeef42cbaa3",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:5950821045f4b22b1068f47f4b84ed2a4218e3ea08d5013fcbcb5a7794e8a2a5",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f398c4f7e5691e761c892fda1745cafabfcb03e032927b2a3095e102fb7ae9bf",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c2a2b808db934e579c752d51c70db6c4f908fec1184eb8b50b3f8b058b23d64e",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9763bca4e83ec7ac10180f54a13fe258cf5e9e6e9dbeb9113397443117b79cda",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ef511049050f20d0e8302b20ee14fd3445c9fc4e2894763fbc28626717b5bdaf",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2b0346456cfffae104825489ad7acca8634cafacebeab5d09c0be457884974e1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:70064023716969ab778d518b09ad510a6769b6592cd8f3a212e9d38225221d96",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:944c4412589074a192be5b886b86fe277360b6ecf1307211e8c3def62b59c796",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4435bcb4c2026213f17e57cf00c38d8771ec3f0a2aca0e2ec7219edc19277ca5",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:1d3819e870878ad5f9e2e1918cd40ead6313bb08eb438678fdc943b1b0b1f4b0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:fa4a9b85e0da59c9a2d5fc2a98b241918429638d7d1caa4bbf70201f5da2972a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2ee18b204d10d0392374c2b6052af4b66b372a40a5324d616255d12fc926cba9",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:eb2dee62e15de9adbb4bc6f3725ef0f8ceb58b1c0e3794ef189331aeb530a85f",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b1ce307ac4d325f65aed7952c634c15680df31bed4c5caaeea3c3541f4e61404",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:e937798afa61212d7aed0dd9bb7e42deaae366ca3462d982de319d181a3f7c27",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:04b9870ab467be670bef5831cf08937af35e0f1e20e42024bc32aeeab854e695",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:25629a98877e844545e7f7616c747889226fcf28a185a6e7cb0d143cbdbab5b6",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:2e94987002e127e59bf506a1450261c287eef69aa9557c71285c3924c2bab97a",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f9082aae9424824186b057ffc837ac2656a8f9c5e736b06762118921aa726eef",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:f24e045e85e89cf31c72042fd24962bb7bd77c3f4947c3d9eb3358b0614d2577",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:089a29bad14866dfba3def28ef51871102e95db952bb6fc13acbcdd258cf08c5",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:ebea521230f016ad74e3e4a0edcc9a7d192f639e6583c38d112c9fe72cbbce02",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:0f39705ed7f3ff14e91128e2bc8e10c38cd84d7086cfa449f84bc69f1295a9c4",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:9d4d93c00ba64ba613e72012f531adfcaa3d902bd8ec3f0310d81d5469499831",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4affb4be5ee4bef943a196b72c8241572470d4d132c0f81a0532903e439cf5d3",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:b106c36d17f66a849b6f2ac21602729c684b635f32f28ec4801815227defa5ed",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c44d2f89857c709b5647f30a24fbba7f329476c71168e7f68866e2d39d43d84b",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:60ebede723784735cebbf51bbd1cc8a1a05a899efc960083c97b7278cf3a1cf4",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:4c23ffa691813fb5c5609c16d6e093ddcfd48bf58715b615ce3f8b4dc3397cb4",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:a69ee782f1d0ce2b2c1edd3f51929da3b135b3eadf1e99c45ec5772305e298c1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:c5dfd703fc7bb2b5c7466139df83f7222c894b1c69091b6e8c3ae14c9b17b3f0",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:84c775f2b53595d7d2752818d67e308f266c094e74c08be852c7ef13612126d1",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "contract",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "references",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "evidence",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": "d001:claim:7564dd9221507c3a4b0d83c0eb99e7308f361a23fd3845a5fdf3389be7ad3a1e",
+      "rule": "semantics",
+      "status": "passed",
+      "target": "claim"
+    },
+    {
+      "reason": null,
+      "record_id": null,
+      "rule": "constraints",
+      "status": "passed",
+      "target": "batch"
+    }
+  ],
+  "schema_version": "2.0"
+}

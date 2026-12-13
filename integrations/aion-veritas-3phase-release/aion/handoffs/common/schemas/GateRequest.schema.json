@@ -1,0 +1,51 @@
+{
+  "$defs": {
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "through_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Through Sequence",
+          "type": "integer"
+        },
+        "valid_at": {
+          "format": "date-time",
+          "title": "Valid At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_at",
+        "through_sequence"
+      ],
+      "title": "Scope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "change_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Change Id",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "prevent.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scope": {
+      "$ref": "#/$defs/Scope"
+    }
+  },
+  "required": [
+    "schema_version",
+    "change_id",
+    "scope"
+  ],
+  "title": "GateRequest",
+  "type": "object"
+}

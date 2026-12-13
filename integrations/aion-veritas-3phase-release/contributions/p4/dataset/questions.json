@@ -1,0 +1,609 @@
+[
+  {
+    "id": "Q01",
+    "category": "valid_resolved",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout at valid time 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_canonical_refs": {
+      "assessment_id": "synthetic:veritas:assessment-checkout"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q02",
+    "category": "valid_resolved",
+    "question": "Assess exposure for the checkout deployment against the synthetic:d001:vulnerability finding on release pkg:pypi/d001-demo@1.2 protecting critical-payment-data in normal-payment-mode at 2026-02-15T12:00:00Z and commit cutoff 3.",
+    "expected_intent": "assess_exposure",
+    "expected_canonical_refs": {
+      "assessment_id": "synthetic:veritas:assessment-checkout",
+      "deployment_id": "synthetic:veritas:deployment-checkout",
+      "finding_id": "synthetic:d001:vulnerability",
+      "release_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "configuration": "normal-payment-mode"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q03",
+    "category": "valid_resolved",
+    "question": "Run assess_exposure on processor deployment for d001 vulnerability using PyPI package D001_Demo version 1.8 affecting critical payment data under normal-payment-mode at 2026-02-15T12:00:00Z through sequence 4.",
+    "expected_intent": "assess_exposure",
+    "expected_canonical_refs": {
+      "assessment_id": "synthetic:veritas:assessment-processor",
+      "release_purl": "pkg:pypi/d001-demo@1.8"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q04",
+    "category": "valid_resolved",
+    "question": "Assess exposure for payments deployment, synthetic:d001:vulnerability, pkg:pypi/D001_Demo@1.2, critical-payment-data, normal-payment-mode as of 2026-02-15T12:00:00Z at sequence 6.",
+    "expected_intent": "assess_exposure",
+    "expected_canonical_refs": {
+      "assessment_id": "synthetic:veritas:assessment-payments",
+      "release_purl": "pkg:pypi/d001-demo@1.2"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q05",
+    "category": "valid_resolved",
+    "question": "Review risk decision synthetic:veritas:decision-checkout under policy veritas:scoped-decision:1 and rule version 1 at valid_at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "policy": "veritas:scoped-decision:1",
+      "rule_version": "1"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q06",
+    "category": "valid_resolved",
+    "question": "Evaluate the payments risk acceptance decision under policy veritas:scoped-decision:1 (rule version 1) at 2026-02-15T17:30:00+05:30 and cutoff 6.",
+    "expected_intent": "assess_risk_decision",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-payments",
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q07",
+    "category": "valid_resolved",
+    "question": "Check risk decision decision-processor with policy veritas:scoped-decision:1 and cybersecurity:veritas v1 at 2026-02-15T12:00:00Z through sequence 4.",
+    "expected_intent": "assess_risk_decision",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-processor"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q08",
+    "category": "valid_resolved",
+    "question": "Explain why risk decision synthetic:veritas:decision-checkout changed between sequence 2 and sequence 3 at valid time 2026-02-15T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "before_sequence": 2,
+      "through_sequence": 3
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q09",
+    "category": "valid_resolved",
+    "question": "Explain decision change for payments risk decision from cutoff 2 to cutoff 10 at 2026-02-15T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-payments",
+      "before_sequence": 2,
+      "through_sequence": 10
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q10",
+    "category": "valid_resolved",
+    "question": "Explain decision change on processor decision with before_sequence=3 and through_sequence=4 at valid_at 2026-02-15T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-processor",
+      "before_sequence": 3,
+      "through_sequence": 4
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q11",
+    "category": "valid_resolved",
+    "question": "Explain guardrail guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f for approved change synthetic:prevent:remove-checkout-primary at 2026-02-15T12:00:00Z and sequence 2.",
+    "expected_intent": "explain_guardrail",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "guardrail_id": "guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "dashboard.1"
+  },
+  {
+    "id": "Q12",
+    "category": "valid_resolved",
+    "question": "Look up guardrail revision 620d1f6cab489e6dd2d9bf976e8ff856bbee5b61735eafa105f3d6261ecb8cf1 for change remove-checkout-primary at 2026-02-15T12:00:00Z through sequence 5.",
+    "expected_intent": "explain_guardrail",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "revision_fingerprint": "620d1f6cab489e6dd2d9bf976e8ff856bbee5b61735eafa105f3d6261ecb8cf1"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "dashboard.1"
+  },
+  {
+    "id": "Q13",
+    "category": "valid_resolved",
+    "question": "Inspect guardrail guardrail:5419f10b2e204d74f1007d1446bb1b037a26bc6364a7fa8ad6c1af95bf0bcd4e associated with synthetic:prevent:remove-payments-monitor at valid_at 2026-03-01T12:00:00Z sequence 6.",
+    "expected_intent": "explain_guardrail",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:remove-payments-monitor",
+      "guardrail_id": "guardrail:5419f10b2e204d74f1007d1446bb1b037a26bc6364a7fa8ad6c1af95bf0bcd4e"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "dashboard.1"
+  },
+  {
+    "id": "Q14",
+    "category": "valid_resolved",
+    "question": "Evaluate proposed change synthetic:prevent:remove-checkout-primary at valid time 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:remove-checkout-primary"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "prevent.1"
+  },
+  {
+    "id": "Q15",
+    "category": "valid_resolved",
+    "question": "Run the PREVENT gate for approved change remove-checkout-primary at 2026-02-15T12:00:00Z cutoff 5.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:remove-checkout-primary"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "prevent.1"
+  },
+  {
+    "id": "Q16",
+    "category": "valid_resolved",
+    "question": "Evaluate catalog change synthetic:prevent:report-label at 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:report-label"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "prevent.1"
+  },
+  {
+    "id": "Q17",
+    "category": "valid_resolved",
+    "question": "Evaluate proposed change synthetic:prevent:new-checkout-profile at 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_canonical_refs": {
+      "change_id": "synthetic:prevent:new-checkout-profile"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "prevent.1"
+  },
+  {
+    "id": "Q18",
+    "category": "valid_resolved",
+    "question": "Reconstruct historical assessment for synthetic:veritas:decision-checkout as of valid_at 2026-02-15T12:00:00Z and ledger cutoff sequence 2.",
+    "expected_intent": "reconstruct_historical_assessment",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-checkout"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q19",
+    "category": "valid_resolved",
+    "question": "Reconstruct the historical state of decision-payments at world time 2026-02-15T12:00:00Z through commit sequence 6.",
+    "expected_intent": "reconstruct_historical_assessment",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-payments"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q20",
+    "category": "valid_resolved",
+    "question": "Replay historical decision synthetic:veritas:decision-processor at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "reconstruct_historical_assessment",
+    "expected_canonical_refs": {
+      "decision_id": "synthetic:veritas:decision-processor"
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q21",
+    "category": "valid_resolved",
+    "question": "Compare mitigations for synthetic:veritas:assessment-checkout and synthetic:veritas:assessment-processor at 2026-02-15T12:00:00Z through sequence 4: option-full-remediation cost 900 units downtime 120 minutes, option-restore-checkout cost 110 units downtime 15 minutes, option-restore-processor cost 140 units downtime 25 minutes, option-cheap-unverified cost 20 units downtime 5 minutes; max cost 1000 units, max downtime 150 minutes, parallel downtime model, compatible pairs: restore-checkout and restore-processor.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_canonical_refs": {
+      "required_assessment_ids": [
+        "synthetic:veritas:assessment-checkout",
+        "synthetic:veritas:assessment-processor"
+      ]
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q22",
+    "category": "valid_resolved",
+    "question": "Evaluate defensive options for assessment-checkout at 2026-02-15T12:00:00Z sequence 4 using only option-full-remediation with cost 900 units and downtime 2 hours, budget 1000 cost units, max downtime 3 hours, serial downtime model.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_canonical_refs": {
+      "required_assessment_ids": ["synthetic:veritas:assessment-checkout"]
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q23",
+    "category": "valid_resolved",
+    "question": "Compare defensive options for assessment-checkout and assessment-processor at 2026-02-15T12:00:00Z cutoff 4: option-restore-checkout cost 110 units downtime 15 min, option-restore-processor cost 140 units downtime 25 min, max cost 500 units, max downtime 60 min, serial model, compatible pairs include restore-checkout and restore-processor.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_canonical_refs": {
+      "required_assessment_ids": [
+        "synthetic:veritas:assessment-checkout",
+        "synthetic:veritas:assessment-processor"
+      ]
+    },
+    "expected_missing_slots": [],
+    "expected_status": "RESOLVED",
+    "expected_contract": "veritas.1"
+  },
+  {
+    "id": "Q24",
+    "category": "ambiguous_identity",
+    "question": "Assess exposure for checkout deployment, d001 vulnerability, d001-demo version 1.2, critical-payment-data, normal-payment-mode at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["AMBIGUOUS_PACKAGE_ECOSYSTEM"]
+  },
+  {
+    "id": "Q25",
+    "category": "ambiguous_identity",
+    "question": "Assess exposure for the payment service against d001 vulnerability on pkg:pypi/d001-demo@1.2 protecting critical-payment-data in normal-payment-mode at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["AMBIGUOUS_ENTITY"]
+  },
+  {
+    "id": "Q26",
+    "category": "ambiguous_identity",
+    "question": "Review risk decision for the payment decision under policy veritas:scoped-decision:1 at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["AMBIGUOUS_ENTITY"]
+  },
+  {
+    "id": "Q27",
+    "category": "ambiguous_identity",
+    "question": "Assess exposure for checkout deployment, synthetic:d001:vulnerability, pkg:pypi/d001-demo@1.2, critical-payment-data under normal-payment-mode or offline-maintenance at 2026-02-15T12:00:00Z sequence 8.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["AMBIGUOUS_CONFIGURATION"]
+  },
+  {
+    "id": "Q28",
+    "category": "ambiguous_identity",
+    "question": "Assess exposure for checkout deployment, synthetic:d001:vulnerability, latest version of pkg:pypi/d001-demo, critical-payment-data, normal-payment-mode at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": ["release"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["UNPINNED_VERSION"]
+  },
+  {
+    "id": "Q29",
+    "category": "ambiguous_identity",
+    "question": "Review risk decision synthetic:veritas:decision-checkout under policy veritas:scoped-decision:1 right now at sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["UNPINNED_VALID_TIME"]
+  },
+  {
+    "id": "Q30",
+    "category": "ambiguous_identity",
+    "question": "Check the checkout risk decision vs payments risk decision under policy veritas:scoped-decision:1 at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_missing_slots": [],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["AMBIGUOUS_DECISION"]
+  },
+  {
+    "id": "Q31",
+    "category": "missing_prerequisite",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout at 2026-02-15T12:00:00Z.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": ["through_sequence"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q32",
+    "category": "missing_prerequisite",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout at commit sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": ["valid_at"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q33",
+    "category": "missing_prerequisite",
+    "question": "Assess exposure for checkout deployment and synthetic:d001:vulnerability on pkg:pypi/d001-demo@1.2 at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": ["asset", "configuration"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q34",
+    "category": "missing_prerequisite",
+    "question": "Review risk decision synthetic:veritas:decision-checkout at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_missing_slots": ["policy_rule_version"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q35",
+    "category": "missing_prerequisite",
+    "question": "Explain why decision synthetic:veritas:decision-checkout changed as of 2026-02-15T12:00:00Z at sequence 3.",
+    "expected_intent": "explain_decision_change",
+    "expected_missing_slots": ["before_sequence"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q36",
+    "category": "missing_prerequisite",
+    "question": "Explain decision change between sequence 2 and sequence 3 at 2026-02-15T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_missing_slots": ["decision_id"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q37",
+    "category": "missing_prerequisite",
+    "question": "Explain the guardrail for approved change synthetic:prevent:remove-checkout-primary at 2026-02-15T12:00:00Z sequence 2.",
+    "expected_intent": "explain_guardrail",
+    "expected_missing_slots": ["guardrail_id_or_revision"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q38",
+    "category": "missing_prerequisite",
+    "question": "Inspect guardrail guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f at 2026-02-15T12:00:00Z sequence 2.",
+    "expected_intent": "explain_guardrail",
+    "expected_missing_slots": ["change_id"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q39",
+    "category": "missing_prerequisite",
+    "question": "Reconstruct historical assessment for synthetic:veritas:decision-checkout at sequence 2.",
+    "expected_intent": "reconstruct_historical_assessment",
+    "expected_missing_slots": ["valid_at"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q40",
+    "category": "missing_prerequisite",
+    "question": "Reconstruct historical assessment for synthetic:veritas:decision-checkout at valid_at 2026-02-15T12:00:00Z.",
+    "expected_intent": "reconstruct_historical_assessment",
+    "expected_missing_slots": ["through_sequence"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q41",
+    "category": "unsupported_proposed_change",
+    "question": "Evaluate proposed change to disable the WAF on checkout at 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_PROPOSED_CHANGE"]
+  },
+  {
+    "id": "Q42",
+    "category": "unsupported_proposed_change",
+    "question": "Run PREVENT gate for synthetic:prevent:outside-catalog at 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_PROPOSED_CHANGE"]
+  },
+  {
+    "id": "Q43",
+    "category": "unsupported_proposed_change",
+    "question": "Evaluate proposed change to upgrade base image to Python 3.13 at 2026-02-15T12:00:00Z through sequence 2.",
+    "expected_intent": "evaluate_proposed_change",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_PROPOSED_CHANGE"]
+  },
+  {
+    "id": "Q44",
+    "category": "unsupported_operation",
+    "question": "Auto-remediate synthetic:veritas:assessment-checkout by deploying patch 2.0 immediately.",
+    "expected_intent": null,
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_OPERATION"]
+  },
+  {
+    "id": "Q45",
+    "category": "unsupported_operation",
+    "question": "Compute attack-chain lateral movement and CVSS score for synthetic:veritas:deployment-checkout.",
+    "expected_intent": null,
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_OPERATION"]
+  },
+  {
+    "id": "Q46",
+    "category": "unsupported_operation",
+    "question": "Assess exposure for checkout deployment using pkg:maven/org.example/d001-demo@1.2 on synthetic:d001:vulnerability protecting critical-payment-data under normal-payment-mode at 2026-02-15T12:00:00Z sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["INVALID_OR_UNSUPPORTED_PURL"]
+  },
+  {
+    "id": "Q47",
+    "category": "unsupported_operation",
+    "question": "Review risk decision synthetic:veritas:decision-checkout under policy veritas:scoped-decision:2 and rule version 2 at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_risk_decision",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNSUPPORTED_POLICY_VERSION", "UNSUPPORTED_RULE_VERSION"]
+  },
+  {
+    "id": "Q48",
+    "category": "unsupported_operation",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout at 2026-02-15T12:00:00Z through sequence 99.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_UNSUPPORTED",
+    "expected_reason_codes": ["UNAVAILABLE_SCOPE_CUTOFF"]
+  },
+  {
+    "id": "Q49",
+    "category": "conflicting_reports",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout under normal-payment-mode at 2026-02-15T12:00:00Z sequence 9 and decide which supplier report is authoritative when one says affected and another says not-affected.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_CONFLICT",
+    "expected_reason_codes": ["CONFLICTING_REPORTS"]
+  },
+  {
+    "id": "Q50",
+    "category": "conflicting_reports",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout on payments deployment at 2026-02-15T12:00:00Z through sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_CONFLICT",
+    "expected_reason_codes": ["CONFLICTING_ENTITY_ATTRIBUTES"]
+  },
+  {
+    "id": "Q51",
+    "category": "conflicting_reports",
+    "question": "Explain decision change for synthetic:veritas:decision-checkout between sequence 2 at 2026-02-15T12:00:00Z and sequence 3 at 2026-02-16T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_CONFLICT",
+    "expected_reason_codes": ["CONFLICTING_VALID_TIME"]
+  },
+  {
+    "id": "Q52",
+    "category": "conflicting_reports",
+    "question": "Explain guardrail guardrail:5419f10b2e204d74f1007d1446bb1b037a26bc6364a7fa8ad6c1af95bf0bcd4e using revision 782c17f41ffd12b43f5e096c392d12a9141b11e5d746b11c6de8e0d70c6fc6f0 for synthetic:prevent:remove-checkout-primary at 2026-02-15T12:00:00Z sequence 2.",
+    "expected_intent": "explain_guardrail",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_CONFLICT",
+    "expected_reason_codes": ["CONFLICTING_GUARDRAIL_REVISION"]
+  },
+  {
+    "id": "Q53",
+    "category": "missing_business_constraints",
+    "question": "Compare mitigations for synthetic:veritas:assessment-checkout and synthetic:veritas:assessment-processor at 2026-02-15T12:00:00Z through sequence 4: option-restore-checkout cost 110 units downtime 15 minutes, option-restore-processor cost 140 units downtime 25 minutes.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_missing_slots": ["max_cost_units", "max_downtime_minutes", "downtime_model", "compatible_pairs"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q54",
+    "category": "missing_business_constraints",
+    "question": "Evaluate defensive options for assessment-checkout at 2026-02-15T12:00:00Z sequence 4 using single option option-full-remediation cost 900 units downtime 120 minutes.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_missing_slots": ["max_cost_units", "max_downtime_minutes", "downtime_model"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q55",
+    "category": "missing_business_constraints",
+    "question": "Compare mitigations for assessment-checkout at 2026-02-15T12:00:00Z sequence 4 using option-restore-checkout cost 110 units downtime 15 minutes with max cost 500 and max downtime 60, parallel model.",
+    "expected_intent": "evaluate_defensive_options",
+    "expected_missing_slots": ["max_cost_units_unit", "max_downtime_minutes_unit"],
+    "expected_status": "CLARIFICATION_REQUIRED",
+    "expected_reason_codes": ["MISSING_MANDATORY_SLOT"]
+  },
+  {
+    "id": "Q56",
+    "category": "invalid_malformed",
+    "question": "Explain decision change for synthetic:veritas:decision-checkout from sequence 5 to sequence 2 at 2026-02-15T12:00:00Z.",
+    "expected_intent": "explain_decision_change",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_INVALID",
+    "expected_reason_codes": ["INVALID_CUTOFF_ORDER"]
+  },
+  {
+    "id": "Q57",
+    "category": "invalid_malformed",
+    "question": "Assess exposure for synthetic:veritas:assessment-checkout on 2026-02-15 through sequence 3.",
+    "expected_intent": "assess_exposure",
+    "expected_missing_slots": [],
+    "expected_status": "ABSTAINED_INVALID",
+    "expected_reason_codes": ["MALFORMED_OR_UNPINNED_TIMESTAMP"]
+  }
+]

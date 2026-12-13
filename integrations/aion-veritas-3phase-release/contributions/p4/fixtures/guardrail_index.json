@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "source": "D004-A common/source/domains/cybersecurity/veritas/prevent/results.json",
+  "guardrail_revisions": [
+    {
+      "guardrail_id": "guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f",
+      "revision_fingerprint": "782c17f41ffd12b43f5e096c392d12a9141b11e5d746b11c6de8e0d70c6fc6f0",
+      "status": "ACTIVE",
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-checkout-boundary",
+      "scope": {
+        "through_sequence": 2,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    },
+    {
+      "guardrail_id": "guardrail:5419f10b2e204d74f1007d1446bb1b037a26bc6364a7fa8ad6c1af95bf0bcd4e",
+      "revision_fingerprint": "e00f6f380ee95f1e5197dfcb07a217c6e92bc4a5d45cb694b6bea7c5d908114a",
+      "status": "ACTIVE",
+      "change_id": "synthetic:prevent:remove-payments-monitor",
+      "decision_id": "synthetic:veritas:decision-payments",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-payments-monitor",
+      "scope": {
+        "through_sequence": 2,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    },
+    {
+      "guardrail_id": "guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f",
+      "revision_fingerprint": "620d1f6cab489e6dd2d9bf976e8ff856bbee5b61735eafa105f3d6261ecb8cf1",
+      "status": "RETIRED",
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-checkout-boundary",
+      "scope": {
+        "through_sequence": 5,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    },
+    {
+      "guardrail_id": "guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f",
+      "revision_fingerprint": "5ef9eff747a69f21e9c5c65a2ad0d05cfd494bd48101cfcf79e2248a8c1de5d7",
+      "status": "ACTIVE",
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-checkout-boundary",
+      "scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    },
+    {
+      "guardrail_id": "guardrail:f72c990a8f74ae678aa53a0a02cfa438aa246c6a565ca0543206c0a325d9ff9f",
+      "revision_fingerprint": "a408497170f33e0350cfd14b59fafee50b511c4d82dbc9205f02945007032f81",
+      "status": "HELD_FOR_REVIEW",
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-checkout-boundary",
+      "scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-03-01T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    },
+    {
+      "guardrail_id": "guardrail:5419f10b2e204d74f1007d1446bb1b037a26bc6364a7fa8ad6c1af95bf0bcd4e",
+      "revision_fingerprint": "bba259fd71c2e8a222bc24ea57fd58148cc465382e045c0d2abfc4e488de9c08",
+      "status": "HELD_FOR_REVIEW",
+      "change_id": "synthetic:prevent:remove-payments-monitor",
+      "decision_id": "synthetic:veritas:decision-payments",
+      "asset_id": "synthetic:veritas:critical-payment-data",
+      "invariant_id": "synthetic:veritas:assumption-payments-monitor",
+      "scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-03-01T12:00:00Z"
+      },
+      "evidence_fresh_until": "2026-02-20T12:00:00Z"
+    }
+  ]
+}

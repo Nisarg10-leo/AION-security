@@ -1,0 +1,113 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_cost_units": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Cost Units",
+          "type": "integer"
+        },
+        "estimated_downtime_minutes": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Downtime Minutes",
+          "type": "integer"
+        },
+        "option_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Option Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "option_id",
+        "estimated_cost_units",
+        "estimated_downtime_minutes"
+      ],
+      "title": "Action",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "actions": {
+      "items": {
+        "$ref": "#/$defs/Action"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "title": "Actions",
+      "type": "array"
+    },
+    "compatible_pairs": {
+      "default": [],
+      "items": {
+        "maxItems": 2,
+        "minItems": 2,
+        "prefixItems": [
+          {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          }
+        ],
+        "type": "array"
+      },
+      "maxItems": 28,
+      "title": "Compatible Pairs",
+      "type": "array"
+    },
+    "downtime_model": {
+      "enum": [
+        "serial",
+        "parallel"
+      ],
+      "title": "Downtime Model",
+      "type": "string"
+    },
+    "max_cost_units": {
+      "maximum": 10000000000,
+      "minimum": 0,
+      "title": "Max Cost Units",
+      "type": "integer"
+    },
+    "max_downtime_minutes": {
+      "maximum": 10000000000,
+      "minimum": 0,
+      "title": "Max Downtime Minutes",
+      "type": "integer"
+    },
+    "required_assessment_ids": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "maxItems": 16,
+      "minItems": 1,
+      "title": "Required Assessment Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "actions",
+    "required_assessment_ids",
+    "max_downtime_minutes",
+    "max_cost_units",
+    "downtime_model"
+  ],
+  "title": "Options",
+  "type": "object"
+}

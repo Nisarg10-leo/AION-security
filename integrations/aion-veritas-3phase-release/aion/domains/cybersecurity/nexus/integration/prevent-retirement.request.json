@@ -1,0 +1,11 @@
+{
+  "query": {
+    "change_id": "synthetic:veritas:nexus-simulate-removing-shared-review",
+    "op": "evaluate_combined_change",
+    "scope": {
+      "through_sequence": 11,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "nexus.1"
+}

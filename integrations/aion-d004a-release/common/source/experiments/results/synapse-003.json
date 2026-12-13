@@ -1,0 +1,437 @@
+{
+  "configuration": "Finite positive binary Horn rules; deterministic clocks; both CORTEX synthetic domains.",
+  "inputs": {
+    "garden": {
+      "canonical_initial_request_sha256": "28bc67ceeefae16d7546287bb7fbef6da85d06e54ec3d361c9a68b021d5cb5b0",
+      "current_rule_sha256": "5197e098596fe8352dbcbf737ce5ee65190dc2edc99d6cc26983aae588dd27b5",
+      "initial_claim_ids": [
+        "garden:backup-assertion",
+        "garden:isolated-assertion",
+        "synthetic:garden:claim-a",
+        "synthetic:garden:claim-b",
+        "synthetic:garden:claim-literal"
+      ],
+      "initial_snapshot": "c1f2692ea2b16bb7a945c2b87ddaa47e1e0a114ece6443c5841a3ee524391b4f",
+      "input_sha256": {
+        "cortex-manifest.json": "b6e9cc3bb932aba94ee5a6e6ca07f89635408327d15e5775fdd074e0e4873200",
+        "ontology.ttl": "ba5ee002611aedbd52eb9c2219223fa52b918f14d78812c1f5ffb47cc7085f07",
+        "records.json": "cb5d28ea734a9c30c2dec8b289af1a20eab7459417c9b0529a894f76b32be072"
+      },
+      "interventions": [
+        "garden:reasoning-remove-flag",
+        "garden:reasoning-remove-backup",
+        "garden:reasoning-restoration",
+        "garden:reasoning-correction",
+        "deactivate:backup-path"
+      ],
+      "ontology_sha256": "36aec84ffea6d160bdb00e0866cb1f446512a90cb22ab8eaca64772a612f4d07",
+      "original_rule_sha256": "a3860b36e2d9dc6e691a0875ad2d355a9f8c2b05757b3bb9688217266fb33c34"
+    },
+    "library": {
+      "canonical_initial_request_sha256": "25bd7e830ceee35a6cf75b35141f82a8e56ae3fd1b275038b9bbd709a9fd1320",
+      "current_rule_sha256": "b30ad35f0d31efd6f00f2a9d88fe6584c1c75c13b979f9556bdbc1f728edbceb",
+      "initial_claim_ids": [
+        "library:backup-assertion",
+        "library:isolated-assertion",
+        "synthetic:library:claim-a",
+        "synthetic:library:claim-b",
+        "synthetic:library:claim-literal"
+      ],
+      "initial_snapshot": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+      "input_sha256": {
+        "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+        "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+        "records.json": "5699bc3e41bf51249505c3297def42f14b30e6e427b0ab25105c2d19f9dcfe3e"
+      },
+      "interventions": [
+        "library:reasoning-remove-flag",
+        "library:reasoning-remove-backup",
+        "library:reasoning-restoration",
+        "library:reasoning-correction",
+        "deactivate:backup-path"
+      ],
+      "ontology_sha256": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "original_rule_sha256": "1d1ffd98fafa6156efa10d5e6fedc87f9f4f64d1647d771e4f406cfcf1605b49"
+    }
+  },
+  "limitations": [
+    "Fixture-specific local times, no performance comparison or downstream reasoning result."
+  ],
+  "results": {
+    "S001": {
+      "garden": {
+        "elapsed_seconds": 0.015986,
+        "expected": {
+          "bounded_proof_complete": true,
+          "qualified": "policy_qualified",
+          "sources_reported": 2,
+          "supported_decisions": 2
+        },
+        "observed": {
+          "bounded_proof_complete": true,
+          "qualified": "policy_qualified",
+          "sources_reported": 2,
+          "supported_decisions": 2
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.01185,
+        "expected": {
+          "bounded_proof_complete": true,
+          "qualified": "policy_qualified",
+          "sources_reported": 2,
+          "supported_decisions": 2
+        },
+        "observed": {
+          "bounded_proof_complete": true,
+          "qualified": "policy_qualified",
+          "sources_reported": 2,
+          "supported_decisions": 2
+        },
+        "passed": true
+      }
+    },
+    "S002": {
+      "garden": {
+        "elapsed_seconds": 0.01347,
+        "expected": {
+          "primary_invalidations": 2,
+          "primary_removed": true,
+          "stale_before_refresh": "STALE"
+        },
+        "observed": {
+          "primary_invalidations": 2,
+          "primary_removed": true,
+          "stale_before_refresh": "STALE"
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.017485,
+        "expected": {
+          "primary_invalidations": 2,
+          "primary_removed": true,
+          "stale_before_refresh": "STALE"
+        },
+        "observed": {
+          "primary_invalidations": 2,
+          "primary_removed": true,
+          "stale_before_refresh": "STALE"
+        },
+        "passed": true
+      }
+    },
+    "S003": {
+      "garden": {
+        "elapsed_seconds": 0.000233,
+        "expected": {
+          "backup_remains": true,
+          "components_reused": 1,
+          "decisions": 1,
+          "status": "SUPPORTED"
+        },
+        "observed": {
+          "backup_remains": true,
+          "components_reused": 1,
+          "decisions": 1,
+          "status": "SUPPORTED"
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.000232,
+        "expected": {
+          "backup_remains": true,
+          "components_reused": 1,
+          "decisions": 1,
+          "status": "SUPPORTED"
+        },
+        "observed": {
+          "backup_remains": true,
+          "components_reused": 1,
+          "decisions": 1,
+          "status": "SUPPORTED"
+        },
+        "passed": true
+      }
+    },
+    "S004": {
+      "garden": {
+        "elapsed_seconds": 0.009135,
+        "expected": {
+          "decisions": 0,
+          "followups": 0,
+          "prior_followups_unsupported": 2
+        },
+        "observed": {
+          "decisions": 0,
+          "followups": 0,
+          "prior_followups_unsupported": 2
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.009857,
+        "expected": {
+          "decisions": 0,
+          "followups": 0,
+          "prior_followups_unsupported": 2
+        },
+        "observed": {
+          "decisions": 0,
+          "followups": 0,
+          "prior_followups_unsupported": 2
+        },
+        "passed": true
+      }
+    },
+    "S005": {
+      "garden": {
+        "elapsed_seconds": 0.000132,
+        "expected": {
+          "circular_edges_after_withdrawal": 0,
+          "grounded_cycle_edges_recorded": true,
+          "target": "UNSUPPORTED"
+        },
+        "observed": {
+          "circular_edges_after_withdrawal": 0,
+          "grounded_cycle_edges_recorded": true,
+          "target": "UNSUPPORTED"
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.000141,
+        "expected": {
+          "circular_edges_after_withdrawal": 0,
+          "grounded_cycle_edges_recorded": true,
+          "target": "UNSUPPORTED"
+        },
+        "observed": {
+          "circular_edges_after_withdrawal": 0,
+          "grounded_cycle_edges_recorded": true,
+          "target": "UNSUPPORTED"
+        },
+        "passed": true
+      }
+    },
+    "S006": {
+      "garden": {
+        "elapsed_seconds": 0.011008,
+        "expected": {
+          "followups": 1,
+          "same_id_restored": true
+        },
+        "observed": {
+          "followups": 1,
+          "same_id_restored": true
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.011049,
+        "expected": {
+          "followups": 1,
+          "same_id_restored": true
+        },
+        "observed": {
+          "followups": 1,
+          "same_id_restored": true
+        },
+        "passed": true
+      }
+    },
+    "S007": {
+      "garden": {
+        "elapsed_seconds": 0.037253,
+        "expected": {
+          "corrected_base_early": false,
+          "corrected_base_later": true,
+          "current_projection_isolated": true,
+          "original_snapshot_unchanged": true,
+          "reasoning_remains_pinned": "pinned_rule_set"
+        },
+        "observed": {
+          "corrected_base_early": false,
+          "corrected_base_later": true,
+          "current_projection_isolated": true,
+          "original_snapshot_unchanged": true,
+          "reasoning_remains_pinned": "pinned_rule_set"
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.043461,
+        "expected": {
+          "corrected_base_early": false,
+          "corrected_base_later": true,
+          "current_projection_isolated": true,
+          "original_snapshot_unchanged": true,
+          "reasoning_remains_pinned": "pinned_rule_set"
+        },
+        "observed": {
+          "corrected_base_early": false,
+          "corrected_base_later": true,
+          "current_projection_isolated": true,
+          "original_snapshot_unchanged": true,
+          "reasoning_remains_pinned": "pinned_rule_set"
+        },
+        "passed": true
+      }
+    },
+    "S008": {
+      "garden": {
+        "elapsed_seconds": 0.013944,
+        "expected": {
+          "decisions": 0,
+          "new_version": "2",
+          "old_pin_reconstructs": true,
+          "rule_invalidation_recorded": true
+        },
+        "observed": {
+          "decisions": 0,
+          "new_version": "2",
+          "old_pin_reconstructs": true,
+          "rule_invalidation_recorded": true
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.01373,
+        "expected": {
+          "decisions": 0,
+          "new_version": "2",
+          "old_pin_reconstructs": true,
+          "rule_invalidation_recorded": true
+        },
+        "observed": {
+          "decisions": 0,
+          "new_version": "2",
+          "old_pin_reconstructs": true,
+          "rule_invalidation_recorded": true
+        },
+        "passed": true
+      }
+    },
+    "S009": {
+      "garden": {
+        "elapsed_seconds": 1e-06,
+        "expected": {
+          "flag-withdrawal": true,
+          "initial": true,
+          "last-ground-withdrawal": true,
+          "pre-correction": true,
+          "restoration": true,
+          "retroactive-correction": true,
+          "rule-deactivation": true
+        },
+        "observed": {
+          "flag-withdrawal": true,
+          "initial": true,
+          "last-ground-withdrawal": true,
+          "pre-correction": true,
+          "restoration": true,
+          "retroactive-correction": true,
+          "rule-deactivation": true
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 1e-06,
+        "expected": {
+          "flag-withdrawal": true,
+          "initial": true,
+          "last-ground-withdrawal": true,
+          "pre-correction": true,
+          "restoration": true,
+          "retroactive-correction": true,
+          "rule-deactivation": true
+        },
+        "observed": {
+          "flag-withdrawal": true,
+          "initial": true,
+          "last-ground-withdrawal": true,
+          "pre-correction": true,
+          "restoration": true,
+          "retroactive-correction": true,
+          "rule-deactivation": true
+        },
+        "passed": true
+      }
+    },
+    "S010": {
+      "garden": {
+        "elapsed_seconds": 0.015746,
+        "expected": {
+          "historical_equality_after_replay": true,
+          "initial_has_grounded_proofs": true
+        },
+        "observed": {
+          "historical_equality_after_replay": true,
+          "initial_has_grounded_proofs": true
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.01286,
+        "expected": {
+          "historical_equality_after_replay": true,
+          "initial_has_grounded_proofs": true
+        },
+        "observed": {
+          "historical_equality_after_replay": true,
+          "initial_has_grounded_proofs": true
+        },
+        "passed": true
+      }
+    },
+    "S011": {
+      "garden": {
+        "elapsed_seconds": 0.010294,
+        "expected": {
+          "fresh_read": "EVALUATION_INCOMPLETE",
+          "inference": "EVALUATION_INCOMPLETE",
+          "partial_results": 0,
+          "proof_partial_steps": 0,
+          "proof_truncated": true,
+          "recovers": "COMPLETE"
+        },
+        "observed": {
+          "fresh_read": "EVALUATION_INCOMPLETE",
+          "inference": "EVALUATION_INCOMPLETE",
+          "partial_results": 0,
+          "proof_partial_steps": 0,
+          "proof_truncated": true,
+          "recovers": "COMPLETE"
+        },
+        "passed": true
+      },
+      "library": {
+        "elapsed_seconds": 0.014903,
+        "expected": {
+          "fresh_read": "EVALUATION_INCOMPLETE",
+          "inference": "EVALUATION_INCOMPLETE",
+          "partial_results": 0,
+          "proof_partial_steps": 0,
+          "proof_truncated": true,
+          "recovers": "COMPLETE"
+        },
+        "observed": {
+          "fresh_read": "EVALUATION_INCOMPLETE",
+          "inference": "EVALUATION_INCOMPLETE",
+          "partial_results": 0,
+          "proof_partial_steps": 0,
+          "proof_truncated": true,
+          "recovers": "COMPLETE"
+        },
+        "passed": true
+      }
+    }
+  },
+  "versions": {
+    "pydantic": "2.14.4",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  }
+}

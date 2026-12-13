@@ -1,0 +1,3140 @@
+{
+  "accepted_commit": null,
+  "analytical": null,
+  "context": {
+    "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+    "ontology_version": "https://aion.example/cybersecurity/veritas-v1",
+    "policy": "veritas:scoped-decision:1",
+    "rule_pin": {
+      "fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "rule_set_id": "cybersecurity:veritas",
+      "version": "1"
+    },
+    "scope": {
+      "through_sequence": 2,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "snapshot_fingerprint": "b9532c917cd723037ed6e2dc997f8bd31b6843c69dfcba4f680ed86ec1f48841"
+  },
+  "decision_changes": [],
+  "decisions": [
+    {
+      "assumptions": [
+        {
+          "assumption_id": "synthetic:veritas:assumption-checkout-boundary",
+          "citations": [
+            {
+              "claim_id": "d001:claim:1cff34e203f0331005af53dd4aa3cb7b089fb2858bb94283ef1dda9baae45e8f",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:562808136a8d247ee9369d709b77a28b5924e04cfa2022e104c1eb8c896763e1",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:704042db4b5f4a17a0ec6e440c24d7e002935ba8cf98976837de3c1f861e56d2",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:83dc1d0ed445d34fb249a8203a111a002ec269f53310de916a766d9fdc8a881d",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:8c57d255b43ed00cb54c43c44c336d4b87bd3f40c8c0dd4cba421e40e0007d8a",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:a0cd975ec254f0cd60f66db67948cd7c10a30e0b106b4787d291274a9d2cfa2b",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:a5aab1ce52326ce686b0b6af15269539b945440d9cf338183b34107240210181",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:b49e2f26dbf2eeaf2da2c4b3df40e55d30c2b149efbe61052632cbcf900a07a1",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:c85258efea20076af2fe7fb177eced919ace6691f04c12338c692874828293ba",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:cf6b1571f98be737dfad34eeb5dd25941996531a5f51016ee694337bffb16198",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:df371345726eecdb9760b594375961a45a626f771fcfa6b5a14d81ed2746f596",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:eac53c1beb06e8010546032cee20b00ab70e74b6c55e3aa5fc91b4f6ce47f0b6",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            },
+            {
+              "claim_id": "d001:claim:ef0598b07e9613c7f6381bf4c9c226a11b0200d707833e4741439ece4f9fa45e",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-pass",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+            }
+          ],
+          "control_id": "synthetic:veritas:control-checkout-boundary",
+          "independent_sources": [
+            "checkout-pass"
+          ],
+          "state": "SUPPORTED",
+          "support_expires_at": "2026-02-20T12:00:00Z",
+          "supporting_controls": [
+            "synthetic:veritas:control-checkout-boundary"
+          ]
+        },
+        {
+          "assumption_id": "synthetic:veritas:assumption-checkout-monitor",
+          "citations": [
+            {
+              "claim_id": "d001:claim:01368f7af92f79d1b4706e9fbec4925c16d3f6926402c7a277adef894d559b1c",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:252ea291f7ebcb48439bd80a22904c015488e71a14bc62b8362115b707b0e114",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:31affa6956277d27494a8448042ec70f015537e4c00331c88c42c08b39dee7ca",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:4ac8b290079f8b775efcea9edda33c1e5cb60d97dd9ef5c2308a4af8db132ff1",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:4ccc186673f575ac48012674f670d139b0fb93a2da5c05d0fdef39b285c64a51",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:958e8aa66537156bfff6d1fd616482ed51cd2d613a93520c47978494f5f7380a",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:aa2791eff1ccd97095766a16be3397aea7e11e483834e570ba5a73563e6b59bf",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:b9233e09bc1667c4e777e2e3f373b788bba05942c30bc5ec210187439c4ac8be",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:cb8523703aed49f93fb81aa7e4c699821a305fb3ef052a6d56070045961ac95f",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:e528131f2aef2662a466ff62714a2f48bac7cd53b57187daa65079fd8142b087",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:f1fb4e4872dfaca51b351ed19da9be771ffca0487592adb161e1fdc35d261440",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            },
+            {
+              "claim_id": "d001:claim:fc8893c58cadc4ea4bf93ea0003a13ce9322ac092d3c545848434f4bc4ae58c5",
+              "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+              "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+            }
+          ],
+          "control_id": "synthetic:veritas:control-checkout-monitor",
+          "independent_sources": [
+            "checkout-monitor"
+          ],
+          "state": "SUPPORTED",
+          "support_expires_at": "2026-02-20T12:00:00Z",
+          "supporting_controls": [
+            "synthetic:veritas:control-checkout-monitor"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:01368f7af92f79d1b4706e9fbec4925c16d3f6926402c7a277adef894d559b1c",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:1a3e2c7a18008ff12361adf254d8f4dc3f1da924b6013628fa8baf2de3d949bd",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:1cff34e203f0331005af53dd4aa3cb7b089fb2858bb94283ef1dda9baae45e8f",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:21eea844f78ba3681f11a1b75afc7287a7ca454aa568bca87170accd8b8939cb",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:223865235acc765df13b6b13865b4b6a5276fa508b61e26dce5b1ea938d96663",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:2513c793bc9594fabf31495cb167b5ec1d5a1938d48c26598ddadbff876aaabf",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:252ea291f7ebcb48439bd80a22904c015488e71a14bc62b8362115b707b0e114",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:2710dfdb149c72fe0748d87747fa8fda500f0a81581bf207b34b7d6fb3838cc2",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:309f9fef6d06b331323f48c95dd6526b3248ff25d89325f6bd59a7d3b6724aec",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:31affa6956277d27494a8448042ec70f015537e4c00331c88c42c08b39dee7ca",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:43d26240c187789c011e3927f322c720f81387b4cede90a3cfaf7329f238509b",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:4ac8b290079f8b775efcea9edda33c1e5cb60d97dd9ef5c2308a4af8db132ff1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:4ccc186673f575ac48012674f670d139b0fb93a2da5c05d0fdef39b285c64a51",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:52094a3cf4f97af8849bebf6c0999495aed906af9046de0e67b2c3ed0a56077e",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:526c46379d11d2eae86b226149a474418ffc2f981c4dfb67a8a2b296cd1e31cb",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:562808136a8d247ee9369d709b77a28b5924e04cfa2022e104c1eb8c896763e1",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:704042db4b5f4a17a0ec6e440c24d7e002935ba8cf98976837de3c1f861e56d2",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:76c481f891a472207d3340e34cad50f655fe54dcfcfa211655755535e01251b4",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:81a759d03d05460cca4bfafde89e5cf9d5f9bfce38bc64ec30382474c75dc346",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:83dc1d0ed445d34fb249a8203a111a002ec269f53310de916a766d9fdc8a881d",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:8c57d255b43ed00cb54c43c44c336d4b87bd3f40c8c0dd4cba421e40e0007d8a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:94ce89b9dd59933d3496b0ebcd1f604e6643f84b84ffcf76fea2f88404a0bd69",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:958e8aa66537156bfff6d1fd616482ed51cd2d613a93520c47978494f5f7380a",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:9acccd8420f36be5281fae23e6b7723aa000405ec3d7ece9c7973ba2b72739ec",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:a0cd975ec254f0cd60f66db67948cd7c10a30e0b106b4787d291274a9d2cfa2b",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:a5aab1ce52326ce686b0b6af15269539b945440d9cf338183b34107240210181",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:aa2791eff1ccd97095766a16be3397aea7e11e483834e570ba5a73563e6b59bf",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:b49e2f26dbf2eeaf2da2c4b3df40e55d30c2b149efbe61052632cbcf900a07a1",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:b4a1e22b563b0b84475ad4ac680aa07f41a170b92f3a011c6c1f54206a414f86",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:b9233e09bc1667c4e777e2e3f373b788bba05942c30bc5ec210187439c4ac8be",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:bf7c57b07d6791db0fc088fc1a98d18484f244dd59df791bacdef07181c6ea46",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:c2ae5b71ddfc8d8fc0b667f372e932d4958e393f808fc56fdafb5af7a654bd8c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:c3ccaecfdc890fd589ba059b40bf6f2c4c8c93369957ff63bf5f23a5058bfdd1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:c85258efea20076af2fe7fb177eced919ace6691f04c12338c692874828293ba",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:cb8523703aed49f93fb81aa7e4c699821a305fb3ef052a6d56070045961ac95f",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:cf6b1571f98be737dfad34eeb5dd25941996531a5f51016ee694337bffb16198",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:d0b99de57a2b82ac126e988d8a7d430fdefa72ea0b88a5cb001b49a0c4fa4a44",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:df371345726eecdb9760b594375961a45a626f771fcfa6b5a14d81ed2746f596",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e17201c581ffe6eee87253d4ce43137be4976ae9bbfae92328e5429092f7089c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e528131f2aef2662a466ff62714a2f48bac7cd53b57187daa65079fd8142b087",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e7d9e470ba0c9a84fb3ae2e3a96ac188dbf5561b214723c50cf7abe32a6f91b8",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e86fce7dd738dae2546936cd77066a352eec2c2c4316b13f8152ff5c6ea0debd",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:ea5b48f1970de5fe9005c106532fc49196d7ca79bbcffcee383659453cd5fb92",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:eac53c1beb06e8010546032cee20b00ab70e74b6c55e3aa5fc91b4f6ce47f0b6",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:ef0598b07e9613c7f6381bf4c9c226a11b0200d707833e4741439ece4f9fa45e",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-pass",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+        },
+        {
+          "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f1fb4e4872dfaca51b351ed19da9be771ffca0487592adb161e1fdc35d261440",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        },
+        {
+          "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:fc8893c58cadc4ea4bf93ea0003a13ce9322ac092d3c545848434f4bc4ae58c5",
+          "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+          "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+        }
+      ],
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "exposure": {
+        "applicability_supported": true,
+        "assessment_id": "synthetic:veritas:assessment-checkout",
+        "asset_relevance_supported": true,
+        "business_asset_id": "synthetic:veritas:critical-payment-data",
+        "citations": [
+          {
+            "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:01368f7af92f79d1b4706e9fbec4925c16d3f6926402c7a277adef894d559b1c",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:1a3e2c7a18008ff12361adf254d8f4dc3f1da924b6013628fa8baf2de3d949bd",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:1cff34e203f0331005af53dd4aa3cb7b089fb2858bb94283ef1dda9baae45e8f",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:21eea844f78ba3681f11a1b75afc7287a7ca454aa568bca87170accd8b8939cb",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:252ea291f7ebcb48439bd80a22904c015488e71a14bc62b8362115b707b0e114",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:31affa6956277d27494a8448042ec70f015537e4c00331c88c42c08b39dee7ca",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:43d26240c187789c011e3927f322c720f81387b4cede90a3cfaf7329f238509b",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:4ac8b290079f8b775efcea9edda33c1e5cb60d97dd9ef5c2308a4af8db132ff1",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:4ccc186673f575ac48012674f670d139b0fb93a2da5c05d0fdef39b285c64a51",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:52094a3cf4f97af8849bebf6c0999495aed906af9046de0e67b2c3ed0a56077e",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:526c46379d11d2eae86b226149a474418ffc2f981c4dfb67a8a2b296cd1e31cb",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:562808136a8d247ee9369d709b77a28b5924e04cfa2022e104c1eb8c896763e1",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:704042db4b5f4a17a0ec6e440c24d7e002935ba8cf98976837de3c1f861e56d2",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:81a759d03d05460cca4bfafde89e5cf9d5f9bfce38bc64ec30382474c75dc346",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:83dc1d0ed445d34fb249a8203a111a002ec269f53310de916a766d9fdc8a881d",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:8c57d255b43ed00cb54c43c44c336d4b87bd3f40c8c0dd4cba421e40e0007d8a",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:94ce89b9dd59933d3496b0ebcd1f604e6643f84b84ffcf76fea2f88404a0bd69",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:958e8aa66537156bfff6d1fd616482ed51cd2d613a93520c47978494f5f7380a",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:9acccd8420f36be5281fae23e6b7723aa000405ec3d7ece9c7973ba2b72739ec",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:a0cd975ec254f0cd60f66db67948cd7c10a30e0b106b4787d291274a9d2cfa2b",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:a5aab1ce52326ce686b0b6af15269539b945440d9cf338183b34107240210181",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:aa2791eff1ccd97095766a16be3397aea7e11e483834e570ba5a73563e6b59bf",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:b49e2f26dbf2eeaf2da2c4b3df40e55d30c2b149efbe61052632cbcf900a07a1",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:b9233e09bc1667c4e777e2e3f373b788bba05942c30bc5ec210187439c4ac8be",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:c85258efea20076af2fe7fb177eced919ace6691f04c12338c692874828293ba",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:cb8523703aed49f93fb81aa7e4c699821a305fb3ef052a6d56070045961ac95f",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:cf6b1571f98be737dfad34eeb5dd25941996531a5f51016ee694337bffb16198",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:d0b99de57a2b82ac126e988d8a7d430fdefa72ea0b88a5cb001b49a0c4fa4a44",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:df371345726eecdb9760b594375961a45a626f771fcfa6b5a14d81ed2746f596",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:e528131f2aef2662a466ff62714a2f48bac7cd53b57187daa65079fd8142b087",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:e86fce7dd738dae2546936cd77066a352eec2c2c4316b13f8152ff5c6ea0debd",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:eac53c1beb06e8010546032cee20b00ab70e74b6c55e3aa5fc91b4f6ce47f0b6",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:ef0598b07e9613c7f6381bf4c9c226a11b0200d707833e4741439ece4f9fa45e",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-pass",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-pass",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-pass",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-pass"
+          },
+          {
+            "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f1fb4e4872dfaca51b351ed19da9be771ffca0487592adb161e1fdc35d261440",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          },
+          {
+            "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:fc8893c58cadc4ea4bf93ea0003a13ce9322ac092d3c545848434f4bc4ae58c5",
+            "evidence_id": "synthetic:d001:evidence-veritas-checkout-monitor",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-checkout-monitor",
+            "source_record_id": "synthetic:d001:record-veritas-checkout-monitor",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-checkout-monitor"
+          }
+        ],
+        "deployment_id": "synthetic:veritas:deployment-checkout",
+        "proof_ids": [
+          "why:0d92c2f0511dfa42217c551b51ab766b97578a2487f4b8fcb16dbddcda6ec720",
+          "why:602303ad5883cf942f6f8839ac66ea2f0ff0951b151697347417d1d93121f1a0",
+          "why:6353e3c15f79f79fb6c15c0d28942e801cf8d8600cb5f0d215f6655068011a83",
+          "why:b036b7ca978270b59b7cc1b3517cc1612e0ae66cb49d8b9069d53642ff52245d",
+          "why:ddbfd6ac6f82902f1e96e6a7fc1481d337ce9cc558b2619609bb0272b1e8b8a1"
+        ],
+        "reasons": [
+          "every required scoped control has sufficient evidence"
+        ],
+        "release_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+        "status": "MITIGATED_UNDER_POLICY",
+        "vulnerability_id": "synthetic:d001:vulnerability"
+      },
+      "made_at": "2026-02-10T12:00:00Z",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "reasons": [
+        "every mandatory assumption is supported under the recorded policy"
+      ],
+      "recorded_ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+      "recorded_policy": "veritas:scoped-decision:1",
+      "recorded_rule_fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "residual_risk": "Synthetic owner accepts residual risk pending scheduled review.",
+      "review_by": "2026-03-01T12:00:00Z",
+      "revision": 1,
+      "status": "SUPPORTED_UNDER_POLICY"
+    },
+    {
+      "assumptions": [
+        {
+          "assumption_id": "synthetic:veritas:assumption-payments-monitor",
+          "citations": [
+            {
+              "claim_id": "d001:claim:11781d31fb6bd9c9603b2f3445b3745b9bbf5e85441b84fba0eff5acffd058d2",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:417765c93a9e17fbb49b3f211ebeaa05e6ecc6fa795698b57e3da1369a1379a5",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:4a4303fdca928f13a47aeb50cd7a24cb205c0d2ebfb0cc5a20f7e2556b528d3a",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:4a9b522d4a197a59612925c5bfd9b8294916fe4a4dca693c6a919055b5a25b43",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:70933405ce1cb4fc0c9bb23972f40d670725aafa13c9e04f1479be8988585817",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:7c26aeb57d8b8862088f13f47b5fa64bd020cd3cdb6606f9abe19ddd30c56ad2",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:7ebb948f7b45f42ab7c9b379ff7a3af9f754e0fcc15f0ba1f86a0f6f51918627",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:864e617973155f50708182044095bc1ff139254613e8606a2b35c131f76a6639",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:867a64b19901d340470aaa7de013f25d942a2600bb7072f908ff9878d3a9bfe0",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:8b3576fdb05c356831dba2fb38de7b64e989fbd6dd38a50f0da259a0711e5907",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:9116e541dae5218d26c9547b8f706695aa9fc95831385372dd41282c2fdbc369",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:9f0119909520c0eff7b5d380ba0c2898d6880553d1e1c91edb073aa9b505ee56",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:a2f8b33cfe34ca00d7f4af46cd10eb985ac4c4902e390e0d758f0520a04d917a",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:a356299d8b6c5ed61f0835ba4544510814a4ef4322f39edaf6a4fe842cbe6710",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:c4299d42f66f0d8fbcc6c20840470ece5504d88b3847d851b65e70d0e3a08d24",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:d1d86a818c9ba7d80d41889f6e3409d1abd81c15b29a844cd292cc77ad11e894",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:d399d66cd8af837d93c5300700d321e4040d9fa121a6c159eebfcdd73553f7ff",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:d6d90574ffea5a59bb818b4c25735582f5eff6a5f48cb4b31b67d5647728774b",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:f8224e81bc8c2825a759d188209dd85a89e497bae766a5ff0637ae5701fd1f4a",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            },
+            {
+              "claim_id": "d001:claim:fb405b0902866164c268de72bd64011aecdcd2ae07487e10e46825beddfaa1f4",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-a",
+              "source_record_id": "synthetic:d001:record-veritas-payments-a",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+            },
+            {
+              "claim_id": "d001:claim:fe617add7b599c677634a1484a5ddc495c04bc50b1614b5b43874c22c8220873",
+              "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-payments-b",
+              "source_record_id": "synthetic:d001:record-veritas-payments-b",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+            }
+          ],
+          "control_id": "synthetic:veritas:control-payments-monitor",
+          "independent_sources": [
+            "payments-a",
+            "payments-b"
+          ],
+          "state": "SUPPORTED",
+          "support_expires_at": "2026-02-20T12:00:00Z",
+          "supporting_controls": [
+            "synthetic:veritas:control-payments-monitor"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:0f5f5acba89f1663c11492882f8b911d25773fce05ce43fed5d9d664388329d9",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:11781d31fb6bd9c9603b2f3445b3745b9bbf5e85441b84fba0eff5acffd058d2",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:15c7a87416e52b91f3fde0239791aaacc59d95ba4f40d02ea10f939fe0b3535d",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:31fd3422ed9722174b5875440098100ebd916d08c0bb637c3d99c4232557d220",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:417765c93a9e17fbb49b3f211ebeaa05e6ecc6fa795698b57e3da1369a1379a5",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:454ca64a7394f5e9b1edf70e87b2672703bec5064e451ab4a914b8a240c97976",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:49be33c960b9d80af1d8c0dbaf336e6ecb0bff857839bc2cdc680fba613a1182",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:4a4303fdca928f13a47aeb50cd7a24cb205c0d2ebfb0cc5a20f7e2556b528d3a",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:4a9b522d4a197a59612925c5bfd9b8294916fe4a4dca693c6a919055b5a25b43",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:54226a4450ac99475a5fd8b5af409e47b3304b4ec89f32e32081b5efc48d43c3",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:609c90d17ad0d9f5d24de2b4eda2e8c59a47321a236e14b9e2b40d170b3ab3cd",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:70933405ce1cb4fc0c9bb23972f40d670725aafa13c9e04f1479be8988585817",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:7c26aeb57d8b8862088f13f47b5fa64bd020cd3cdb6606f9abe19ddd30c56ad2",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:7c42df22682c39e05fa8daabf4f53c9819968786e07c6bfb27aaafe7e654b031",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:7ebb948f7b45f42ab7c9b379ff7a3af9f754e0fcc15f0ba1f86a0f6f51918627",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:8107669e9949999b496e2c542d2790c0ec11c28be0887f3c8f00d6e7ce98d591",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:864e617973155f50708182044095bc1ff139254613e8606a2b35c131f76a6639",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:867a64b19901d340470aaa7de013f25d942a2600bb7072f908ff9878d3a9bfe0",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+        },
+        {
+          "claim_id": "d001:claim:8b3576fdb05c356831dba2fb38de7b64e989fbd6dd38a50f0da259a0711e5907",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:8bf3148d2432789351059bdacb250f709e1017d201a33ba4cf8926eb236ae3b5",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:9116e541dae5218d26c9547b8f706695aa9fc95831385372dd41282c2fdbc369",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:91b85ffe6ac28abc4b0611b475e8b80de5338f0293f113c705042f4bd7305220",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:9f0119909520c0eff7b5d380ba0c2898d6880553d1e1c91edb073aa9b505ee56",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:a2f8b33cfe34ca00d7f4af46cd10eb985ac4c4902e390e0d758f0520a04d917a",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:a356299d8b6c5ed61f0835ba4544510814a4ef4322f39edaf6a4fe842cbe6710",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:a3fb43ff40bbc0b94fc5ebec96ea31fff1c3649d6f729c35a028a85e52226a9f",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:b1a111b24fd5593524dee841407d415fdb960aaa55a71992a8aacf48d0711fa7",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:b354d4045dddc140d48495f6a26cb8a6c27b883619c327ac4848212b9f1e2917",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:bb7c260e8d1a68469bade8c2f95fb25daa4aaa18e548b6e6240dab07fb76746a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:c4299d42f66f0d8fbcc6c20840470ece5504d88b3847d851b65e70d0e3a08d24",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:cfb6154ebb3d76d7377ce00fcc22af92e5cc8b8a025e8e3f8dc72e33f1d66c4c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:d1d86a818c9ba7d80d41889f6e3409d1abd81c15b29a844cd292cc77ad11e894",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:d3426e0746d9c60c75ac42c9b5be9e44aeaa9f3004fbaf36e2d22648fcd0b2b6",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:d399d66cd8af837d93c5300700d321e4040d9fa121a6c159eebfcdd73553f7ff",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:d6696c3d0788daa70beea26e29a70cbd20494cde44957a0dadf815166e57b6cd",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:d6cc0f7a514c3d29a007d9f2b22e5a23be7b463d46b4cf88bca290dbd6809e9b",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:d6d90574ffea5a59bb818b4c25735582f5eff6a5f48cb4b31b67d5647728774b",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f53551cb2d555ea333b4b752f492200960e0f080053a1037ba286f9744e9fe1a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:f8224e81bc8c2825a759d188209dd85a89e497bae766a5ff0637ae5701fd1f4a",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        },
+        {
+          "claim_id": "d001:claim:fb405b0902866164c268de72bd64011aecdcd2ae07487e10e46825beddfaa1f4",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-a",
+          "source_record_id": "synthetic:d001:record-veritas-payments-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+        },
+        {
+          "claim_id": "d001:claim:fc006a2df3e3e66a317d074b8e52dbae96288a3c7280bd0a9bbbaefc7444a39f",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:fe617add7b599c677634a1484a5ddc495c04bc50b1614b5b43874c22c8220873",
+          "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-payments-b",
+          "source_record_id": "synthetic:d001:record-veritas-payments-b",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+        }
+      ],
+      "decision_id": "synthetic:veritas:decision-payments",
+      "exposure": {
+        "applicability_supported": true,
+        "assessment_id": "synthetic:veritas:assessment-payments",
+        "asset_relevance_supported": true,
+        "business_asset_id": "synthetic:veritas:critical-payment-data",
+        "citations": [
+          {
+            "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:0f5f5acba89f1663c11492882f8b911d25773fce05ce43fed5d9d664388329d9",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:11781d31fb6bd9c9603b2f3445b3745b9bbf5e85441b84fba0eff5acffd058d2",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:15c7a87416e52b91f3fde0239791aaacc59d95ba4f40d02ea10f939fe0b3535d",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:417765c93a9e17fbb49b3f211ebeaa05e6ecc6fa795698b57e3da1369a1379a5",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:454ca64a7394f5e9b1edf70e87b2672703bec5064e451ab4a914b8a240c97976",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:4a4303fdca928f13a47aeb50cd7a24cb205c0d2ebfb0cc5a20f7e2556b528d3a",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:4a9b522d4a197a59612925c5bfd9b8294916fe4a4dca693c6a919055b5a25b43",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:54226a4450ac99475a5fd8b5af409e47b3304b4ec89f32e32081b5efc48d43c3",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:70933405ce1cb4fc0c9bb23972f40d670725aafa13c9e04f1479be8988585817",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:7c26aeb57d8b8862088f13f47b5fa64bd020cd3cdb6606f9abe19ddd30c56ad2",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:7ebb948f7b45f42ab7c9b379ff7a3af9f754e0fcc15f0ba1f86a0f6f51918627",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:8107669e9949999b496e2c542d2790c0ec11c28be0887f3c8f00d6e7ce98d591",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:864e617973155f50708182044095bc1ff139254613e8606a2b35c131f76a6639",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:867a64b19901d340470aaa7de013f25d942a2600bb7072f908ff9878d3a9bfe0",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+            "evidence_id": "synthetic:d001:evidence-b1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-b",
+            "source_record_id": "synthetic:d001:record-advisory-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-b1"
+          },
+          {
+            "claim_id": "d001:claim:8b3576fdb05c356831dba2fb38de7b64e989fbd6dd38a50f0da259a0711e5907",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:8bf3148d2432789351059bdacb250f709e1017d201a33ba4cf8926eb236ae3b5",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:9116e541dae5218d26c9547b8f706695aa9fc95831385372dd41282c2fdbc369",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:9f0119909520c0eff7b5d380ba0c2898d6880553d1e1c91edb073aa9b505ee56",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:a2f8b33cfe34ca00d7f4af46cd10eb985ac4c4902e390e0d758f0520a04d917a",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:a356299d8b6c5ed61f0835ba4544510814a4ef4322f39edaf6a4fe842cbe6710",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:a3fb43ff40bbc0b94fc5ebec96ea31fff1c3649d6f729c35a028a85e52226a9f",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:b1a111b24fd5593524dee841407d415fdb960aaa55a71992a8aacf48d0711fa7",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:c4299d42f66f0d8fbcc6c20840470ece5504d88b3847d851b65e70d0e3a08d24",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:d1d86a818c9ba7d80d41889f6e3409d1abd81c15b29a844cd292cc77ad11e894",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:d399d66cd8af837d93c5300700d321e4040d9fa121a6c159eebfcdd73553f7ff",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:d6d90574ffea5a59bb818b4c25735582f5eff6a5f48cb4b31b67d5647728774b",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f53551cb2d555ea333b4b752f492200960e0f080053a1037ba286f9744e9fe1a",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:f8224e81bc8c2825a759d188209dd85a89e497bae766a5ff0637ae5701fd1f4a",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          },
+          {
+            "claim_id": "d001:claim:fb405b0902866164c268de72bd64011aecdcd2ae07487e10e46825beddfaa1f4",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-a",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-a",
+            "source_record_id": "synthetic:d001:record-veritas-payments-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-a"
+          },
+          {
+            "claim_id": "d001:claim:fc006a2df3e3e66a317d074b8e52dbae96288a3c7280bd0a9bbbaefc7444a39f",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:fe617add7b599c677634a1484a5ddc495c04bc50b1614b5b43874c22c8220873",
+            "evidence_id": "synthetic:d001:evidence-veritas-payments-b",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-payments-b",
+            "source_record_id": "synthetic:d001:record-veritas-payments-b",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-payments-b"
+          }
+        ],
+        "deployment_id": "synthetic:veritas:deployment-payments",
+        "proof_ids": [
+          "why:447fb2134fa880e99154962c64492a48b0a34db755cd18720cdaad61a3831946",
+          "why:50e3276eec4cbbccae3442dd35cf72f6ae40726cb07917eafcc46a490c93672f",
+          "why:602303ad5883cf942f6f8839ac66ea2f0ff0951b151697347417d1d93121f1a0",
+          "why:6353e3c15f79f79fb6c15c0d28942e801cf8d8600cb5f0d215f6655068011a83",
+          "why:ef310bd5171bb51b63cc20162b4ee8a0411f45edd10c9038a3c00b4dfc3404ab"
+        ],
+        "reasons": [
+          "every required scoped control has sufficient evidence"
+        ],
+        "release_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+        "status": "MITIGATED_UNDER_POLICY",
+        "vulnerability_id": "synthetic:d001:vulnerability"
+      },
+      "made_at": "2026-02-10T12:00:00Z",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "reasons": [
+        "every mandatory assumption is supported under the recorded policy"
+      ],
+      "recorded_ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+      "recorded_policy": "veritas:scoped-decision:1",
+      "recorded_rule_fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "residual_risk": "Synthetic owner accepts residual risk pending scheduled review.",
+      "review_by": "2026-03-01T12:00:00Z",
+      "revision": 1,
+      "status": "SUPPORTED_UNDER_POLICY"
+    },
+    {
+      "assumptions": [
+        {
+          "assumption_id": "synthetic:veritas:assumption-processor-boundary",
+          "citations": [
+            {
+              "claim_id": "d001:claim:057ebf95d8248c7ccde30302cfee780a4d1ae8b9219feec23c307f0db203409a",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:2ac76c0982f4cf2af7ced9f7a00e92535cf7197c323b6bebb8c478562bb6ad55",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:2df831aa9bc65fb94903848fe8cb6c7cc6bd47d462f33a21eec8595ef8195ae3",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:36e30f99bc7fab3fd11e1134fdafc87806df9c1e9ac1713b354265ecf3682d39",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:5629bb6691a90e18dea2d3279f113c832fc1509d863b339487c73bf3bf2b2da0",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:73bc0f66a204491d72c1655a4767b70e818ecad740ae5313d0130033323b432e",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:968a95726973da9a22ddbac826c3b3f91f976447e0aca76e9605fd81409a6198",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:adc660799569f4077e48118f8a6534b2e217bbc6657c9f550e9f4b2722aba8c2",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:ca25ad2c2b1c99e67b3c15df41608e4b2eb743c0401872aaba1fa6cf42bea69b",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:da51bb4108372ce5c6a651817967c9d76ca1d1e891d30f33d2a969fbff90f94d",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            },
+            {
+              "claim_id": "d001:claim:db45ff7b2d0c00e34b69dc340d6529d70f0deb80ffa22aeab36ae08abd1b4aab",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:e3dbdc7e9038583a2bc58f8eb83f2000ec97d356599f38f5d48a26a17179f451",
+              "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-processor-fail",
+              "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+            },
+            {
+              "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "observed_at": "2026-02-10T12:00:00Z",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory",
+              "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+            }
+          ],
+          "control_id": "synthetic:veritas:control-processor-boundary",
+          "independent_sources": [],
+          "state": "INEFFECTIVE",
+          "support_expires_at": null,
+          "supporting_controls": []
+        }
+      ],
+      "citations": [
+        {
+          "claim_id": "d001:claim:057ebf95d8248c7ccde30302cfee780a4d1ae8b9219feec23c307f0db203409a",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:0aa107c4cb474ec296dbfb2ca9975623eec80328cb593689018337b759dd28f1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:0c816e809a6b582f6bf491f502505fbcdcd5883cdefff84033255b93c0729171",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:1c0f2d2d3f8cc6a0e1330715ad3c13e084d8988d7e65d8919fcccd3ddffe1fa8",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:2ac76c0982f4cf2af7ced9f7a00e92535cf7197c323b6bebb8c478562bb6ad55",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:2df831aa9bc65fb94903848fe8cb6c7cc6bd47d462f33a21eec8595ef8195ae3",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:36e30f99bc7fab3fd11e1134fdafc87806df9c1e9ac1713b354265ecf3682d39",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:45416b5744422aecf71b9baf61f24ac734e9028d4f8d6501a02f95da065ad0e4",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:4707d72bb3d0a2a6789eaab50ed706a0f34ec1e4e2dc5b079edffca059864f5b",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:4cdb1ea8392a4492fc25a1bbe27a85ed2f911c61edddd097e133dec41fa6b4d1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:5629bb6691a90e18dea2d3279f113c832fc1509d863b339487c73bf3bf2b2da0",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:5b39b11f3928c3545464483812a28a96cf0a63008093fab7ef5aca5804cb3709",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:6fa978341b276a2793ac0aa49fa3a55b5f2f8ed66b01fe2681d8edc9a748e46b",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:73bc0f66a204491d72c1655a4767b70e818ecad740ae5313d0130033323b432e",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:938b4ca6267131f575a1030f1f100b97e2a482689003664fd5ee97e9d3fd4cad",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:968a95726973da9a22ddbac826c3b3f91f976447e0aca76e9605fd81409a6198",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:a98fd3bed33c50459af7f02a4ae689fc51ec7a118798931949c20f339736c5b1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:adc660799569f4077e48118f8a6534b2e217bbc6657c9f550e9f4b2722aba8c2",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:b7c45a95af3889ffcd960b5d30377d8c31bb3be1e86cf2d9333d42c20cc3c1c7",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:c7ad74d869c60d9d9b2e5259b98406a3f9b49cf3b9438babe99ab1db97ec936d",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:ca25ad2c2b1c99e67b3c15df41608e4b2eb743c0401872aaba1fa6cf42bea69b",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:cd2abbe7842c6c5677f889839c90d2fc565208c9da91d64c0e69a5800b0d2cc1",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:d9eb7bd42cfff901c57a124e55abd076a72714bbbb77bc58449bf70ad832d737",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:da51bb4108372ce5c6a651817967c9d76ca1d1e891d30f33d2a969fbff90f94d",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:db45ff7b2d0c00e34b69dc340d6529d70f0deb80ffa22aeab36ae08abd1b4aab",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:db55c7d401cb8a1dd74f6f803730b1bb713d68d62767cd9e68403284c627c9ef",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e170453b535f9ceea32dd830afd8f96432bbba6aac6bb78d3ec7bb91d4752db0",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e3dbdc7e9038583a2bc58f8eb83f2000ec97d356599f38f5d48a26a17179f451",
+          "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-processor-fail",
+          "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+        },
+        {
+          "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:e91c9b2de7c798004f2ea3ac3ca86a728cb4c82ba8fdad49ba17dc86e7cbdcab",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+        },
+        {
+          "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "observed_at": "2026-01-03T00:00:00Z",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a",
+          "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+        },
+        {
+          "claim_id": "d001:claim:f22ff8ea2bee98ee056290d60ddba6a1a86b97c4e15b353581d6eb587dbcac40",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        },
+        {
+          "claim_id": "d001:claim:f3f731bcc6031498ef5b90e645a7037d14cb4bcf8620971d98c40d04c37e71ec",
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "observed_at": "2026-02-10T12:00:00Z",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory",
+          "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+        }
+      ],
+      "decision_id": "synthetic:veritas:decision-processor",
+      "exposure": {
+        "applicability_supported": true,
+        "assessment_id": "synthetic:veritas:assessment-processor",
+        "asset_relevance_supported": false,
+        "business_asset_id": "synthetic:veritas:critical-payment-data",
+        "citations": [
+          {
+            "claim_id": "d001:claim:057ebf95d8248c7ccde30302cfee780a4d1ae8b9219feec23c307f0db203409a",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:10c355045ef8260cce6ad08aa37dd9bd30fd92e5dd9caf14d966ce29e9fcc177",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:2ac76c0982f4cf2af7ced9f7a00e92535cf7197c323b6bebb8c478562bb6ad55",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:2df831aa9bc65fb94903848fe8cb6c7cc6bd47d462f33a21eec8595ef8195ae3",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:36e30f99bc7fab3fd11e1134fdafc87806df9c1e9ac1713b354265ecf3682d39",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:4707d72bb3d0a2a6789eaab50ed706a0f34ec1e4e2dc5b079edffca059864f5b",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:5629bb6691a90e18dea2d3279f113c832fc1509d863b339487c73bf3bf2b2da0",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:6d0df649e8efb4b1997cc8f103f83c9d6f08182bbeb129d49bea4be70616eb98",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:6fa978341b276a2793ac0aa49fa3a55b5f2f8ed66b01fe2681d8edc9a748e46b",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:73bc0f66a204491d72c1655a4767b70e818ecad740ae5313d0130033323b432e",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:897b3aed6c1b35ad139cb18ea333388f1b8ab6f36d732bcd2a0d7bd681154aa3",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8a9bd1ab805dfbb38770599e86a28fb4c910d60e7fa93763a2eabd61ed4a7588",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:968a95726973da9a22ddbac826c3b3f91f976447e0aca76e9605fd81409a6198",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:a98fd3bed33c50459af7f02a4ae689fc51ec7a118798931949c20f339736c5b1",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:adc660799569f4077e48118f8a6534b2e217bbc6657c9f550e9f4b2722aba8c2",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:ca25ad2c2b1c99e67b3c15df41608e4b2eb743c0401872aaba1fa6cf42bea69b",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:cd2abbe7842c6c5677f889839c90d2fc565208c9da91d64c0e69a5800b0d2cc1",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:cdefb6496c761e6034e29a605e275d34a10cd26e1b17e2b1fe53f9dcaf7ff043",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:d9eb7bd42cfff901c57a124e55abd076a72714bbbb77bc58449bf70ad832d737",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:da51bb4108372ce5c6a651817967c9d76ca1d1e891d30f33d2a969fbff90f94d",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:db45ff7b2d0c00e34b69dc340d6529d70f0deb80ffa22aeab36ae08abd1b4aab",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:db55c7d401cb8a1dd74f6f803730b1bb713d68d62767cd9e68403284c627c9ef",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:e3dbdc7e9038583a2bc58f8eb83f2000ec97d356599f38f5d48a26a17179f451",
+            "evidence_id": "synthetic:d001:evidence-veritas-processor-fail",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-processor-fail",
+            "source_record_id": "synthetic:d001:record-veritas-processor-fail",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-processor-fail"
+          },
+          {
+            "claim_id": "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:eb9115a3591e87e06120e324dea82e4134c3f0e40fa785250434f1921309b665",
+            "evidence_id": "synthetic:d001:evidence-inventory",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-inventory",
+            "source_record_id": "synthetic:d001:record-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-inventory"
+          },
+          {
+            "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+            "evidence_id": "synthetic:d001:evidence-a1",
+            "observed_at": "2026-01-03T00:00:00Z",
+            "source_id": "synthetic:d001:source-advisory-a",
+            "source_record_id": "synthetic:d001:record-advisory-a",
+            "source_revision": "snapshot:synthetic:d001:snapshot-a1"
+          },
+          {
+            "claim_id": "d001:claim:f22ff8ea2bee98ee056290d60ddba6a1a86b97c4e15b353581d6eb587dbcac40",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          },
+          {
+            "claim_id": "d001:claim:f3f731bcc6031498ef5b90e645a7037d14cb4bcf8620971d98c40d04c37e71ec",
+            "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+            "observed_at": "2026-02-10T12:00:00Z",
+            "source_id": "synthetic:d001:source-veritas-inventory",
+            "source_record_id": "synthetic:d001:record-veritas-inventory",
+            "source_revision": "snapshot:synthetic:d001:snapshot-veritas-inventory"
+          }
+        ],
+        "deployment_id": "synthetic:veritas:deployment-processor",
+        "proof_ids": [
+          "why:8c9654a944b21e29f20f258611dc055079003bbb0c435a79b5d44d8bf6b85fd6",
+          "why:c41500fea0f523c29563dab282ca35449c50342fdb697678f2e0d35331681b46",
+          "why:dee726ee013639c834d60e242ab45ee0ca3357dea7341e77c7d8de2c6d94c977",
+          "why:f426582f73c4be3b2bb4e3d1f3c26a308c1834506e461a5df675461d7311f294",
+          "why:fd975425eba1a0108b6b82fd801d7f30ff36ea4332382b049ce45ffd24ad32f4"
+        ],
+        "reasons": [
+          "missing version, verified asset relevance or modeled prerequisite"
+        ],
+        "release_id": "d001:version:28b820061de7bdd619111d66fef17a31630ca02e107eb9c41b25e660fe3af59e",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "vulnerability_id": "synthetic:d001:vulnerability"
+      },
+      "made_at": "2026-02-10T12:00:00Z",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "reasons": [
+        "missing version, verified asset relevance or modeled prerequisite"
+      ],
+      "recorded_ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+      "recorded_policy": "veritas:scoped-decision:1",
+      "recorded_rule_fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "residual_risk": "Synthetic owner accepts residual risk pending scheduled review.",
+      "review_by": "2026-03-01T12:00:00Z",
+      "revision": 1,
+      "status": "INSUFFICIENT_EVIDENCE"
+    }
+  ],
+  "error": null,
+  "gate": null,
+  "gates": [],
+  "graph": null,
+  "guardrail_history": [],
+  "guards": [],
+  "message": null,
+  "next_accepted_request_id": "synthetic:veritas:unrelated",
+  "schema_version": "dashboard.1",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "state": {
+    "scenario": "prevent",
+    "sequence": 2
+  }
+}

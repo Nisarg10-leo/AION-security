@@ -1,0 +1,46 @@
+{
+  "cases": {
+    "cortex-001": {
+      "difference_paths": [
+        "$.versions.python"
+      ],
+      "fixture_runner_passed": true,
+      "raw_structural_match": false,
+      "recorded_result_sha256": "702c4dd83d8be5e77b57f8ef50788d97939f7094375c363ce626ee497b80ba2b",
+      "structural_match_ignoring_only_versions.python": true
+    },
+    "mnemosyne-002": {
+      "difference_paths": [
+        "$.versions.python"
+      ],
+      "fixture_runner_passed": true,
+      "raw_structural_match": false,
+      "recorded_result_sha256": "644e37e31bf82cd9b3ca820f85a54e900147f432be49c19509072dcf92325089",
+      "structural_match_ignoring_only_versions.python": true
+    },
+    "plasticity-004": {
+      "difference_paths": [
+        "$.versions.python"
+      ],
+      "fixture_runner_passed": true,
+      "raw_structural_match": false,
+      "recorded_result_sha256": "3d9ec893dbb4f3332b8cdd803b2e577a3f86b569cc46e9c44db2d5d447b2c6cc",
+      "structural_match_ignoring_only_versions.python": true
+    },
+    "synapse-003": {
+      "difference_paths": [
+        "$.versions.python"
+      ],
+      "fixture_runner_passed": true,
+      "raw_structural_match": false,
+      "recorded_result_sha256": "30d1b546036d515b9d3c66c34e3fe69e350deaf928719c57583bfe4e203368b6",
+      "structural_match_ignoring_only_versions.python": true
+    }
+  },
+  "host_python": "3.12.4",
+  "reference_python_versions": [
+    "3.12.3"
+  ],
+  "result": "All fixture runners passed; the only recorded comparison difference is Python version metadata.",
+  "suite": "D001 public synthetic cross-domain checks"
+}

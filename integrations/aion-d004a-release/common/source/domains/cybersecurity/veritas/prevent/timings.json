@@ -1,0 +1,81 @@
+{
+  "discarded_warmups": 2,
+  "environment": {
+    "arch": "x86_64",
+    "platform": "Linux",
+    "python": "3.12.3"
+  },
+  "observed": {
+    "fixed_policy_only": {
+      "metric": "fixed_policy_only",
+      "p50_ms": 0.009,
+      "p95_ms": 0.011,
+      "sample_count": 8,
+      "samples_ms": [
+        0.009,
+        0.009,
+        0.009,
+        0.01,
+        0.011,
+        0.011,
+        0.009,
+        0.009
+      ]
+    },
+    "full_update": {
+      "metric": "full_update",
+      "p50_ms": 269.735,
+      "p95_ms": 271.223,
+      "sample_count": 8,
+      "samples_ms": [
+        271.223,
+        265.651,
+        265.999,
+        270.037,
+        270.338,
+        269.685,
+        269.784,
+        257.16
+      ]
+    },
+    "incremental_update": {
+      "metric": "incremental_update",
+      "p50_ms": 367.897,
+      "p95_ms": 440.973,
+      "sample_count": 8,
+      "samples_ms": [
+        440.973,
+        362.099,
+        391.042,
+        363.424,
+        347.536,
+        383.506,
+        372.37,
+        350.905
+      ]
+    },
+    "proposal_only": {
+      "metric": "proposal_only",
+      "p50_ms": 137.834,
+      "p95_ms": 172.765,
+      "sample_count": 8,
+      "samples_ms": [
+        144.436,
+        160.402,
+        128.716,
+        128.84,
+        172.765,
+        131.233,
+        125.79,
+        162.85
+      ]
+    }
+  },
+  "percentiles": "p50 median; p95 nearest rank",
+  "scopes": {
+    "fixed_policy_only": "Verification-free rule computation over already verified, cached inputs.",
+    "full_update": "Evidence admission, complete proof/decision recomputation and all guardrails.",
+    "incremental_update": "Same evidence admission, dependency-based proof/decision and guardrail update.",
+    "proposal_only": "Frozen snapshot preparation plus modeled hypothetical gate."
+  }
+}

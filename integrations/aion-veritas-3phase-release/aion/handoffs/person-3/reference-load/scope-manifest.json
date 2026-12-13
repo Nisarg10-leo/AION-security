@@ -1,0 +1,22 @@
+{
+  "context": {
+    "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+    "ontology_version": "https://aion.example/cybersecurity/veritas-v1",
+    "policy": "veritas:scoped-decision:1",
+    "rule_pin": {
+      "fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "rule_set_id": "cybersecurity:veritas",
+      "version": "1"
+    },
+    "scope": {
+      "through_sequence": 5,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "snapshot_fingerprint": "af516c85c243f218831d658ba43081c620559fef256ea579f8acc5235bde32b9"
+  },
+  "edges": 2191,
+  "nodes": 806,
+  "scenario": "prevent",
+  "scope": "e145d6971946a8e88dada7d604308db48347f68557498dafb529e5c3b9a8a9d5",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46"
+}

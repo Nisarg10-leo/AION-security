@@ -1,0 +1,606 @@
+{
+  "bases": [
+    {
+      "admission_event_id": "evt:32fd5c7a5bfb3faaa7e5f0ff148b17185925df8706d078f3f201b47a370379d9",
+      "applicability": "definite",
+      "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:advisory-a",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/revisionOfAdvisory",
+        "subject_id": "synthetic:d001:revision-a1"
+      },
+      "premise_id": "base:1e026cab045710e774179b2964b7f31e68f352fa7beded9f3a7fe33593ab700f",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:877f370904c857e12fa934902e83bd7ad35aa5100408fff8d25673a8b41a608e",
+      "applicability": "definite",
+      "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/affectedRangeTargetsPackage",
+        "subject_id": "synthetic:d001:range-a1"
+      },
+      "premise_id": "base:245d8d5ad3c376bbe1853d6152687fbd5f347963a8f6313ccdb46827852c53c2",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:d36def6755ce0f1b18b31f6554ad6682a29fbf78e6588fc1926ae15babf51872",
+      "applicability": "definite",
+      "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "revision": "snapshot:synthetic:d001:snapshot-inventory",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/versionOfPackage",
+        "subject_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5"
+      },
+      "premise_id": "base:34892524148f115176ba722eabac15bc48a7117b99b46419682e90570a2dfdf4",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:f48e055e611b06f09f138c948c64e9752fde8454be02a09f6e15c0fd26a4b756",
+      "applicability": "definite",
+      "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:vulnerability",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/advisoryDescribesVulnerability",
+        "subject_id": "synthetic:d001:advisory-b"
+      },
+      "premise_id": "base:53f5848c18585dde8a626f44bb8ad87e2d6cfa266bfd646cc5793c34663c8db8",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:a2dafd630d04966d1f539b73c23d82537e2545191d1b298c4d293a14594ff552",
+      "applicability": "definite",
+      "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:advisory-b",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/revisionOfAdvisory",
+        "subject_id": "synthetic:d001:revision-b1"
+      },
+      "premise_id": "base:6a81ca1f53d196d6580f1579350ecaf7647c8ff3c9449c5d27928ecfebc18059",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:e4a9a12918efc42d0e161e825a887292b25ea59581a060d849dc112024cf57b2",
+      "applicability": "definite",
+      "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "revision": "snapshot:synthetic:d001:snapshot-inventory",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/dependencyResolvesToVersion",
+        "subject_id": "synthetic:d001:direct-occurrence"
+      },
+      "premise_id": "base:77bbc653b9b7ca283813c2370e70b78485067b24927846d443327e75f70381fc",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:6e14bc77d0b1a7d99a3df9bc482c2226d9949052de1444e1204439b85e992d26",
+      "applicability": "definite",
+      "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/rangeMatchesVersion",
+        "subject_id": "synthetic:d001:range-a1"
+      },
+      "premise_id": "base:883d2f38ff940c06296b0631081eba7ae154b62ccc19dfa252ab79b21497161b",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:df7ff03e348529a30ff3fb68656e599b24dba46116b49f5e1a0a916cd21ea1c1",
+      "applicability": "definite",
+      "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:range-b1",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+        "subject_id": "synthetic:d001:revision-b1"
+      },
+      "premise_id": "base:a112dbfed4e9ead20cde19b8aa053b23f6947a1b45766c6809ab13253d664ede",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:3b9608f428d8afa0209859104bb5678b8b05d044157ac8575e3a93f770e27f9c",
+      "applicability": "definite",
+      "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/rangeMatchesVersion",
+        "subject_id": "synthetic:d001:range-b1"
+      },
+      "premise_id": "base:afae5ab40115ab43c23f1670cd6a2d05c387c03eba231f2f25c39bdbe0414841",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:7d0f77a3f6d5cdee5640a2f90df92444383452277b08dd093f6c1eb7545d9551",
+      "applicability": "definite",
+      "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "revision": "snapshot:synthetic:d001:snapshot-inventory",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:direct-occurrence",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/repositoryHasDependency",
+        "subject_id": "synthetic:d001:repo-direct"
+      },
+      "premise_id": "base:b8c79a7ea7cd609403966bb80952a399de575463e2a4e775a4ef98b026e27ef9",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:9c78caabd00d0e0a1dfabaa4e1dc9b259d23e9195553edf988d9772d9470b0d9",
+      "applicability": "definite",
+      "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/affectedRangeTargetsPackage",
+        "subject_id": "synthetic:d001:range-b1"
+      },
+      "premise_id": "base:cac368abce62628943c32b61b937b9aba1cceb916334d5f48b7c150f0b1f217b",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:8b7acc404f46f4acca4df59021eeb39185abf33f58f91ea27248c102f83face4",
+      "applicability": "definite",
+      "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:vulnerability",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/advisoryDescribesVulnerability",
+        "subject_id": "synthetic:d001:advisory-a"
+      },
+      "premise_id": "base:f19070e38cede5a911ced4c89b56cc5719f290686ac6d4a3f751cb58bb542f46",
+      "status": "reported"
+    },
+    {
+      "admission_event_id": "evt:efed5a23c8f653bcd79b40e46bd7a84729fd8a98c0bfce1fbf7c954fb63a7d0b",
+      "applicability": "definite",
+      "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        }
+      ],
+      "fact": {
+        "object": {
+          "entity_id": "synthetic:d001:range-a1",
+          "kind": "entity"
+        },
+        "predicate_id": "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+        "subject_id": "synthetic:d001:revision-a1"
+      },
+      "premise_id": "base:f56ad329ea1203703e39c60474bc69540b3ee7bbe7851a1ae7c3f3d978e6297c",
+      "status": "reported"
+    }
+  ],
+  "conclusion": {
+    "conclusion_id": "fact:b99984748f2ce26b6f3945f8bd4e0c47b6d52eeb19c2ca2ec5c1f5c2501b0712",
+    "fact": {
+      "object": {
+        "entity_id": "synthetic:d001:vulnerability",
+        "kind": "entity"
+      },
+      "predicate_id": "https://aion.example/cybersecurity/potentialRepositoryExposure",
+      "subject_id": "synthetic:d001:repo-direct"
+    },
+    "justification_ids": [
+      "why:3b3a61ff3da601e9a9d8ca896f7253bf0ee057e7e552251eabc4efd1f8cd52c9"
+    ],
+    "qualification": "policy_qualified",
+    "status": "SUPPORTED"
+  },
+  "conclusion_id": "fact:b99984748f2ce26b6f3945f8bd4e0c47b6d52eeb19c2ca2ec5c1f5c2501b0712",
+  "context": {
+    "domain_id": "cybersecurity",
+    "ontology_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+    "ontology_version": "https://aion.example/cybersecurity/v1",
+    "query": {
+      "known_at": null,
+      "ontology_version": "https://aion.example/cybersecurity/v1",
+      "schema_version": "3.0",
+      "through_sequence": null,
+      "unknown_mode": "exclude",
+      "valid_at": "2026-01-15T00:00:00Z"
+    },
+    "reconstruction": "pinned_rule_set",
+    "rule_pin": {
+      "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+      "rule_set_id": "cybersecurity:d001",
+      "version": "1"
+    },
+    "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+    "through_sequence": 1,
+    "trust": "accepted_and_reported"
+  },
+  "derivations": [
+    {
+      "bindings": [
+        {
+          "name": "advisory",
+          "value": {
+            "entity_id": "synthetic:d001:advisory-a",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "p",
+          "value": {
+            "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "range",
+          "value": {
+            "entity_id": "synthetic:d001:range-a1",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "rev",
+          "value": {
+            "entity_id": "synthetic:d001:revision-a1",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "version",
+          "value": {
+            "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "vuln",
+          "value": {
+            "entity_id": "synthetic:d001:vulnerability",
+            "kind": "entity"
+          }
+        }
+      ],
+      "conclusion_id": "fact:a63609b56b925f50ef25dc2d083c3e9bee96ec95d65660ffeecfcb4711acece5",
+      "cyclic_premise_ids": [],
+      "derivation_id": "why:0f3d297e1e4f22e7538061022d2a983677bd309e36020774e0d1bdd95c9f9a43",
+      "direct_evidence_ids": [
+        "synthetic:d001:evidence-a1",
+        "synthetic:d001:evidence-inventory"
+      ],
+      "grounding": "rank_decreasing",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:1e026cab045710e774179b2964b7f31e68f352fa7beded9f3a7fe33593ab700f"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:f19070e38cede5a911ced4c89b56cc5719f290686ac6d4a3f751cb58bb542f46"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:f56ad329ea1203703e39c60474bc69540b3ee7bbe7851a1ae7c3f3d978e6297c"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:245d8d5ad3c376bbe1853d6152687fbd5f347963a8f6313ccdb46827852c53c2"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:34892524148f115176ba722eabac15bc48a7117b99b46419682e90570a2dfdf4"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:883d2f38ff940c06296b0631081eba7ae154b62ccc19dfa252ab79b21497161b"
+        }
+      ],
+      "qualification": "policy_qualified",
+      "rule_id": "R01",
+      "rule_provenance": "D001 reviewed defensive inference policy",
+      "rule_version": "1",
+      "status": "SUPPORTED"
+    },
+    {
+      "bindings": [
+        {
+          "name": "advisory",
+          "value": {
+            "entity_id": "synthetic:d001:advisory-b",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "p",
+          "value": {
+            "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "range",
+          "value": {
+            "entity_id": "synthetic:d001:range-b1",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "rev",
+          "value": {
+            "entity_id": "synthetic:d001:revision-b1",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "version",
+          "value": {
+            "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "vuln",
+          "value": {
+            "entity_id": "synthetic:d001:vulnerability",
+            "kind": "entity"
+          }
+        }
+      ],
+      "conclusion_id": "fact:a63609b56b925f50ef25dc2d083c3e9bee96ec95d65660ffeecfcb4711acece5",
+      "cyclic_premise_ids": [],
+      "derivation_id": "why:1ad750f53281da4f427a7e3e5e6c751b86d11a88d05accd0bc681a81554584df",
+      "direct_evidence_ids": [
+        "synthetic:d001:evidence-b1",
+        "synthetic:d001:evidence-inventory"
+      ],
+      "grounding": "rank_decreasing",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:6a81ca1f53d196d6580f1579350ecaf7647c8ff3c9449c5d27928ecfebc18059"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:53f5848c18585dde8a626f44bb8ad87e2d6cfa266bfd646cc5793c34663c8db8"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:a112dbfed4e9ead20cde19b8aa053b23f6947a1b45766c6809ab13253d664ede"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:cac368abce62628943c32b61b937b9aba1cceb916334d5f48b7c150f0b1f217b"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:34892524148f115176ba722eabac15bc48a7117b99b46419682e90570a2dfdf4"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:afae5ab40115ab43c23f1670cd6a2d05c387c03eba231f2f25c39bdbe0414841"
+        }
+      ],
+      "qualification": "policy_qualified",
+      "rule_id": "R01",
+      "rule_provenance": "D001 reviewed defensive inference policy",
+      "rule_version": "1",
+      "status": "SUPPORTED"
+    },
+    {
+      "bindings": [
+        {
+          "name": "dep",
+          "value": {
+            "entity_id": "synthetic:d001:direct-occurrence",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "repo",
+          "value": {
+            "entity_id": "synthetic:d001:repo-direct",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "version",
+          "value": {
+            "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+            "kind": "entity"
+          }
+        },
+        {
+          "name": "vuln",
+          "value": {
+            "entity_id": "synthetic:d001:vulnerability",
+            "kind": "entity"
+          }
+        }
+      ],
+      "conclusion_id": "fact:b99984748f2ce26b6f3945f8bd4e0c47b6d52eeb19c2ca2ec5c1f5c2501b0712",
+      "cyclic_premise_ids": [],
+      "derivation_id": "why:3b3a61ff3da601e9a9d8ca896f7253bf0ee057e7e552251eabc4efd1f8cd52c9",
+      "direct_evidence_ids": [
+        "synthetic:d001:evidence-inventory"
+      ],
+      "grounding": "rank_decreasing",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:b8c79a7ea7cd609403966bb80952a399de575463e2a4e775a4ef98b026e27ef9"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:77bbc653b9b7ca283813c2370e70b78485067b24927846d443327e75f70381fc"
+        },
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:a63609b56b925f50ef25dc2d083c3e9bee96ec95d65660ffeecfcb4711acece5"
+        }
+      ],
+      "qualification": "policy_qualified",
+      "rule_id": "R02",
+      "rule_provenance": "D001 reviewed defensive inference policy",
+      "rule_version": "1",
+      "status": "SUPPORTED"
+    }
+  ],
+  "evidence_origins": [
+    {
+      "evidence_id": "synthetic:d001:evidence-a1",
+      "revision": "snapshot:synthetic:d001:snapshot-a1",
+      "source_id": "synthetic:d001:source-advisory-a",
+      "source_record_id": "synthetic:d001:record-advisory-a"
+    },
+    {
+      "evidence_id": "synthetic:d001:evidence-b1",
+      "revision": "snapshot:synthetic:d001:snapshot-b1",
+      "source_id": "synthetic:d001:source-advisory-b",
+      "source_record_id": "synthetic:d001:record-advisory-b"
+    },
+    {
+      "evidence_id": "synthetic:d001:evidence-inventory",
+      "revision": "snapshot:synthetic:d001:snapshot-inventory",
+      "source_id": "synthetic:d001:source-inventory",
+      "source_record_id": "synthetic:d001:record-inventory"
+    }
+  ],
+  "independence": "unassessed",
+  "invalidated": [],
+  "limitations": [
+    "Logical support under the pinned rule set; external truth and source independence are unassessed.",
+    "Rule approval history is not modeled; results are reconstructions under the explicit pin."
+  ],
+  "schema_version": "4.0",
+  "source_ids": [
+    "synthetic:d001:source-advisory-a",
+    "synthetic:d001:source-advisory-b",
+    "synthetic:d001:source-inventory"
+  ],
+  "status": "SUPPORTED",
+  "truncated": false
+}

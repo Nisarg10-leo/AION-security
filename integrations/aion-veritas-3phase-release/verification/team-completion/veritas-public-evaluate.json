@@ -1,0 +1,157 @@
+{
+  "development_fixture": "Northstar Synthetic Bank",
+  "environment": {
+    "architecture": "arm64",
+    "python": "3.12.4",
+    "system": "Darwin"
+  },
+  "evidence_metric": "Decision and assessment citations, all assumption groups cited, and each emitted citation carries source/revision/claim identity. Authenticity is outside this metric.",
+  "fixture_sha256": "bebf7e0d0aed1685e1073c022ff095688f37309970ffda099df6dd96d1a2d6bb",
+  "latency_percentiles": "p50 median, p95 nearest rank. Small in-memory fixture and local process only.",
+  "scope": "Synthetic public development cases using one policy and one ledger. Severity-only has no historical, proof or optimization interface.",
+  "systems": {
+    "A_severity_only": {
+      "correct_abstention": [
+        0,
+        5
+      ],
+      "counterfactual_correct": null,
+      "decision_correct": [
+        13,
+        27
+      ],
+      "exposure_correct": [
+        14,
+        27
+      ],
+      "historical_reconstruction_correct": null,
+      "incorrectly_invalidated_exceptions": 9,
+      "incorrectly_retained_exceptions": 0,
+      "latency": {
+        "p50_ms": 41.956,
+        "p95_ms": 60.571,
+        "sample_count": 8,
+        "samples_ms": [
+          38.778,
+          39.429,
+          55.899,
+          60.571,
+          60.373,
+          42.257,
+          39.867,
+          41.655
+        ]
+      },
+      "traceable_and_complete_evidence": [
+        0,
+        27
+      ],
+      "unrelated_decision_preserved": [
+        0,
+        1
+      ]
+    },
+    "B_full_recomputation": {
+      "correct_abstention": [
+        5,
+        5
+      ],
+      "counterfactual_correct": [
+        2,
+        2
+      ],
+      "decision_correct": [
+        27,
+        27
+      ],
+      "exposure_correct": [
+        27,
+        27
+      ],
+      "historical_reconstruction_correct": [
+        3,
+        3
+      ],
+      "incorrectly_invalidated_exceptions": 0,
+      "incorrectly_retained_exceptions": 0,
+      "latency": {
+        "p50_ms": 136.757,
+        "p95_ms": 150.26,
+        "sample_count": 8,
+        "samples_ms": [
+          133.449,
+          133.395,
+          137.963,
+          136.728,
+          136.785,
+          138.976,
+          150.26,
+          132.512
+        ]
+      },
+      "traceable_and_complete_evidence": [
+        27,
+        27
+      ],
+      "unrelated_decision_preserved": [
+        1,
+        1
+      ]
+    },
+    "C_dependency_reassessment": {
+      "correct_abstention": [
+        5,
+        5
+      ],
+      "counterfactual_correct": [
+        2,
+        2
+      ],
+      "decision_correct": [
+        27,
+        27
+      ],
+      "exposure_correct": [
+        27,
+        27
+      ],
+      "historical_reconstruction_correct": [
+        3,
+        3
+      ],
+      "incorrectly_invalidated_exceptions": 0,
+      "incorrectly_retained_exceptions": 0,
+      "latency": {
+        "p50_ms": 194.774,
+        "p95_ms": 207.368,
+        "sample_count": 8,
+        "samples_ms": [
+          191.907,
+          207.368,
+          197.64,
+          173.909,
+          185.574,
+          179.276,
+          201.805,
+          204.716
+        ]
+      },
+      "traceable_and_complete_evidence": [
+        27,
+        27
+      ],
+      "unrelated_decision_preserved": [
+        1,
+        1
+      ]
+    },
+    "D_optional_llm": {
+      "latency_overhead_ms": null,
+      "reason": "No LLM provider was used.",
+      "sample_count": 0,
+      "status": "NOT_RUN"
+    }
+  },
+  "timing_scope": "Wall time for ingestion of the same authorized event through reassessment, including core validation. Initial setup is outside samples for each system.",
+  "warmups_discarded_per_system": 2
+}

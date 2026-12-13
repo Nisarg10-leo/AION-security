@@ -1,0 +1,206 @@
+{
+  "$defs": {
+    "Assertion": {
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "condition_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Condition Id",
+          "type": "string"
+        },
+        "configuration": {
+          "maxLength": 120,
+          "minLength": 1,
+          "title": "Configuration",
+          "type": "string"
+        },
+        "deployment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Deployment Id",
+          "type": "string"
+        },
+        "predicate": {
+          "const": "confirm_shared_assurance_review",
+          "title": "Predicate",
+          "type": "string"
+        }
+      },
+      "required": [
+        "predicate",
+        "condition_id",
+        "deployment_id",
+        "asset_id",
+        "configuration"
+      ],
+      "title": "Assertion",
+      "type": "object"
+    },
+    "Passage": {
+      "additionalProperties": false,
+      "properties": {
+        "end_byte": {
+          "exclusiveMinimum": 0,
+          "maximum": 65536,
+          "title": "End Byte",
+          "type": "integer"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "excerpt": {
+          "maxLength": 512,
+          "minLength": 1,
+          "title": "Excerpt",
+          "type": "string"
+        },
+        "source_fingerprint": {
+          "$ref": "#/$defs/SourceFingerprint"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "start_byte": {
+          "maximum": 65536,
+          "minimum": 0,
+          "title": "Start Byte",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_fingerprint",
+        "start_byte",
+        "end_byte",
+        "excerpt"
+      ],
+      "title": "Passage",
+      "type": "object"
+    },
+    "Proposal": {
+      "additionalProperties": false,
+      "properties": {
+        "assertion": {
+          "$ref": "#/$defs/Assertion"
+        },
+        "extraction_model": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Extraction Model",
+          "type": "string"
+        },
+        "extraction_provenance": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Extraction Provenance",
+          "type": "string"
+        },
+        "passage": {
+          "$ref": "#/$defs/Passage"
+        }
+      },
+      "required": [
+        "assertion",
+        "passage",
+        "extraction_model",
+        "extraction_provenance"
+      ],
+      "title": "Proposal",
+      "type": "object"
+    },
+    "SourceFingerprint": {
+      "additionalProperties": false,
+      "properties": {
+        "content_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Sha256"
+        },
+        "snapshot_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot Id"
+        }
+      },
+      "title": "SourceFingerprint",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "admission_state": {
+      "const": "UNTRUSTED",
+      "title": "Admission State",
+      "type": "string"
+    },
+    "candidate_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "proposal": {
+      "$ref": "#/$defs/Proposal"
+    },
+    "schema_version": {
+      "const": "sentinel.1",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "candidate_id",
+    "admission_state",
+    "proposal"
+  ],
+  "title": "Candidate",
+  "type": "object"
+}

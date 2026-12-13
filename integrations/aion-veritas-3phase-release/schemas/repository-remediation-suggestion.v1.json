@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aion:repository-remediation-suggestion:1",
+  "title": "AION Repository Remediation Suggestion",
+  "description": "Review-only package remediation suggestions grounded in exact-version OSV results. It never represents an applied change.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "provider",
+    "model",
+    "available",
+    "status",
+    "overview",
+    "explanation",
+    "items",
+    "role",
+    "model_items_generated",
+    "model_items_received",
+    "model_overview_generated",
+    "direct_changes_applied"
+  ],
+  "properties": {
+    "schema_version": {"const": "repository-remediation-suggestion.1"},
+    "provider": {"type": "string"},
+    "model": {"type": "string"},
+    "available": {"type": "boolean"},
+    "status": {"enum": ["READY", "OFFLINE", "MODEL_NOT_INSTALLED", "SUGGESTION_GENERATION_FAILED"]},
+    "overview": {"type": "string", "maxLength": 1600},
+    "explanation": {"type": "string", "maxLength": 1600},
+    "role": {"type": "string"},
+    "model_items_generated": {"type": "integer", "minimum": 0},
+    "model_items_received": {"type": "integer", "minimum": 0},
+    "model_overview_generated": {"type": "boolean"},
+    "direct_changes_applied": {"const": false},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "package",
+          "version",
+          "assessment",
+          "action_code",
+          "suggestion",
+          "target_versions",
+          "advisory_ids",
+          "manifest_paths",
+          "why",
+          "review_steps",
+          "review_required",
+          "changes_applied",
+          "generated_by_model",
+          "explanation"
+        ],
+        "properties": {
+          "package": {"type": "string"},
+          "version": {"type": "string"},
+          "assessment": {"enum": ["Affected", "Needs review"]},
+          "action_code": {"enum": ["REVIEW_OSV_FIXED_VERSION_CANDIDATES", "REVIEW_UPSTREAM_REMEDIATION", "RETRY_OR_MANUALLY_REVIEW"]},
+          "suggestion": {"type": "string", "maxLength": 1200},
+          "target_versions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["advisory_id", "versions"],
+              "properties": {
+                "advisory_id": {"type": "string"},
+                "versions": {
+                  "type": "array",
+                  "items": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.!+_-]{0,127}$"},
+                  "uniqueItems": true
+                }
+              }
+            }
+          },
+          "advisory_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "manifest_paths": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "why": {"type": "string", "maxLength": 1200},
+          "review_steps": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "review_required": {"const": true},
+          "changes_applied": {"const": false},
+          "generated_by_model": {"type": "boolean"},
+          "explanation": {"type": "string", "maxLength": 2500}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "domain_id": "garden",
+  "namespace": "https://example.test/aion/garden/",
+  "provenance": {
+    "schema_version": "1.0",
+    "adapter_id": "synthetic:garden:fixture",
+    "adapter_version": "1.0.0",
+    "ontology_id": "https://example.test/aion/garden/ontology",
+    "ontology_version": "https://example.test/aion/garden/cortex-v1",
+    "format": "turtle",
+    "ontology_sha256": "ba5ee002611aedbd52eb9c2219223fa52b918f14d78812c1f5ffb47cc7085f07",
+    "synthetic": true
+  },
+  "protected_ids": [
+    "https://example.test/aion/garden/SeedLot",
+    "https://example.test/aion/garden/sownIn"
+  ],
+  "required_cardinalities": [
+    {
+      "class_id": "https://example.test/aion/garden/SeedLot",
+      "predicate_id": "https://example.test/aion/garden/sownIn",
+      "minimum": 1,
+      "maximum": 2
+    },
+    {
+      "class_id": "https://example.test/aion/garden/SeedLot",
+      "predicate_id": "https://example.test/aion/garden/labelledOrganic",
+      "minimum": 1,
+      "maximum": 1
+    }
+  ]
+}

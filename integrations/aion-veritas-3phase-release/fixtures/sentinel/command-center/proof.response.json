@@ -1,0 +1,1844 @@
+{
+  "combined_assessments": null,
+  "context": {
+    "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "policy": "veritas:scoped-decision:1",
+    "rule_pin": {
+      "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+      "rule_set_id": "cybersecurity:nexus",
+      "version": "1"
+    },
+    "scope": {
+      "through_sequence": 6,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd"
+  },
+  "decision": null,
+  "error": null,
+  "findings": null,
+  "gate": null,
+  "guardrails": null,
+  "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+  "message": null,
+  "optimization": null,
+  "proofs": [
+    {
+      "bases": [
+        {
+          "admission_event_id": "evt:83983e41d339ca3504de77aca43ece1f881d6f67fee2561bbe75104705accd6f",
+          "applicability": "definite",
+          "claim_id": "d001:claim:df043106fc466af57910132901be9c852755c4a704f02a8249d7092a94752565",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:vulnerability",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentVulnerability",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-a"
+          },
+          "premise_id": "base:047b4d8506e770f33660503ac7e51d775dcca1c450527cb904d2c2e617d81e30",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:92da2cf50698f7b466514e1ae0beb69f6fb4fe2dfb7ecbb06b7a012621f07a00",
+          "applicability": "definite",
+          "claim_id": "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-b1",
+              "revision": "snapshot:synthetic:d001:snapshot-b1",
+              "source_id": "synthetic:d001:source-advisory-b",
+              "source_record_id": "synthetic:d001:record-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/affectedRangeTargetsPackage",
+            "subject_id": "synthetic:d001:range-b1"
+          },
+          "premise_id": "base:050c1ccea7524d9c1b775c953719e60cf0cd2cc2f1fce3f414430387553cf4d9",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:e6ca87fe37be35c9427061b9f800acad48581912448c0caaaed792c3e550cbd2",
+          "applicability": "definite",
+          "claim_id": "d001:claim:a9318f37f61f0690d4090d6a411863ed214327dde50395a5130f0c0edd81efc3",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-sentinel-current",
+              "source_id": "synthetic:d001:source-veritas-sentinel-current",
+              "source_record_id": "synthetic:d001:record-veritas-sentinel-current"
+            }
+          ],
+          "fact": {
+            "object": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "kind": "literal",
+              "value": "confirmed"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/witnessDisposition",
+            "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a"
+          },
+          "premise_id": "base:07fbd781dd3cb3b294a5d0c3683e3640d834d6934766d742d70a3c97d19f4293",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:9d103a6bc0baf67768b5a84bf05838d66842b7d4bb61e5e6e693d6180fe33607",
+          "applicability": "definite",
+          "claim_id": "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-a1",
+              "revision": "snapshot:synthetic:d001:snapshot-a1",
+              "source_id": "synthetic:d001:source-advisory-a",
+              "source_record_id": "synthetic:d001:record-advisory-a"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:vulnerability",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDescribesVulnerability",
+            "subject_id": "synthetic:d001:advisory-a"
+          },
+          "premise_id": "base:0e3cbabdea745502d85da6b3776b8b0f2b43a9f896506464a2349de80cd8545d",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:81ad62f74b2a5c2f01d99050a4d6afc5cca691cb6681474f641ea3a02d156681",
+          "applicability": "definite",
+          "claim_id": "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-a1",
+              "revision": "snapshot:synthetic:d001:snapshot-a1",
+              "source_id": "synthetic:d001:source-advisory-a",
+              "source_record_id": "synthetic:d001:record-advisory-a"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/rangeMatchesVersion",
+            "subject_id": "synthetic:d001:range-a1"
+          },
+          "premise_id": "base:107edc99c2f197b4c678f333959c53d27d433e2648df282fa7f2799391ba92eb",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:fda8845bbcab79ecfcb1de1ade2f06c086451cb030cad073410c5a5bd92a13da",
+          "applicability": "definite",
+          "claim_id": "d001:claim:caad1b7d436e2f068f8ade48db8aa4f96ff30d64af1f9052f29ee98ef781e935",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "kind": "literal",
+              "value": "known"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentPrerequisite",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-a"
+          },
+          "premise_id": "base:25f7fb81e99c4772a8e6854695426b716005b71a69b50c7757c4972c59109b33",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:7f2b990294e57c7a9ac4b9e5315e40a342a073f07b0a3d5f55f902fd5351ccc9",
+          "applicability": "definite",
+          "claim_id": "d001:claim:3b4e5f4f5cdf965ed5c8c11f49287ac0f8fdd985fec11c911a03ba591f8e9925",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:critical-payment-data",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentAsset",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-a"
+          },
+          "premise_id": "base:2774035e6c20016495366112461d4518c586d56bac603f2fc3c5d4ea8dd397d7",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:344effa21eb2e97e4d64267d27531550681a824bfb5e1d704820c7bb1a4d5e20",
+          "applicability": "definite",
+          "claim_id": "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-b1",
+              "revision": "snapshot:synthetic:d001:snapshot-b1",
+              "source_id": "synthetic:d001:source-advisory-b",
+              "source_record_id": "synthetic:d001:record-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:vulnerability",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDescribesVulnerability",
+            "subject_id": "synthetic:d001:advisory-b"
+          },
+          "premise_id": "base:3b2d9085d8392dcbfa9535ac5f5d9275bee8a24326b2203a9c14b06284915eb9",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:ad86fec848494e5d1c966d80e026ab8ebf2db4053bd7e7a030cf2eaa21dcde21",
+          "applicability": "definite",
+          "claim_id": "d001:claim:d0b99de57a2b82ac126e988d8a7d430fdefa72ea0b88a5cb001b49a0c4fa4a44",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-inventory",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:repo-direct",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/deploymentUsesRepository",
+            "subject_id": "synthetic:veritas:deployment-checkout"
+          },
+          "premise_id": "base:3e8befb679f5219b4054561e4a4b512d70930c013a5dea1d34d3a86f005be8e7",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:25d8e903dfb88c2e74da60872c63188e563929f70e6c5f55f4eac046c1ab07e1",
+          "applicability": "definite",
+          "claim_id": "d001:claim:526c46379d11d2eae86b226149a474418ffc2f981c4dfb67a8a2b296cd1e31cb",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-inventory",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:critical-payment-data",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/serviceSupportsAsset",
+            "subject_id": "synthetic:veritas:service-checkout"
+          },
+          "premise_id": "base:4c07579992e9378edacad172be1ad932f100d031d5062d4a5ed0318aa969ed8a",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:ac3c0433e8b4b7cfd25441d94a8c46be93d37e8917320e488aa63febe859454e",
+          "applicability": "definite",
+          "claim_id": "d001:claim:e2994d7ac293b1e8dc34a594d5b8f07685e891b65e08dfe8c888007889e8c338",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:deployment-checkout",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentDeployment",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-b"
+          },
+          "premise_id": "base:4df3063f6785069cc56368e9e699c3fed667654ecfc67479d59ddfd777ee66ed",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:9be45d0a35276abc0fd3205014514c20d3d858bdb224597c23be742b78b521ea",
+          "applicability": "definite",
+          "claim_id": "d001:claim:4e55b87d7da3b753aad2ae899d5663e38b102cf5b0a365ac24884d3a3ca56f70",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+              "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/affectedRangeTargetsPackage",
+            "subject_id": "synthetic:d001:range-nexus-b"
+          },
+          "premise_id": "base:564a3ca067e372fe74fd63e3e5f13a3cc740ed66d141aa4ac66e90a0e78042fe",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:330308035075c6803ad12bf1c15114c275495edac3a900a3d4e37b0d546f639c",
+          "applicability": "definite",
+          "claim_id": "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-b1",
+              "revision": "snapshot:synthetic:d001:snapshot-b1",
+              "source_id": "synthetic:d001:source-advisory-b",
+              "source_record_id": "synthetic:d001:record-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:advisory-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/revisionOfAdvisory",
+            "subject_id": "synthetic:d001:revision-b1"
+          },
+          "premise_id": "base:5af6b7f64788c87afc5980dd812bfae2afc1919b6fbe0d0ea62ab260221683a0",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:ce3ad3056f9b498406ce035e903929f09c1a64ae632bd6428dfdbbf98072b239",
+          "applicability": "definite",
+          "claim_id": "d001:claim:878baa55aa4f8f4ff1fb287c91df0c1088098046aca330747c8ab5b9b242d8de",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+              "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-advisory-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/revisionOfAdvisory",
+            "subject_id": "synthetic:d001:revision-nexus-b"
+          },
+          "premise_id": "base:5e75146dcc0efa47515d7c3015fcb3c719b2901312cc03d510119c05699091b4",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:8e5a37c3c25b231a1576a17b5b304b713c24a21ed3bc03afa80581c5e070e003",
+          "applicability": "definite",
+          "claim_id": "d001:claim:82469b5758a4306b796d4ec952f4aee3d7bcd5e7ef375a2251d26907ecc4b8ec",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "kind": "literal",
+              "value": "known"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentPrerequisite",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-b"
+          },
+          "premise_id": "base:69dbfde5d1e40cd5577d32f22339296c2010ccc4dc2282f60bfe5f221e3b17b8",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:ddec54d3b23d9588e13a9c7df5e313b00112fcae51203820e1600ff3b88ed6d5",
+          "applicability": "definite",
+          "claim_id": "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-b1",
+              "revision": "snapshot:synthetic:d001:snapshot-b1",
+              "source_id": "synthetic:d001:source-advisory-b",
+              "source_record_id": "synthetic:d001:record-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:range-b1",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+            "subject_id": "synthetic:d001:revision-b1"
+          },
+          "premise_id": "base:75d73bd4e8ffbf63c8b93a04d30afe5eb32527e3bdf7c22d948bfeb9842120e0",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:d54bd54fdfba8e03812a7362511f156c44385e2da19029c5b0d87f9e3948079c",
+          "applicability": "definite",
+          "claim_id": "d001:claim:18660de028bb7d4d94cec5ef15a5c69832abe89c505ce5d6e8542775eafc3478",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+              "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/rangeMatchesVersion",
+            "subject_id": "synthetic:d001:range-nexus-b"
+          },
+          "premise_id": "base:774e1e3fe38202c727ef52a72e7a8f4859531bfb930a9d78ecf727aae9fe8cdf",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:8747276e6c6509b384a49f62932d5824366841109304af0766bb5e7ac86607b1",
+          "applicability": "definite",
+          "claim_id": "d001:claim:94ce89b9dd59933d3496b0ebcd1f604e6643f84b84ffcf76fea2f88404a0bd69",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-inventory",
+              "source_id": "synthetic:d001:source-veritas-inventory",
+              "source_record_id": "synthetic:d001:record-veritas-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:service-checkout",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/deploymentHostsService",
+            "subject_id": "synthetic:veritas:deployment-checkout"
+          },
+          "premise_id": "base:8d6a39ec6eba24de5727613afdabd60e30a0db005e48aaa3bf62959c521782ef",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:e5467bddc31f1c4038bdab6561ecd325feda9a86beffd1b3477727364c5f9675",
+          "applicability": "definite",
+          "claim_id": "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-a1",
+              "revision": "snapshot:synthetic:d001:snapshot-a1",
+              "source_id": "synthetic:d001:source-advisory-a",
+              "source_record_id": "synthetic:d001:record-advisory-a"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:advisory-a",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/revisionOfAdvisory",
+            "subject_id": "synthetic:d001:revision-a1"
+          },
+          "premise_id": "base:8ef3dc1eb00dc7694d1b2b2063d3b8ed88f782b10e593ff40009080aca34be89",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:ce2e135f39d64726204d2a3e698632d39df5b77ef1bb6e505a7075e1e8d82bdc",
+          "applicability": "definite",
+          "claim_id": "d001:claim:451279f4c43994e58426af7471f1f7cee4275aad539471db334a39f00c6af340",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentRelease",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-a"
+          },
+          "premise_id": "base:8f9323c0c5d5bb983c8cf9ec08dbdbdfecfc5bb56cc7a26115b7b2b3df2dae09",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:353c8b4c6a1f965849a87f3c0f19ef7a60ee89ecadd400d5b2a41fc33e90cd84",
+          "applicability": "definite",
+          "claim_id": "d001:claim:a52bb6d85ef978a1fd2e86250bc8fdb6cbb82b4c00db29230b971a8812a7a62e",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-assurance-roles",
+              "source_id": "synthetic:d001:source-veritas-nexus-assurance-roles",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-assurance-roles"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/jointSecond",
+            "subject_id": "synthetic:veritas:nexus-combined-unapproved-requirement"
+          },
+          "premise_id": "base:9ac788d37f728e22503da9b7de651625de3dbb4dabfa6da6230a07d6bc890034",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:08fdc269d620b997d8c515594df7bd0a31b9f149ced93b46b76f2fe5b29c06b0",
+          "applicability": "definite",
+          "claim_id": "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-inventory",
+              "source_id": "synthetic:d001:source-inventory",
+              "source_record_id": "synthetic:d001:record-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:direct-occurrence",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/repositoryHasDependency",
+            "subject_id": "synthetic:d001:repo-direct"
+          },
+          "premise_id": "base:a386b1520930959defe69d2c4fe97472c2ea25f7115889d06d0b65ad62ed0e39",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:a0ddc945f0b4d377c11eebd9e0fa04029032eaa35ff94bfc47d503787aee210f",
+          "applicability": "definite",
+          "claim_id": "d001:claim:f0f8112c359b4bc5f5553326392e57bb7a1b1e87aba983cbf513f38e530cabf6",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+              "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:range-nexus-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+            "subject_id": "synthetic:d001:revision-nexus-b"
+          },
+          "premise_id": "base:a6e2ee638e2dbfb794ec202f7de38599526e7b74c258df601521b9c6d73f5747",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:a46c31f83611e1961a63fb4e0aca2741f35abbf13451de9ea98901b23d19a604",
+          "applicability": "definite",
+          "claim_id": "d001:claim:cc1524a3535ac02c22c067bb6520597298965d54ccff6c5ff915f4e5e05fc2c7",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-assurance-roles",
+              "source_id": "synthetic:d001:source-veritas-nexus-assurance-roles",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-assurance-roles"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/jointFirst",
+            "subject_id": "synthetic:veritas:nexus-combined-unapproved-requirement"
+          },
+          "premise_id": "base:b11916452b1cafc16583ceb444582eeca6a7406bd2d3de265ef161d2bb1df9e9",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:8b1635dd036dfbed16f9342bc705e09f20665737b7dec9bb62cd5f13079c2968",
+          "applicability": "definite",
+          "claim_id": "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-a1",
+              "revision": "snapshot:synthetic:d001:snapshot-a1",
+              "source_id": "synthetic:d001:source-advisory-a",
+              "source_record_id": "synthetic:d001:record-advisory-a"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:d001:range-a1",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+            "subject_id": "synthetic:d001:revision-a1"
+          },
+          "premise_id": "base:bb32e10b1b5ee762220e3f1d44435b7c0358fb90b7a05783c5b73e6cca456881",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:f5b8c46e4957a4ed9a36bf4322727964fceb3939e8b5383f033c45cff939fdbe",
+          "applicability": "definite",
+          "claim_id": "d001:claim:7966ea853c7fd0c7cb58f68b8d6b8e0653983f309e14a1cb62719349cc5fa76f",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:critical-payment-data",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentAsset",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-b"
+          },
+          "premise_id": "base:c06b7fc07a99b1cebde435cd335b2b8f819617161f39f41660382d0705bf5b52",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:90434739c98ecf2ea78ba904624e9ee27d5294f052d6d856d545bfeba17eb239",
+          "applicability": "definite",
+          "claim_id": "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-inventory",
+              "source_id": "synthetic:d001:source-inventory",
+              "source_record_id": "synthetic:d001:record-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/dependencyResolvesToVersion",
+            "subject_id": "synthetic:d001:direct-occurrence"
+          },
+          "premise_id": "base:c7185f784677c0cb93d7bbb1efdaff79186321e646eb99bbe724f2bab759a689",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:231225949ee5fa5a7d557f466ac5c12a675a7edd363365c470ad649c3f68e92d",
+          "applicability": "definite",
+          "claim_id": "d001:claim:3696cf12ff2e72defd152591137b3e15f088b309fa89f32e1b49983b56e20094",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:deployment-checkout",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentDeployment",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-a"
+          },
+          "premise_id": "base:c77c15233212f90025492079bc96d7c7d5a30cd17a27a213110be3a30d508039",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:cd56a0c583c916ff09379cb56b14e8e43e2071ae6f6b0ed427de06e5e480501b",
+          "applicability": "definite",
+          "claim_id": "d001:claim:9463abfd11a62826cd6180a42445f5bd842410e5f73c29e88deb40cf94f6b92c",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-sentinel-current",
+              "source_id": "synthetic:d001:source-veritas-sentinel-current",
+              "source_record_id": "synthetic:d001:record-veritas-sentinel-current"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/witnessForCondition",
+            "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a"
+          },
+          "premise_id": "base:d3b82e6c9607e7530e6372538c13feedb8c6d1286b42a4405f1efbf90f0308ff",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:2a38f3d16b2b57c72ab762d035d575a97da9deda6f4381be5b1d365ad30f98ed",
+          "applicability": "definite",
+          "claim_id": "d001:claim:75e70f93e7d37dfdbfb388ed0ce252d5f26e845a0062669d01f4114e83da7358",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentRelease",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-b"
+          },
+          "premise_id": "base:d78c126078c1699e88989aa09f6c41c8f813d8c18ad32afbe07248fea1498f9b",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:3979decc830d20a067ed1d7f8b99f1ee9f55579ae90ece22728558a046305204",
+          "applicability": "definite",
+          "claim_id": "d001:claim:f16772ffcd6eb57225bd72305dcd6edbfa59cdbbc7ada474ba8fc80d1edaa82c",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+              "source_id": "synthetic:d001:source-veritas-nexus-members",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-finding-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/assessmentVulnerability",
+            "subject_id": "synthetic:veritas:assessment-nexus-unapproved-b"
+          },
+          "premise_id": "base:db98699afefab1691109898605f3c87ca39dbff81e732d7105efd7f5c21e488b",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:696e9f98c8e9242fe762bc738a704f56fa09fe32f40d1ba38b420df3bfd92e79",
+          "applicability": "definite",
+          "claim_id": "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-inventory",
+              "revision": "snapshot:synthetic:d001:snapshot-inventory",
+              "source_id": "synthetic:d001:source-inventory",
+              "source_record_id": "synthetic:d001:record-inventory"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/versionOfPackage",
+            "subject_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5"
+          },
+          "premise_id": "base:dbc224c71a54faf66b4bc4b746285cc28e95268edb9bc0b4d05bedc823a86a66",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:1e7bd0eaf8a34350ddd2982309615aa1250f8f7586803a0c1a82a00435929838",
+          "applicability": "definite",
+          "claim_id": "d001:claim:093cc1775b2099af9092442bcce7035cf0668645ddadf0697334c8174415a149",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+              "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-finding-b",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/advisoryDescribesVulnerability",
+            "subject_id": "synthetic:veritas:nexus-advisory-b"
+          },
+          "premise_id": "base:e2e10dfc3348189cfe45f4ab099502af118aba75c657f4901a85e31032b974b4",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:c054c5ce9a6239e48f990510880d5a725dfe7f13a0b8c981037e7487c9921c87",
+          "applicability": "definite",
+          "claim_id": "d001:claim:43f3651bbb2d57816ab5fe050f4d958dc91733edbf206f8f4b2ffcf073b8ea3e",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-assurance-roles",
+              "source_id": "synthetic:d001:source-veritas-nexus-assurance-roles",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-assurance-roles"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-combined-unapproved",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/jointForAssessment",
+            "subject_id": "synthetic:veritas:nexus-combined-unapproved-requirement"
+          },
+          "premise_id": "base:f25fad05538c95434f86ae104a0b3e931656484df1d862c317063bbfd3f08edf",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:fafec0f2e949f9e12e9212c0f2634fd614643827832f0e50765581197ef522cb",
+          "applicability": "definite",
+          "claim_id": "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-b1",
+              "revision": "snapshot:synthetic:d001:snapshot-b1",
+              "source_id": "synthetic:d001:source-advisory-b",
+              "source_record_id": "synthetic:d001:record-advisory-b"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/rangeMatchesVersion",
+            "subject_id": "synthetic:d001:range-b1"
+          },
+          "premise_id": "base:f2b055ce65d776c8ff337b3461fc9bb565e3dc640b85cbb09c15643969dddaac",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:91eacd890797ea9f8e697bc03f3bf3266dfddd45ffcbf27427ed3ac24887fd0b",
+          "applicability": "definite",
+          "claim_id": "d001:claim:6ef24d48d11b866cb2528581699e55454380d5ed49c8f3cfe16aff407568c043",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+              "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-assurance-roles",
+              "source_id": "synthetic:d001:source-veritas-nexus-assurance-roles",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-assurance-roles"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/jointCondition",
+            "subject_id": "synthetic:veritas:nexus-combined-unapproved-requirement"
+          },
+          "premise_id": "base:fc00f8992b8210686ebd6bb9f9ee54fa1797a38b6c3c7441e02fc23bc1857bc5",
+          "status": "reported"
+        },
+        {
+          "admission_event_id": "evt:7d2032b90404cd2ae15f0a8a8f551e4608240738ac8099a08938f65e1e5934be",
+          "applicability": "definite",
+          "claim_id": "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+          "evidence": [
+            {
+              "evidence_id": "synthetic:d001:evidence-a1",
+              "revision": "snapshot:synthetic:d001:snapshot-a1",
+              "source_id": "synthetic:d001:source-advisory-a",
+              "source_record_id": "synthetic:d001:record-advisory-a"
+            }
+          ],
+          "fact": {
+            "object": {
+              "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+              "kind": "entity"
+            },
+            "predicate_id": "https://aion.example/cybersecurity/affectedRangeTargetsPackage",
+            "subject_id": "synthetic:d001:range-a1"
+          },
+          "premise_id": "base:fc254d58fcbcf1d2f6c89439b1d7812a02581cb3a6a2a9ee3e3e2348099e4617",
+          "status": "reported"
+        }
+      ],
+      "conclusion": {
+        "conclusion_id": "fact:470dbab20edeab2f17bc8a9ddf8abafcd1beac11b8f8cc6c15139712ff5e9e34",
+        "fact": {
+          "object": {
+            "entity_id": "synthetic:veritas:nexus-combined-unapproved-requirement",
+            "kind": "entity"
+          },
+          "predicate_id": "https://aion.example/cybersecurity/combinedSupportedBy",
+          "subject_id": "synthetic:veritas:nexus-combined-unapproved"
+        },
+        "justification_ids": [
+          "why:2097feafe3658b3654f125c0091e71a66b871eaff5f9e3cdd43aba81fdd3013c"
+        ],
+        "qualification": "policy_qualified",
+        "status": "SUPPORTED"
+      },
+      "conclusion_id": "fact:470dbab20edeab2f17bc8a9ddf8abafcd1beac11b8f8cc6c15139712ff5e9e34",
+      "context": {
+        "domain_id": "cybersecurity",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "query": {
+          "known_at": null,
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "schema_version": "3.0",
+          "through_sequence": 6,
+          "unknown_mode": "exclude",
+          "valid_at": "2026-02-15T12:00:00Z"
+        },
+        "reconstruction": "pinned_rule_set",
+        "rule_pin": {
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1"
+        },
+        "snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+        "through_sequence": 6,
+        "trust": "accepted_and_reported"
+      },
+      "derivations": [
+        {
+          "bindings": [
+            {
+              "name": "advisory",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-advisory-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "p",
+              "value": {
+                "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "range",
+              "value": {
+                "entity_id": "synthetic:d001:range-nexus-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "rev",
+              "value": {
+                "entity_id": "synthetic:d001:revision-nexus-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "vuln",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-finding-b",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:81f7410d7240559ebcdac76d5087ef6c444e75d5e237b8f66b025b77dbf10126",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:066117ad3eb7ce6355c8c5c069450d00b723df332515e52b710a1debee979f40",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-inventory",
+            "synthetic:d001:evidence-veritas-nexus-advisory-b"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:5e75146dcc0efa47515d7c3015fcb3c719b2901312cc03d510119c05699091b4"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:e2e10dfc3348189cfe45f4ab099502af118aba75c657f4901a85e31032b974b4"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:a6e2ee638e2dbfb794ec202f7de38599526e7b74c258df601521b9c6d73f5747"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:564a3ca067e372fe74fd63e3e5f13a3cc740ed66d141aa4ac66e90a0e78042fe"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:dbc224c71a54faf66b4bc4b746285cc28e95268edb9bc0b4d05bedc823a86a66"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:774e1e3fe38202c727ef52a72e7a8f4859531bfb930a9d78ecf727aae9fe8cdf"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "R01",
+          "rule_provenance": "D001 reviewed defensive inference policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "a",
+              "value": {
+                "entity_id": "synthetic:veritas:critical-payment-data",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "v",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "x",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:1758ed9efeba2083a41ecb18300ecbc504e6dcb0a3d12514956e77a4975fd00b",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:12024f5c592f67fa5213e59fe03872c53fc794dca05386e2f6241087d88e828d",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:b17d9e767d357b3a071dcd35e9bb0ed05e5ddaf65fe940adff1199390fd8affd"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:129335073fc698419d31cf6c52ee9dc54752b636d8137623a3514860d1466022"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:69dbfde5d1e40cd5577d32f22339296c2010ccc4dc2282f60bfe5f221e3b17b8"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "NX01-member",
+          "rule_provenance": "NEXUS approved scoped defensive policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "e",
+              "value": {
+                "entity_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "k",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-combined-unapproved",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "r",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-combined-unapproved-requirement",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:470dbab20edeab2f17bc8a9ddf8abafcd1beac11b8f8cc6c15139712ff5e9e34",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:2097feafe3658b3654f125c0091e71a66b871eaff5f9e3cdd43aba81fdd3013c",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-assurance-roles"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:f25fad05538c95434f86ae104a0b3e931656484df1d862c317063bbfd3f08edf"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:0a5d635dee4be1ff8154c767619d2e6d6aaae2346b0e50041e52c34e54ac14f2"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "NX04-support",
+          "rule_provenance": "NEXUS approved scoped defensive policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "assessment",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "asset",
+              "value": {
+                "entity_id": "synthetic:veritas:critical-payment-data",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "deployment",
+              "value": {
+                "entity_id": "synthetic:veritas:deployment-checkout",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "service",
+              "value": {
+                "entity_id": "synthetic:veritas:service-checkout",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:d01b6b3ec6bb955a31ce37c82e47208977f309f2abdbb1dd46cc25670f60ae78",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:219255237d37bb9ccf98e02b316f0e74bfad5acd8cc79bf30d4c1cd0706c0e5a",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-inventory",
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:c77c15233212f90025492079bc96d7c7d5a30cd17a27a213110be3a30d508039"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:2774035e6c20016495366112461d4518c586d56bac603f2fc3c5d4ea8dd397d7"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:8d6a39ec6eba24de5727613afdabd60e30a0db005e48aaa3bf62959c521782ef"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:4c07579992e9378edacad172be1ad932f100d031d5062d4a5ed0318aa969ed8a"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "V03",
+          "rule_provenance": "VERITAS approved defensive impact policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "deployment",
+              "value": {
+                "entity_id": "synthetic:veritas:deployment-checkout",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "occurrence",
+              "value": {
+                "entity_id": "synthetic:d001:direct-occurrence",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "repo",
+              "value": {
+                "entity_id": "synthetic:d001:repo-direct",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:0748744d657735f67d9688d4a6148857cbcaacac6600ea6e11dc6ecca1f892e1",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:2b7a83c480efda69db7f95c6d73d4919fbd6aa893afcb58a2c54ea59727ba53e",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-inventory",
+            "synthetic:d001:evidence-veritas-inventory"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:3e8befb679f5219b4054561e4a4b512d70930c013a5dea1d34d3a86f005be8e7"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:a386b1520930959defe69d2c4fe97472c2ea25f7115889d06d0b65ad62ed0e39"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:c7185f784677c0cb93d7bbb1efdaff79186321e646eb99bbe724f2bab759a689"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "V01-direct",
+          "rule_provenance": "VERITAS approved defensive impact policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "a",
+              "value": {
+                "entity_id": "synthetic:veritas:critical-payment-data",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "c",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "e",
+              "value": {
+                "entity_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "r",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-combined-unapproved-requirement",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "x",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "y",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:0a5d635dee4be1ff8154c767619d2e6d6aaae2346b0e50041e52c34e54ac14f2",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:2ce96985ce492816e7db0d9cbdc035e28d54df5a0277d1ffb0fb8fc6d3a8e8f7",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-assurance-roles"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:b11916452b1cafc16583ceb444582eeca6a7406bd2d3de265ef161d2bb1df9e9"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:9ac788d37f728e22503da9b7de651625de3dbb4dabfa6da6230a07d6bc890034"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:31f14c6bfa1704b98c8a0368da4021bb33fef46da34b22ee9153e443f469bff2"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:1758ed9efeba2083a41ecb18300ecbc504e6dcb0a3d12514956e77a4975fd00b"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:fc00f8992b8210686ebd6bb9f9ee54fa1797a38b6c3c7441e02fc23bc1857bc5"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:a4ee0f5c0dc5af300d9c13654f2519a25475a927284163e39b18bb01cfbc94c3"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "NX03-conjunction",
+          "rule_provenance": "NEXUS approved scoped defensive policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "a",
+              "value": {
+                "entity_id": "synthetic:veritas:critical-payment-data",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "v",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "x",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:31f14c6bfa1704b98c8a0368da4021bb33fef46da34b22ee9153e443f469bff2",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:2dc008009942704d160991042193812af3db3f5b69a5b23c85567e68bbfb7341",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:9ee1834e55b71b6baea457874a420bd0505b10ed2fb6c9a95280ce2039ba0710"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:d01b6b3ec6bb955a31ce37c82e47208977f309f2abdbb1dd46cc25670f60ae78"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:25f7fb81e99c4772a8e6854695426b716005b71a69b50c7757c4972c59109b33"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "NX01-member",
+          "rule_provenance": "NEXUS approved scoped defensive policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "assessment",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "deployment",
+              "value": {
+                "entity_id": "synthetic:veritas:deployment-checkout",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "vuln",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-finding-b",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:b17d9e767d357b3a071dcd35e9bb0ed05e5ddaf65fe940adff1199390fd8affd",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:43afc372d957cb0057050973052971e6dfac567c4a64cc0d6eb5a81aadb93f34",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:4df3063f6785069cc56368e9e699c3fed667654ecfc67479d59ddfd777ee66ed"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:db98699afefab1691109898605f3c87ca39dbff81e732d7105efd7f5c21e488b"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:d78c126078c1699e88989aa09f6c41c8f813d8c18ad32afbe07248fea1498f9b"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:0748744d657735f67d9688d4a6148857cbcaacac6600ea6e11dc6ecca1f892e1"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:81f7410d7240559ebcdac76d5087ef6c444e75d5e237b8f66b025b77dbf10126"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "V02",
+          "rule_provenance": "VERITAS approved defensive impact policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "assessment",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "asset",
+              "value": {
+                "entity_id": "synthetic:veritas:critical-payment-data",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "deployment",
+              "value": {
+                "entity_id": "synthetic:veritas:deployment-checkout",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "service",
+              "value": {
+                "entity_id": "synthetic:veritas:service-checkout",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:129335073fc698419d31cf6c52ee9dc54752b636d8137623a3514860d1466022",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:9a4926083223c042c874674e766450523a6f1d5aafaa641c034b5925e1424380",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-inventory",
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:4df3063f6785069cc56368e9e699c3fed667654ecfc67479d59ddfd777ee66ed"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:c06b7fc07a99b1cebde435cd335b2b8f819617161f39f41660382d0705bf5b52"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:8d6a39ec6eba24de5727613afdabd60e30a0db005e48aaa3bf62959c521782ef"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:4c07579992e9378edacad172be1ad932f100d031d5062d4a5ed0318aa969ed8a"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "V03",
+          "rule_provenance": "VERITAS approved defensive impact policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "advisory",
+              "value": {
+                "entity_id": "synthetic:d001:advisory-a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "p",
+              "value": {
+                "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "range",
+              "value": {
+                "entity_id": "synthetic:d001:range-a1",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "rev",
+              "value": {
+                "entity_id": "synthetic:d001:revision-a1",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "vuln",
+              "value": {
+                "entity_id": "synthetic:d001:vulnerability",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:7bd82f65f2ffd3afe91c3bdfba77dabe9e5570d9d15e7dbb7a6f6afe17523560",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:a09751d9e0bf9befbe68831e4404887e330517689fa4042bf992b918d27fbaaf",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-a1",
+            "synthetic:d001:evidence-inventory"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:8ef3dc1eb00dc7694d1b2b2063d3b8ed88f782b10e593ff40009080aca34be89"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:0e3cbabdea745502d85da6b3776b8b0f2b43a9f896506464a2349de80cd8545d"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:bb32e10b1b5ee762220e3f1d44435b7c0358fb90b7a05783c5b73e6cca456881"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:fc254d58fcbcf1d2f6c89439b1d7812a02581cb3a6a2a9ee3e3e2348099e4617"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:dbc224c71a54faf66b4bc4b746285cc28e95268edb9bc0b4d05bedc823a86a66"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:107edc99c2f197b4c678f333959c53d27d433e2648df282fa7f2799391ba92eb"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "R01",
+          "rule_provenance": "D001 reviewed defensive inference policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "assessment",
+              "value": {
+                "entity_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "deployment",
+              "value": {
+                "entity_id": "synthetic:veritas:deployment-checkout",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "vuln",
+              "value": {
+                "entity_id": "synthetic:d001:vulnerability",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:9ee1834e55b71b6baea457874a420bd0505b10ed2fb6c9a95280ce2039ba0710",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:ce81bd5aa3e4418b2af4848c422bb7f1b1c982fcd1ec18c58389a5f182dcc2df",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-members"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:c77c15233212f90025492079bc96d7c7d5a30cd17a27a213110be3a30d508039"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:047b4d8506e770f33660503ac7e51d775dcca1c450527cb904d2c2e617d81e30"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:8f9323c0c5d5bb983c8cf9ec08dbdbdfecfc5bb56cc7a26115b7b2b3df2dae09"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:0748744d657735f67d9688d4a6148857cbcaacac6600ea6e11dc6ecca1f892e1"
+            },
+            {
+              "kind": "conclusion",
+              "reference_id": "fact:7bd82f65f2ffd3afe91c3bdfba77dabe9e5570d9d15e7dbb7a6f6afe17523560"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "V02",
+          "rule_provenance": "VERITAS approved defensive impact policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "c",
+              "value": {
+                "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "e",
+              "value": {
+                "entity_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:a4ee0f5c0dc5af300d9c13654f2519a25475a927284163e39b18bb01cfbc94c3",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:df3b26b9a2ea689e021bac58d6f2bb670c0335cf24203c5d11e26ffe9122f201",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-veritas-sentinel-current"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:d3b82e6c9607e7530e6372538c13feedb8c6d1286b42a4405f1efbf90f0308ff"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:07fbd781dd3cb3b294a5d0c3683e3640d834d6934766d742d70a3c97d19f4293"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "NX02-witness",
+          "rule_provenance": "NEXUS approved scoped defensive policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        },
+        {
+          "bindings": [
+            {
+              "name": "advisory",
+              "value": {
+                "entity_id": "synthetic:d001:advisory-b",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "p",
+              "value": {
+                "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "range",
+              "value": {
+                "entity_id": "synthetic:d001:range-b1",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "rev",
+              "value": {
+                "entity_id": "synthetic:d001:revision-b1",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                "kind": "entity"
+              }
+            },
+            {
+              "name": "vuln",
+              "value": {
+                "entity_id": "synthetic:d001:vulnerability",
+                "kind": "entity"
+              }
+            }
+          ],
+          "conclusion_id": "fact:7bd82f65f2ffd3afe91c3bdfba77dabe9e5570d9d15e7dbb7a6f6afe17523560",
+          "cyclic_premise_ids": [],
+          "derivation_id": "why:dfb1b730b38c5dd6b1c873e482e71a2ab79b9b4ee2cd582c7d842acc7bbbbd8e",
+          "direct_evidence_ids": [
+            "synthetic:d001:evidence-b1",
+            "synthetic:d001:evidence-inventory"
+          ],
+          "grounding": "rank_decreasing",
+          "premises": [
+            {
+              "kind": "base",
+              "reference_id": "base:5af6b7f64788c87afc5980dd812bfae2afc1919b6fbe0d0ea62ab260221683a0"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:3b2d9085d8392dcbfa9535ac5f5d9275bee8a24326b2203a9c14b06284915eb9"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:75d73bd4e8ffbf63c8b93a04d30afe5eb32527e3bdf7c22d948bfeb9842120e0"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:050c1ccea7524d9c1b775c953719e60cf0cd2cc2f1fce3f414430387553cf4d9"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:dbc224c71a54faf66b4bc4b746285cc28e95268edb9bc0b4d05bedc823a86a66"
+            },
+            {
+              "kind": "base",
+              "reference_id": "base:f2b055ce65d776c8ff337b3461fc9bb565e3dc640b85cbb09c15643969dddaac"
+            }
+          ],
+          "qualification": "policy_qualified",
+          "rule_id": "R01",
+          "rule_provenance": "D001 reviewed defensive inference policy",
+          "rule_version": "1",
+          "status": "SUPPORTED"
+        }
+      ],
+      "evidence_origins": [
+        {
+          "evidence_id": "synthetic:d001:evidence-a1",
+          "revision": "snapshot:synthetic:d001:snapshot-a1",
+          "source_id": "synthetic:d001:source-advisory-a",
+          "source_record_id": "synthetic:d001:record-advisory-a"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-b1",
+          "revision": "snapshot:synthetic:d001:snapshot-b1",
+          "source_id": "synthetic:d001:source-advisory-b",
+          "source_record_id": "synthetic:d001:record-advisory-b"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-inventory",
+          "revision": "snapshot:synthetic:d001:snapshot-inventory",
+          "source_id": "synthetic:d001:source-inventory",
+          "source_record_id": "synthetic:d001:record-inventory"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-veritas-inventory",
+          "revision": "snapshot:synthetic:d001:snapshot-veritas-inventory",
+          "source_id": "synthetic:d001:source-veritas-inventory",
+          "source_record_id": "synthetic:d001:record-veritas-inventory"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-veritas-nexus-advisory-b",
+          "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-advisory-b",
+          "source_id": "synthetic:d001:source-veritas-nexus-advisory-b",
+          "source_record_id": "synthetic:d001:record-veritas-nexus-advisory-b"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+          "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-assurance-roles",
+          "source_id": "synthetic:d001:source-veritas-nexus-assurance-roles",
+          "source_record_id": "synthetic:d001:record-veritas-nexus-assurance-roles"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-veritas-nexus-members",
+          "revision": "snapshot:synthetic:d001:snapshot-veritas-nexus-members",
+          "source_id": "synthetic:d001:source-veritas-nexus-members",
+          "source_record_id": "synthetic:d001:record-veritas-nexus-members"
+        },
+        {
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "revision": "snapshot:synthetic:d001:snapshot-veritas-sentinel-current",
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current"
+        }
+      ],
+      "independence": "unassessed",
+      "invalidated": [],
+      "limitations": [
+        "Logical support under the pinned rule set; external truth and source independence are unassessed.",
+        "Rule approval history is not modeled; results are reconstructions under the explicit pin."
+      ],
+      "schema_version": "4.0",
+      "source_ids": [
+        "synthetic:d001:source-advisory-a",
+        "synthetic:d001:source-advisory-b",
+        "synthetic:d001:source-inventory",
+        "synthetic:d001:source-veritas-inventory",
+        "synthetic:d001:source-veritas-nexus-advisory-b",
+        "synthetic:d001:source-veritas-nexus-assurance-roles",
+        "synthetic:d001:source-veritas-nexus-members",
+        "synthetic:d001:source-veritas-sentinel-current"
+      ],
+      "status": "SUPPORTED",
+      "truncated": false
+    }
+  ],
+  "quarantine": null,
+  "replay": null,
+  "schema_version": "sentinel.1"
+}

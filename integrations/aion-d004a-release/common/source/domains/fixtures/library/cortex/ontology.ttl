@@ -1,0 +1,21 @@
+# Synthetic GENESIS fixture. These declarations describe invented library records.
+@prefix ex: <https://example.test/aion/library/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:ontology a owl:Ontology ; owl:versionIRI ex:cortex-v1 .
+ex:Book a owl:Class .
+ex:Branch a owl:Class .
+ex:heldAt a owl:ObjectProperty ; rdfs:domain ex:Book ; rdfs:range ex:Branch .
+ex:pageCount a owl:DatatypeProperty ; rdfs:domain ex:Book ; rdfs:range xsd:integer .
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+ex:ReferenceBook a owl:Class ; rdfs:subClassOf ex:Book .
+ex:Book owl:disjointWith ex:Branch .
+ex:PresenceShape a sh:NodeShape ;
+    sh:targetClass ex:Book ;
+    sh:property [ sh:path ex:heldAt ; sh:minCount 1 ; sh:maxCount 2 ] ;
+    sh:property [ sh:path ex:pageCount ; sh:minCount 1 ; sh:maxCount 1 ] .
+ex:alternateLocation a owl:ObjectProperty ; rdfs:domain ex:Book ; rdfs:range ex:Branch .

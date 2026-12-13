@@ -1,0 +1,12 @@
+{
+  "query": {
+    "before_sequence": 2,
+    "decision_id": "synthetic:veritas:decision-checkout",
+    "op": "explain_decision_change",
+    "scope": {
+      "through_sequence": 3,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "veritas.1"
+}

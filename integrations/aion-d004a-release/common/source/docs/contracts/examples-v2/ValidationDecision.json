@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "outcome": "REJECTED",
+  "domain_id": "library",
+  "ontology_version": "https://example.test/aion/library/cortex-v1",
+  "ontology_fingerprint": "d3abda07996ec5ddf6f1523e7ff6bd031d977e7bf6bf9aaec319e40c27347fff",
+  "rules": [
+    {
+      "rule": "contract",
+      "target": "batch",
+      "record_id": null,
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "version",
+      "target": "batch",
+      "record_id": null,
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "evidence",
+      "record_id": "synthetic:library:evidence-1",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "evidence",
+      "target": "evidence",
+      "record_id": "synthetic:library:evidence-1",
+      "status": "failed",
+      "reason": "digest_mismatch"
+    },
+    {
+      "rule": "identity",
+      "target": "evidence",
+      "record_id": "synthetic:library:evidence-2",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "evidence",
+      "target": "evidence",
+      "record_id": "synthetic:library:evidence-2",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "entity",
+      "record_id": "synthetic:library:item",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "semantics",
+      "target": "entity",
+      "record_id": "synthetic:library:item",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "entity",
+      "record_id": "synthetic:library:site-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "semantics",
+      "target": "entity",
+      "record_id": "synthetic:library:site-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "entity",
+      "record_id": "synthetic:library:site-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "semantics",
+      "target": "entity",
+      "record_id": "synthetic:library:site-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "version",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "version",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "identity",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "version",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "contract",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "references",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "evidence",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "failed",
+      "reason": "unresolved_evidence"
+    },
+    {
+      "rule": "semantics",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "contract",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "references",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "evidence",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "semantics",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "status": "failed",
+      "reason": "invalid_domain_range"
+    },
+    {
+      "rule": "contract",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "references",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "evidence",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "failed",
+      "reason": "unsupported_evidence"
+    },
+    {
+      "rule": "semantics",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "status": "passed",
+      "reason": null
+    },
+    {
+      "rule": "constraints",
+      "target": "batch",
+      "record_id": null,
+      "status": "not_evaluated",
+      "reason": "record checks must pass before counting values"
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "digest_mismatch",
+      "target": "evidence",
+      "record_id": "synthetic:library:evidence-1",
+      "ontology_version": "https://example.test/aion/library/cortex-v1",
+      "evidence_ids": [
+        "synthetic:library:evidence-1"
+      ],
+      "concept_id": null,
+      "path": [],
+      "message": "supplied content differs from the evidence digest",
+      "severity": "error",
+      "handling": "correct the original content or declared digest",
+      "consider_extension": false
+    },
+    {
+      "code": "unresolved_evidence",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-a",
+      "ontology_version": "https://example.test/aion/library/cortex-v1",
+      "evidence_ids": [
+        "synthetic:library:missing-evidence"
+      ],
+      "concept_id": null,
+      "path": [
+        "evidence_ids",
+        0
+      ],
+      "message": "evidence synthetic:library:missing-evidence is absent",
+      "severity": "warning",
+      "handling": "supply the referenced evidence",
+      "consider_extension": false
+    },
+    {
+      "code": "invalid_domain_range",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-b",
+      "ontology_version": "https://example.test/aion/library/cortex-v1",
+      "evidence_ids": [
+        "synthetic:library:evidence-2"
+      ],
+      "concept_id": "https://example.test/aion/library/heldAt",
+      "path": [],
+      "message": "subject type, object type or datatype violates the predicate declaration",
+      "severity": "error",
+      "handling": "correct the resolved types or predicate mapping",
+      "consider_extension": false
+    },
+    {
+      "code": "digest_mismatch",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "ontology_version": "https://example.test/aion/library/cortex-v1",
+      "evidence_ids": [
+        "synthetic:library:evidence-1"
+      ],
+      "concept_id": null,
+      "path": [
+        "evidence_ids",
+        0
+      ],
+      "message": "evidence synthetic:library:evidence-1 differs from its claimed digest",
+      "severity": "error",
+      "handling": "correct the evidence bytes or digest",
+      "consider_extension": false
+    },
+    {
+      "code": "unsupported_evidence",
+      "target": "claim",
+      "record_id": "synthetic:library:claim-literal",
+      "ontology_version": "https://example.test/aion/library/cortex-v1",
+      "evidence_ids": [
+        "synthetic:library:evidence-1"
+      ],
+      "concept_id": null,
+      "path": [],
+      "message": "no observed evidence identifies this source record and snapshot",
+      "severity": "warning",
+      "handling": "supply observed evidence for the stated source revision",
+      "consider_extension": false
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "synthetic:library:evidence-1",
+      "reference": "verified",
+      "integrity": "failed",
+      "authenticity": "unverified",
+      "semantic_support": "unverified"
+    },
+    {
+      "evidence_id": "synthetic:library:evidence-2",
+      "reference": "verified",
+      "integrity": "verified",
+      "authenticity": "unverified",
+      "semantic_support": "unverified"
+    },
+    {
+      "evidence_id": "synthetic:library:missing-evidence",
+      "reference": "failed",
+      "integrity": "not_applicable",
+      "authenticity": "unverified",
+      "semantic_support": "unverified"
+    }
+  ],
+  "claim_evidence": [
+    {
+      "claim_id": "synthetic:library:claim-a",
+      "evidence_ids": [
+        "synthetic:library:missing-evidence"
+      ]
+    },
+    {
+      "claim_id": "synthetic:library:claim-b",
+      "evidence_ids": [
+        "synthetic:library:evidence-2"
+      ]
+    },
+    {
+      "claim_id": "synthetic:library:claim-literal",
+      "evidence_ids": [
+        "synthetic:library:evidence-1"
+      ]
+    }
+  ],
+  "diagnostics_truncated": false
+}

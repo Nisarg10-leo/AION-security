@@ -1,0 +1,840 @@
+{
+  "$defs": {
+    "Binary": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "binary",
+          "title": "Kind",
+          "type": "string"
+        },
+        "object": {
+          "discriminator": {
+            "mapping": {
+              "entity": "#/$defs/EntityReference",
+              "literal": "#/$defs/TypedLiteral"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/EntityReference"
+            },
+            {
+              "$ref": "#/$defs/TypedLiteral"
+            }
+          ],
+          "title": "Object"
+        },
+        "subject_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Subject Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "subject_id",
+        "object"
+      ],
+      "title": "Binary",
+      "type": "object"
+    },
+    "Category": {
+      "additionalProperties": false,
+      "properties": {
+        "entity_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "kind": {
+          "const": "category",
+          "title": "Kind",
+          "type": "string"
+        },
+        "parent_type": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Type"
+        }
+      },
+      "required": [
+        "kind",
+        "entity_id"
+      ],
+      "title": "Category",
+      "type": "object"
+    },
+    "ClassMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "category",
+          "title": "Kind",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "type_id"
+      ],
+      "title": "ClassMapping",
+      "type": "object"
+    },
+    "EntityReference": {
+      "additionalProperties": false,
+      "properties": {
+        "entity_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "kind": {
+          "const": "entity",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "entity_id"
+      ],
+      "title": "EntityReference",
+      "type": "object"
+    },
+    "IntervalValidity": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "discriminator": {
+            "mapping": {
+              "known": "#/$defs/KnownBoundary",
+              "unbounded": "#/$defs/OtherBoundary",
+              "unknown": "#/$defs/OtherBoundary"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/KnownBoundary"
+            },
+            {
+              "$ref": "#/$defs/OtherBoundary"
+            }
+          ],
+          "title": "End"
+        },
+        "kind": {
+          "const": "interval",
+          "title": "Kind",
+          "type": "string"
+        },
+        "start": {
+          "discriminator": {
+            "mapping": {
+              "known": "#/$defs/KnownBoundary",
+              "unbounded": "#/$defs/OtherBoundary",
+              "unknown": "#/$defs/OtherBoundary"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/KnownBoundary"
+            },
+            {
+              "$ref": "#/$defs/OtherBoundary"
+            }
+          ],
+          "title": "Start"
+        }
+      },
+      "required": [
+        "kind",
+        "start",
+        "end"
+      ],
+      "title": "IntervalValidity",
+      "type": "object"
+    },
+    "KnownBoundary": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "format": "date-time",
+          "title": "At",
+          "type": "string"
+        },
+        "kind": {
+          "const": "known",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "at"
+      ],
+      "title": "KnownBoundary",
+      "type": "object"
+    },
+    "KnownValidity": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "End"
+        },
+        "kind": {
+          "const": "known",
+          "title": "Kind",
+          "type": "string"
+        },
+        "start": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Start"
+        }
+      },
+      "required": [
+        "kind",
+        "start",
+        "end"
+      ],
+      "title": "KnownValidity",
+      "type": "object"
+    },
+    "Missing": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "minLength": 1,
+          "title": "Field",
+          "type": "string"
+        },
+        "kind": {
+          "const": "missing",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "field"
+      ],
+      "title": "Missing",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "epistemic_status": {
+          "default": "reported",
+          "enum": [
+            "reported",
+            "hypothetical",
+            "derived",
+            "retracted",
+            "disputed",
+            "accepted"
+          ],
+          "title": "Epistemic Status",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "maxItems": 24,
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "extraction_method": {
+          "minLength": 1,
+          "title": "Extraction Method",
+          "type": "string"
+        },
+        "observation_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Observation Id",
+          "type": "string"
+        },
+        "original_description": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Description"
+        },
+        "original_term": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Term"
+        },
+        "recorded_at": {
+          "format": "date-time",
+          "title": "Recorded At",
+          "type": "string"
+        },
+        "requirement": {
+          "discriminator": {
+            "mapping": {
+              "binary": "#/$defs/Binary",
+              "category": "#/$defs/Category",
+              "missing": "#/$defs/Missing",
+              "qualified": "#/$defs/Qualified"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "$ref": "#/$defs/Binary"
+            },
+            {
+              "$ref": "#/$defs/Qualified"
+            },
+            {
+              "$ref": "#/$defs/Missing"
+            }
+          ],
+          "title": "Requirement"
+        },
+        "semantic_key": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Semantic Key",
+          "type": "string"
+        },
+        "source_fingerprint": {
+          "$ref": "#/$defs/SourceFingerprint"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_times": {
+          "$ref": "#/$defs/SourceTimes"
+        },
+        "valid_time": {
+          "discriminator": {
+            "mapping": {
+              "known": "#/$defs/KnownValidity",
+              "unknown": "#/$defs/UnknownValidity"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/KnownValidity"
+            },
+            {
+              "$ref": "#/$defs/UnknownValidity"
+            }
+          ],
+          "title": "Valid Time"
+        },
+        "validity": {
+          "anyOf": [
+            {
+              "discriminator": {
+                "mapping": {
+                  "interval": "#/$defs/IntervalValidity",
+                  "unknown": "#/$defs/UnknownValidity"
+                },
+                "propertyName": "kind"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/IntervalValidity"
+                },
+                {
+                  "$ref": "#/$defs/UnknownValidity"
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Validity"
+        }
+      },
+      "required": [
+        "observation_id",
+        "semantic_key",
+        "requirement",
+        "source_id",
+        "source_record_id",
+        "source_fingerprint",
+        "recorded_at",
+        "valid_time",
+        "evidence_ids",
+        "extraction_method"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "OtherBoundary": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "unbounded",
+            "unknown"
+          ],
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "OtherBoundary",
+      "type": "object"
+    },
+    "PredicateMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "binary",
+          "title": "Kind",
+          "type": "string"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "predicate_id"
+      ],
+      "title": "PredicateMapping",
+      "type": "object"
+    },
+    "Qualified": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "qualified",
+          "title": "Kind",
+          "type": "string"
+        },
+        "object": {
+          "discriminator": {
+            "mapping": {
+              "entity": "#/$defs/EntityReference",
+              "literal": "#/$defs/TypedLiteral"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/EntityReference"
+            },
+            {
+              "$ref": "#/$defs/TypedLiteral"
+            }
+          ],
+          "title": "Object"
+        },
+        "qualifier": {
+          "discriminator": {
+            "mapping": {
+              "entity": "#/$defs/EntityReference",
+              "literal": "#/$defs/TypedLiteral"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/EntityReference"
+            },
+            {
+              "$ref": "#/$defs/TypedLiteral"
+            }
+          ],
+          "title": "Qualifier"
+        },
+        "subject_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Subject Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "subject_id",
+        "object",
+        "qualifier"
+      ],
+      "title": "Qualified",
+      "type": "object"
+    },
+    "QualifiedMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "qualified",
+          "title": "Kind",
+          "type": "string"
+        },
+        "object_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Object Role",
+          "type": "string"
+        },
+        "qualifier_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Qualifier Role",
+          "type": "string"
+        },
+        "subject_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Subject Role",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "type_id",
+        "subject_role",
+        "object_role",
+        "qualifier_role"
+      ],
+      "title": "QualifiedMapping",
+      "type": "object"
+    },
+    "SourceFingerprint": {
+      "additionalProperties": false,
+      "properties": {
+        "content_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Sha256"
+        },
+        "snapshot_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot Id"
+        }
+      },
+      "title": "SourceFingerprint",
+      "type": "object"
+    },
+    "SourceTimes": {
+      "additionalProperties": false,
+      "properties": {
+        "modified_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Modified At"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Published At"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        }
+      },
+      "title": "SourceTimes",
+      "type": "object"
+    },
+    "TypedLiteral": {
+      "additionalProperties": false,
+      "properties": {
+        "datatype": {
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#string",
+            "http://www.w3.org/2001/XMLSchema#boolean",
+            "http://www.w3.org/2001/XMLSchema#integer"
+          ],
+          "title": "Datatype",
+          "type": "string"
+        },
+        "kind": {
+          "const": "literal",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "datatype",
+        "value"
+      ],
+      "title": "TypedLiteral",
+      "type": "object"
+    },
+    "UnknownValidity": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "unknown",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "UnknownValidity",
+      "type": "object"
+    }
+  },
+  "$id": "urn:aion:schema:v5:GapAssessment",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "affected_ids": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Affected Ids",
+      "type": "array"
+    },
+    "alternatives": {
+      "default": [],
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "base_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Base Fingerprint",
+      "type": "string"
+    },
+    "base_version": {
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+      "title": "Base Version",
+      "type": "string"
+    },
+    "competency_questions": {
+      "default": [],
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Competency Questions",
+      "type": "array"
+    },
+    "failed_requirements": {
+      "default": [],
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Failed Requirements",
+      "type": "array"
+    },
+    "gap_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Gap Id",
+      "type": "string"
+    },
+    "mappings": {
+      "default": [],
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "binary": "#/$defs/PredicateMapping",
+            "category": "#/$defs/ClassMapping",
+            "qualified": "#/$defs/QualifiedMapping"
+          },
+          "propertyName": "kind"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/ClassMapping"
+          },
+          {
+            "$ref": "#/$defs/PredicateMapping"
+          },
+          {
+            "$ref": "#/$defs/QualifiedMapping"
+          }
+        ]
+      },
+      "title": "Mappings",
+      "type": "array"
+    },
+    "next_action": {
+      "minLength": 1,
+      "title": "Next Action",
+      "type": "string"
+    },
+    "observation": {
+      "$ref": "#/$defs/Observation"
+    },
+    "schema_version": {
+      "const": "5.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "snapshot_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Snapshot Fingerprint",
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "NO_GAP",
+        "MAPPING_ERROR",
+        "MISSING_INFORMATION",
+        "AMBIGUOUS",
+        "UNSUPPORTED_ASSERTION",
+        "SUSPECTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP"
+      ],
+      "title": "State",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "gap_id",
+    "base_version",
+    "base_fingerprint",
+    "snapshot_fingerprint",
+    "observation",
+    "state",
+    "next_action"
+  ],
+  "title": "GapAssessment",
+  "type": "object"
+}

@@ -1,0 +1,59 @@
+{
+  "graph_counts": {
+    "admitted": {
+      "eligible_reviewed_witness_edges": 1,
+      "nodes": 124,
+      "relationships": 222
+    },
+    "last-withdrawal": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 18,
+      "relationships": 23
+    },
+    "shared-control-withdrawn": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 89,
+      "relationships": 145
+    },
+    "source-withdrawn": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 89,
+      "relationships": 145
+    },
+    "standby": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 89,
+      "relationships": 145
+    },
+    "standby-withdrawn": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 89,
+      "relationships": 145
+    },
+    "supported-condition": {
+      "eligible_reviewed_witness_edges": 0,
+      "nodes": 87,
+      "relationships": 144
+    }
+  },
+  "instances_by_kind": {
+    "accepted_event_log": 1,
+    "admission_audit_records": 9,
+    "command_requests": 12,
+    "command_responses": 12,
+    "guardrail_versions": 26,
+    "neo4j_scoped_projections": 7,
+    "structurally_valid_candidate_fixtures": 6
+  },
+  "intentional_invalid_candidate_rejected": true,
+  "published_schemas_match_generated": {
+    "Admission.schema.json": "2d45e0fec9b43ca0cb854caf500cc810133a106904e4b68ab9d5268cfd795832",
+    "Candidate.schema.json": "8361245723107587928556934c76f29b83a91513d7c5ecaf9e4319c744c4fa15",
+    "GuardrailRecord.schema.json": "cd329a7df459b8f926dd15b7dfaafd9a3400731d7e483b7814598f7bd9d77355",
+    "Projection.schema.json": "205f33a14749ae873d107224d427753c981be4de68612f09334700aa77ba7df1",
+    "Request.schema.json": "05e602ca754e7bab184367e2e011c342a565ec1554ea2097f81181a027f6c369",
+    "Response.schema.json": "d689e78e602f9c3ce27580a1ebc6652707478abe483372af7181f433077fe962"
+  },
+  "validated_json_instances": 73,
+  "validator": "jsonschema 4.10.3 Draft 2020-12"
+}

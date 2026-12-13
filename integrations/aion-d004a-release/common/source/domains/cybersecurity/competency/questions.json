@@ -1,0 +1,443 @@
+[
+  {
+    "id": "D001-CQ01",
+    "question": "Are differently named advisory identifiers automatically one vulnerability?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/SecurityAdvisory"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/advisoryDescribesVulnerability"
+    ],
+    "expected": {
+      "same_without_review": false,
+      "same_with_review": true
+    },
+    "evidence": "Authoritative source IDs and reviewed equivalent alias",
+    "reasoning_policy": "explicit-alias-only",
+    "difficulty": "intermediate",
+    "experiment": "D001-E03"
+  },
+  {
+    "id": "D001-CQ02",
+    "question": "Do same-named PyPI and npm projects share identity?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Package"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/identifier",
+      "https://aion.example/cybersecurity/packageEcosystem",
+      "https://aion.example/cybersecurity/packageName"
+    ],
+    "expected": {
+      "same_package": false
+    },
+    "evidence": "Canonical PURLs with observed ecosystem",
+    "reasoning_policy": "ecosystem-qualified-identity",
+    "difficulty": "basic",
+    "experiment": "D001-E03"
+  },
+  {
+    "id": "D001-CQ03",
+    "question": "Which version is supported by both advisory records at cutoff 1?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/AdvisoryRevision",
+      "https://aion.example/cybersecurity/AffectedRange",
+      "https://aion.example/cybersecurity/PackageVersion"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+      "https://aion.example/cybersecurity/rangeMatchesVersion",
+      "https://aion.example/cybersecurity/vulnerabilityAffectsVersion"
+    ],
+    "expected": {
+      "version": "1.2",
+      "state": "SUPPORTED",
+      "supporting_advisory_sources": 2
+    },
+    "evidence": "Both observed source snapshots, typed applicability results",
+    "reasoning_policy": "R01",
+    "difficulty": "intermediate",
+    "experiment": "D001-E06"
+  },
+  {
+    "id": "D001-CQ04",
+    "question": "Is the fixed version 2.0 inside the original A interval?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AffectedRange",
+      "https://aion.example/cybersecurity/RangeEvent",
+      "https://aion.example/cybersecurity/PackageVersion"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/rangeEventKind",
+      "https://aion.example/cybersecurity/rangeEventVersion"
+    ],
+    "expected": {
+      "version": "2.0",
+      "outcome": "NO_MATCH"
+    },
+    "evidence": "The original fixed boundary and exact public version",
+    "reasoning_policy": "D001 PyPI evaluator",
+    "difficulty": "basic",
+    "experiment": "D001-E04"
+  },
+  {
+    "id": "D001-CQ05",
+    "question": "Does the direct repository have a supported potential exposure?",
+    "concepts": [
+      "https://aion.example/cybersecurity/SoftwareRepository",
+      "https://aion.example/cybersecurity/DependencyOccurrence",
+      "https://aion.example/cybersecurity/Vulnerability"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/repositoryHasDependency",
+      "https://aion.example/cybersecurity/dependencyResolvesToVersion",
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "state": "SUPPORTED",
+      "scope": "potential"
+    },
+    "evidence": "Typed direct occurrence, exact resolution and R01 proof",
+    "reasoning_policy": "R02",
+    "difficulty": "intermediate",
+    "experiment": "D001-E05"
+  },
+  {
+    "id": "D001-CQ06",
+    "question": "Does an explicit multi-edge lockfile path support transitive exposure?",
+    "concepts": [
+      "https://aion.example/cybersecurity/SoftwareRepository",
+      "https://aion.example/cybersecurity/DependencyOccurrence",
+      "https://aion.example/cybersecurity/Vulnerability"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/repositoryHasDependency",
+      "https://aion.example/cybersecurity/dependencyHasChildOccurrence",
+      "https://aion.example/cybersecurity/repositoryHasTransitiveDependency",
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "state": "SUPPORTED",
+      "scope": "potential"
+    },
+    "evidence": "All observed edges and the terminal version resolution",
+    "reasoning_policy": "R03",
+    "difficulty": "advanced",
+    "experiment": "D001-E05"
+  },
+  {
+    "id": "D001-CQ07",
+    "question": "Can the unrelated repository acquire exposure from a shared vulnerability or package name alone?",
+    "concepts": [
+      "https://aion.example/cybersecurity/SoftwareRepository",
+      "https://aion.example/cybersecurity/Vulnerability"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "state": "NO_DERIVATION"
+    },
+    "evidence": "No eligible graph path at the same cutoff",
+    "reasoning_policy": "R02 and R03 positive only",
+    "difficulty": "intermediate",
+    "experiment": "D001-E05"
+  },
+  {
+    "id": "D001-CQ08",
+    "question": "Can the affected-version explanation recover both attributed range sources?",
+    "concepts": [
+      "https://aion.example/cybersecurity/SourceSnapshot",
+      "https://aion.example/cybersecurity/Evidence",
+      "https://aion.example/cybersecurity/AdvisoryRevision"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/rangeMatchesVersion",
+      "https://aion.example/cybersecurity/claimSupportedByEvidence",
+      "https://aion.example/cybersecurity/evidenceDerivedFromSourceRecord"
+    ],
+    "expected": {
+      "source_count": 2,
+      "r01_in_proof": true
+    },
+    "evidence": "Verified local bytes and source fingerprints for A1 and B1",
+    "reasoning_policy": "SYNAPSE explain",
+    "difficulty": "advanced",
+    "experiment": "D001-E06"
+  },
+  {
+    "id": "D001-CQ09",
+    "question": "May a weakness be recorded when its association is explicit in the source?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/Weakness"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/vulnerabilityHasWeakness"
+    ],
+    "expected": {
+      "kind": "source_asserted",
+      "from_text_similarity": false
+    },
+    "evidence": "Source snapshot explicitly asserting classification",
+    "reasoning_policy": "R04 source assertion",
+    "difficulty": "intermediate",
+    "experiment": "D001-E06"
+  },
+  {
+    "id": "D001-CQ10",
+    "question": "Can the earlier transitive result be reconstructed after corrections and withdrawals?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AdvisoryRevision",
+      "https://aion.example/cybersecurity/AffectedRange",
+      "https://aion.example/cybersecurity/DependencyOccurrence"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/revisionSupersedesRevision",
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "historical_cutoff": 1,
+      "state": "SUPPORTED"
+    },
+    "evidence": "Verified versioned history and historical graph proof",
+    "reasoning_policy": "MNEMOSYNE cutoff and R03",
+    "difficulty": "advanced",
+    "experiment": "D001-E07"
+  },
+  {
+    "id": "D001-CQ11",
+    "question": "What does correction A2 do to the current transitive result?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AdvisoryRevision",
+      "https://aion.example/cybersecurity/AffectedRange",
+      "https://aion.example/cybersecurity/PackageVersion"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/revisionSupersedesRevision",
+      "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "cutoff": 2,
+      "version": "1.8",
+      "state": "UNSUPPORTED"
+    },
+    "evidence": "A2 revised source, retracted A1 eligibility and B1 retained",
+    "reasoning_policy": "MNEMOSYNE correction and SYNAPSE propagation",
+    "difficulty": "advanced",
+    "experiment": "D001-E07"
+  },
+  {
+    "id": "D001-CQ12",
+    "question": "Does removing A retain the direct conclusion while B is eligible?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AdvisoryRevision",
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/PackageVersion"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+      "https://aion.example/cybersecurity/vulnerabilityAffectsVersion"
+    ],
+    "expected": {
+      "cutoff": 3,
+      "state": "SUPPORTED",
+      "range_sources": 1
+    },
+    "evidence": "B1 independently supports 1.2",
+    "reasoning_policy": "SYNAPSE independent positive path",
+    "difficulty": "advanced",
+    "experiment": "D001-E08"
+  },
+  {
+    "id": "D001-CQ13",
+    "question": "What happens after the last eligible advisory support is withdrawn?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AdvisoryRevision",
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/SoftwareRepository"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/advisoryDefinesAffectedRange",
+      "https://aion.example/cybersecurity/potentialRepositoryExposure"
+    ],
+    "expected": {
+      "cutoff": 4,
+      "state": "UNSUPPORTED",
+      "has_invalidated_proof": true
+    },
+    "evidence": "Both withdrawal events and historical proof",
+    "reasoning_policy": "SYNAPSE maintenance",
+    "difficulty": "advanced",
+    "experiment": "D001-E09"
+  },
+  {
+    "id": "D001-CQ14",
+    "question": "What happens to explicit conflicting primary weakness reports?",
+    "concepts": [
+      "https://aion.example/cybersecurity/SourceRecord",
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/Weakness"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/vulnerabilityHasWeakness"
+    ],
+    "expected": {
+      "disagreement_count": 1,
+      "winner": null
+    },
+    "evidence": "Two independent reports and a declared comparison policy",
+    "reasoning_policy": "MNEMOSYNE RecordDisagreement",
+    "difficulty": "advanced",
+    "experiment": "D001-E06"
+  },
+  {
+    "id": "D001-CQ15",
+    "question": "May a source observation missing evidence justify ontology growth?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Claim",
+      "https://aion.example/cybersecurity/Evidence"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/claimSupportedByEvidence"
+    ],
+    "expected": {
+      "state": "MISSING_INFORMATION",
+      "expands": false
+    },
+    "evidence": "No source evidence available in scope",
+    "reasoning_policy": "PLASTICITY assessment",
+    "difficulty": "intermediate",
+    "experiment": "D001-E11"
+  },
+  {
+    "id": "D001-CQ16",
+    "question": "How does a Git event range evaluate for a PyPI release?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AffectedRange",
+      "https://aion.example/cybersecurity/RangeEvent"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/rangeType",
+      "https://aion.example/cybersecurity/rangeEventVersion"
+    ],
+    "expected": {
+      "outcome": "UNSUPPORTED_RANGE"
+    },
+    "evidence": "Source-supplied GIT type and a canonical target package",
+    "reasoning_policy": "D001 PyPI evaluator",
+    "difficulty": "basic",
+    "experiment": "D001-E04"
+  },
+  {
+    "id": "D001-CQ17",
+    "question": "Does an explicitly revoked technique revision preserve its replacement and history?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AttackTechnique",
+      "https://aion.example/cybersecurity/TechniqueRevision"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/techniqueRevoked",
+      "https://aion.example/cybersecurity/techniqueRevisionReplacedBy"
+    ],
+    "expected": {
+      "status": "REVOKED",
+      "replacement": "explicit",
+      "old_revision_retained": true
+    },
+    "evidence": "Archived synthetic STIX-like revision and explicit replacement",
+    "reasoning_policy": "technique revision policy",
+    "difficulty": "intermediate",
+    "experiment": "D001-E12"
+  },
+  {
+    "id": "D001-CQ18",
+    "question": "Does deprecation imply revocation or a replacement?",
+    "concepts": [
+      "https://aion.example/cybersecurity/AttackTechnique",
+      "https://aion.example/cybersecurity/TechniqueRevision"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/techniqueDeprecated",
+      "https://aion.example/cybersecurity/techniqueRevoked",
+      "https://aion.example/cybersecurity/techniqueRevisionReplacedBy"
+    ],
+    "expected": {
+      "status": "DEPRECATED",
+      "replacement": null
+    },
+    "evidence": "Independent deprecation flag and archived source",
+    "reasoning_policy": "technique revision policy",
+    "difficulty": "intermediate",
+    "experiment": "D001-E12"
+  },
+  {
+    "id": "D001-CQ19",
+    "question": "Can an association be supplied without observed source evidence?",
+    "concepts": [
+      "https://aion.example/cybersecurity/ExplicitTechniqueAssociation",
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/AttackTechnique"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/techniqueAssociationReferencesVulnerability",
+      "https://aion.example/cybersecurity/techniqueAssociationReferencesTechnique",
+      "https://aion.example/cybersecurity/techniqueAssociationContext"
+    ],
+    "expected": {
+      "admission": "REJECTED",
+      "inferred_exploitation": false
+    },
+    "evidence": "Observed matched source plus explicit context",
+    "reasoning_policy": "R05 source assertion",
+    "difficulty": "advanced",
+    "experiment": "D001-E02"
+  },
+  {
+    "id": "D001-CQ20",
+    "question": "Can the base vocabulary faithfully bind the version and the reported configuration qualifier?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/PackageVersion",
+      "https://aion.example/cybersecurity/ConfigurationSetting"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/vulnerabilityAffectsVersion",
+      "https://aion.example/cybersecurity/settingValue"
+    ],
+    "expected": {
+      "baseline": "SUPPORTED_SCHEMA_GAP",
+      "candidate_representation": true,
+      "candidate_active": false
+    },
+    "evidence": "Separate qualified observation and its own verified source snapshot",
+    "reasoning_policy": "PLASTICITY qualified applicability",
+    "difficulty": "advanced",
+    "experiment": "D001-E13"
+  },
+  {
+    "id": "D001-CQ21",
+    "question": "Can the candidate retain which deployment setting qualifies the remediation?",
+    "concepts": [
+      "https://aion.example/cybersecurity/Vulnerability",
+      "https://aion.example/cybersecurity/Remediation",
+      "https://aion.example/cybersecurity/ConfigurationSetting"
+    ],
+    "predicates": [
+      "https://aion.example/cybersecurity/vulnerabilityHasRemediation",
+      "https://aion.example/cybersecurity/settingValue"
+    ],
+    "expected": {
+      "baseline": "SUPPORTED_SCHEMA_GAP",
+      "candidate_representation": true,
+      "new_derived_conclusions": 0
+    },
+    "evidence": "Separate deployment-qualified source and regression evidence",
+    "reasoning_policy": "PLASTICITY conditional remediation",
+    "difficulty": "advanced",
+    "experiment": "D001-E16"
+  }
+]

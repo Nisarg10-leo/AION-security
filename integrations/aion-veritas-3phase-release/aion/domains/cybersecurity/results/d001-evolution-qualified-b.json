@@ -1,0 +1,795 @@
+{
+  "assessments": [
+    {
+      "affected_ids": [
+        "synthetic:d001:remediation",
+        "synthetic:d001:setting-b",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [
+        "an unregistered equivalent could exist outside the declared fragment"
+      ],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [
+        "qualified-b-development"
+      ],
+      "failed_requirements": [
+        "reviewed typed requirement lacks a matching representation"
+      ],
+      "gap_id": "gap:f7066bfa495cad11e8c981bdc126aa2289745488edbacf1f070efcc9db434e17",
+      "mappings": [],
+      "next_action": "generate isolated candidates",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-qualified-b"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "qualified-b",
+        "original_description": "D001 SYNTHETIC | qualified-b | The remediation recommendation is conditional on deployment=isolated-a.",
+        "original_term": null,
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "qualified",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "qualifier": {
+            "entity_id": "synthetic:d001:setting-b",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "qualified-b",
+        "source_fingerprint": {
+          "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+          "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+        },
+        "source_id": "synthetic:d001:source-qualified-b",
+        "source_record_id": "synthetic:d001:record-qualified-b",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "SUPPORTED_SCHEMA_GAP"
+    },
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/vulnerabilityHasRemediation",
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [
+        "existing-remediation"
+      ],
+      "failed_requirements": [],
+      "gap_id": "gap:ac149ff03e2ca652251578f8b0794c658c5ea0b6e1b8490b6f4fbab386d4f3fd",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/vulnerabilityHasRemediation"
+        }
+      ],
+      "next_action": "reuse the existing representation",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "existing",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": "https://aion.example/cybersecurity/vulnerabilityHasRemediation",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "existing",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "NO_GAP"
+    }
+  ],
+  "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+  "base_version": "https://aion.example/cybersecurity/v1",
+  "incomplete": false,
+  "isolated": true,
+  "original_rule_pin": {
+    "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+    "rule_set_id": "cybersecurity:d001",
+    "version": "1"
+  },
+  "query": {
+    "known_at": null,
+    "ontology_version": "https://aion.example/cybersecurity/v1",
+    "schema_version": "3.0",
+    "through_sequence": 1,
+    "unknown_mode": "exclude",
+    "valid_at": "2026-01-15T00:00:00Z"
+  },
+  "ranked": [
+    {
+      "added_classes": 1,
+      "added_definitions": [
+        "class https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+        "predicate https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+        "predicate https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+        "predicate https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048"
+      ],
+      "added_properties": 3,
+      "candidate_fingerprint": "686bb941c77ecffcf13ff1d83f9f335250422267539c0fde3936335658785a46",
+      "candidate_id": "candidate:9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+      "candidate_rule_pin": {
+        "fingerprint": "926aed67a118c54b329b7f02faa58d9fe07b3e558cfe4fcd0666cd6124abe490",
+        "rule_set_id": "cybersecurity:d001",
+        "version": "1"
+      },
+      "candidate_version": "https://aion.example/cybersecurity/plasticity/version/9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+      "competency_ids": [
+        "existing-remediation",
+        "qualified-b-development"
+      ],
+      "gates_failed": [],
+      "lost_conclusions": 0,
+      "observation_ids": [
+        "existing",
+        "qualified-b"
+      ],
+      "preserved_assertions": 110,
+      "preserved_conclusions": 6,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "proof_graph_preserved": true,
+      "proposal": {
+        "mappings": [
+          {
+            "representation": {
+              "kind": "qualified",
+              "object_role": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+              "qualifier_role": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+              "subject_role": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+              "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+            },
+            "semantic_key": "qualified-b"
+          }
+        ],
+        "operations": [
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+            "range": "https://aion.example/cybersecurity/Remediation"
+          },
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+            "range": "https://aion.example/cybersecurity/ConfigurationSetting"
+          },
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+            "range": "https://aion.example/cybersecurity/Vulnerability"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+          }
+        ]
+      },
+      "provenance_preserved": 1,
+      "reinterpretations": [
+        {
+          "claim_ids": [
+            "sandbox:a4c35bd40efd85df08354d2f63a931fc54d118173543bcf18aa9bcff78fa16f1",
+            "sandbox:fd7f7ba64e89ddffe1755afddc41829335a232811710da41e3fdf6030cb872d5",
+            "sandbox:8adfbb6eba6ce733fe6bdae8f6c0b438ff4a487cd029f29768025ff6bc065e7c"
+          ],
+          "claims": [
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:a4c35bd40efd85df08354d2f63a931fc54d118173543bcf18aa9bcff78fa16f1",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:vulnerability",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:fd7f7ba64e89ddffe1755afddc41829335a232811710da41e3fdf6030cb872d5",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:remediation",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:8adfbb6eba6ce733fe6bdae8f6c0b438ff4a487cd029f29768025ff6bc065e7c",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:setting-b",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            }
+          ],
+          "entities": [
+            {
+              "additional_types": [],
+              "record": {
+                "entity_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                "label": null,
+                "schema_version": "1.0",
+                "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+              }
+            }
+          ],
+          "entity_ids": [
+            "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad"
+          ],
+          "observation": {
+            "epistemic_status": "reported",
+            "evidence_ids": [
+              "synthetic:d001:evidence-qualified-b"
+            ],
+            "extraction_method": "synthetic-structured-observation",
+            "observation_id": "qualified-b",
+            "original_description": "D001 SYNTHETIC | qualified-b | The remediation recommendation is conditional on deployment=isolated-a.",
+            "original_term": null,
+            "recorded_at": "2026-02-10T00:00:00Z",
+            "requirement": {
+              "kind": "qualified",
+              "object": {
+                "entity_id": "synthetic:d001:remediation",
+                "kind": "entity"
+              },
+              "qualifier": {
+                "entity_id": "synthetic:d001:setting-b",
+                "kind": "entity"
+              },
+              "subject_id": "synthetic:d001:vulnerability"
+            },
+            "semantic_key": "qualified-b",
+            "source_fingerprint": {
+              "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+              "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+            },
+            "source_id": "synthetic:d001:source-qualified-b",
+            "source_record_id": "synthetic:d001:record-qualified-b",
+            "source_times": {
+              "modified_at": "2026-01-03T00:00:00Z",
+              "published_at": "2026-01-02T00:00:00Z",
+              "retrieved_at": "2026-01-04T00:00:00Z"
+            },
+            "valid_time": {
+              "end": null,
+              "kind": "known",
+              "start": "2026-01-01T00:00:00Z"
+            },
+            "validity": null
+          },
+          "representation": {
+            "kind": "qualified",
+            "object_role": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+            "qualifier_role": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+            "subject_role": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+            "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+          },
+          "scope": "experimental_only"
+        }
+      ],
+      "supplemental_new_conclusions": 0,
+      "supplemental_pin": null,
+      "supplemental_rule_ids": [],
+      "supplemental_status": "NOT_REQUESTED",
+      "unexpected_conclusions": 0
+    },
+    {
+      "added_classes": 1,
+      "added_definitions": [
+        "cardinality https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+        "cardinality https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+        "cardinality https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+        "class https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+        "predicate https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+        "predicate https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+        "predicate https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048"
+      ],
+      "added_properties": 3,
+      "candidate_fingerprint": "48cb52b5564e033cde7412e9aba1238ab7c5599776cd8834552b24d84a16d5a0",
+      "candidate_id": "candidate:18264e98c433b6cb384d11634c8c12c43217464725809abf0b75d75d431266a2",
+      "candidate_rule_pin": {
+        "fingerprint": "7dd67a60e677dfd4200a4fd026642eb85527f36f3ec8eeb42591a827161f2e7b",
+        "rule_set_id": "cybersecurity:d001",
+        "version": "1"
+      },
+      "candidate_version": "https://aion.example/cybersecurity/plasticity/version/18264e98c433b6cb384d11634c8c12c43217464725809abf0b75d75d431266a2",
+      "competency_ids": [
+        "existing-remediation",
+        "qualified-b-development"
+      ],
+      "gates_failed": [],
+      "lost_conclusions": 0,
+      "observation_ids": [
+        "existing",
+        "qualified-b"
+      ],
+      "preserved_assertions": 110,
+      "preserved_conclusions": 6,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "proof_graph_preserved": true,
+      "proposal": {
+        "mappings": [
+          {
+            "representation": {
+              "kind": "qualified",
+              "object_role": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+              "qualifier_role": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+              "subject_role": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+              "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+            },
+            "semantic_key": "qualified-b"
+          }
+        ],
+        "operations": [
+          {
+            "class_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "maximum": 1,
+            "minimum": 1,
+            "op": "add_constraint",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52"
+          },
+          {
+            "class_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "maximum": 1,
+            "minimum": 1,
+            "op": "add_constraint",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c"
+          },
+          {
+            "class_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "maximum": 1,
+            "minimum": 1,
+            "op": "add_constraint",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048"
+          },
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+            "range": "https://aion.example/cybersecurity/Remediation"
+          },
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+            "range": "https://aion.example/cybersecurity/ConfigurationSetting"
+          },
+          {
+            "domain": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c",
+            "op": "add_object_property",
+            "predicate_id": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+            "range": "https://aion.example/cybersecurity/Vulnerability"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+          }
+        ]
+      },
+      "provenance_preserved": 1,
+      "reinterpretations": [
+        {
+          "claim_ids": [
+            "sandbox:a4c35bd40efd85df08354d2f63a931fc54d118173543bcf18aa9bcff78fa16f1",
+            "sandbox:fd7f7ba64e89ddffe1755afddc41829335a232811710da41e3fdf6030cb872d5",
+            "sandbox:8adfbb6eba6ce733fe6bdae8f6c0b438ff4a487cd029f29768025ff6bc065e7c"
+          ],
+          "claims": [
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:a4c35bd40efd85df08354d2f63a931fc54d118173543bcf18aa9bcff78fa16f1",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:vulnerability",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/18264e98c433b6cb384d11634c8c12c43217464725809abf0b75d75d431266a2",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:fd7f7ba64e89ddffe1755afddc41829335a232811710da41e3fdf6030cb872d5",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:remediation",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/18264e98c433b6cb384d11634c8c12c43217464725809abf0b75d75d431266a2",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            },
+            {
+              "observation": {
+                "metadata": {
+                  "experimental_observation_id": "qualified-b"
+                },
+                "record": {
+                  "claim_id": "sandbox:8adfbb6eba6ce733fe6bdae8f6c0b438ff4a487cd029f29768025ff6bc065e7c",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-qualified-b"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:d001:setting-b",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/plasticity/version/18264e98c433b6cb384d11634c8c12c43217464725809abf0b75d75d431266a2",
+                  "predicate_id": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+                    "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+                  },
+                  "source_id": "synthetic:d001:source-qualified-b",
+                  "source_record_id": "synthetic:d001:record-qualified-b",
+                  "subject_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-01-01T00:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-01-03T00:00:00Z",
+                "published_at": "2026-01-02T00:00:00Z",
+                "retrieved_at": "2026-01-04T00:00:00Z"
+              },
+              "validity": null
+            }
+          ],
+          "entities": [
+            {
+              "additional_types": [],
+              "record": {
+                "entity_id": "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad",
+                "label": null,
+                "schema_version": "1.0",
+                "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+              }
+            }
+          ],
+          "entity_ids": [
+            "sandbox:8209618aa5cf00888b8d16c6ba23563be5c6e7b9ab6f52a158e54c64751e89ad"
+          ],
+          "observation": {
+            "epistemic_status": "reported",
+            "evidence_ids": [
+              "synthetic:d001:evidence-qualified-b"
+            ],
+            "extraction_method": "synthetic-structured-observation",
+            "observation_id": "qualified-b",
+            "original_description": "D001 SYNTHETIC | qualified-b | The remediation recommendation is conditional on deployment=isolated-a.",
+            "original_term": null,
+            "recorded_at": "2026-02-10T00:00:00Z",
+            "requirement": {
+              "kind": "qualified",
+              "object": {
+                "entity_id": "synthetic:d001:remediation",
+                "kind": "entity"
+              },
+              "qualifier": {
+                "entity_id": "synthetic:d001:setting-b",
+                "kind": "entity"
+              },
+              "subject_id": "synthetic:d001:vulnerability"
+            },
+            "semantic_key": "qualified-b",
+            "source_fingerprint": {
+              "content_sha256": "e5b1ec12dcca9575758779fee5cb560f1582e422b871d59f05c9f2c72eea0661",
+              "snapshot_id": "synthetic:d001:snapshot-qualified-b"
+            },
+            "source_id": "synthetic:d001:source-qualified-b",
+            "source_record_id": "synthetic:d001:record-qualified-b",
+            "source_times": {
+              "modified_at": "2026-01-03T00:00:00Z",
+              "published_at": "2026-01-02T00:00:00Z",
+              "retrieved_at": "2026-01-04T00:00:00Z"
+            },
+            "valid_time": {
+              "end": null,
+              "kind": "known",
+              "start": "2026-01-01T00:00:00Z"
+            },
+            "validity": null
+          },
+          "representation": {
+            "kind": "qualified",
+            "object_role": "https://aion.example/cybersecurity/plasticity/object/a8b0004696ecb922c9d20784b20c1c3b7ac3e0813b0652ba9cbf80d8dc4e0f52",
+            "qualifier_role": "https://aion.example/cybersecurity/plasticity/qualifier/25f30789b3d32fc3aedc7d92b22586ed541c57728bb572ab641293306830748c",
+            "subject_role": "https://aion.example/cybersecurity/plasticity/subject/be28a2306784809a89b2ff8598275e63511d5371672aa9aa78246269c7106048",
+            "type_id": "https://aion.example/cybersecurity/plasticity/qualified/9b00aa55e6cedb4194131c41fe50fea43f80f0dcc0bc6e30fcc8887ac196ae3c"
+          },
+          "scope": "experimental_only"
+        }
+      ],
+      "supplemental_new_conclusions": 0,
+      "supplemental_pin": null,
+      "supplemental_rule_ids": [],
+      "supplemental_status": "NOT_REQUESTED",
+      "unexpected_conclusions": 0
+    },
+    {
+      "added_classes": 0,
+      "added_definitions": [],
+      "added_properties": 0,
+      "candidate_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "candidate_id": "NO_CHANGE",
+      "candidate_rule_pin": {
+        "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+        "rule_set_id": "cybersecurity:d001",
+        "version": "1"
+      },
+      "candidate_version": "https://aion.example/cybersecurity/v1",
+      "competency_ids": [
+        "existing-remediation"
+      ],
+      "gates_failed": [],
+      "lost_conclusions": 0,
+      "observation_ids": [
+        "existing"
+      ],
+      "preserved_assertions": 110,
+      "preserved_conclusions": 6,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "proof_graph_preserved": true,
+      "proposal": {
+        "mappings": [],
+        "operations": []
+      },
+      "provenance_preserved": 0,
+      "reinterpretations": [],
+      "supplemental_new_conclusions": 0,
+      "supplemental_pin": null,
+      "supplemental_rule_ids": [],
+      "supplemental_status": "NOT_REQUESTED",
+      "unexpected_conclusions": 0
+    }
+  ],
+  "recommendation": "candidate:9e42fcbf03e609ccea7eae424cffa85a312b8d5f291bb99a1a2af97f6ad74bc0",
+  "redundant_candidates": 0,
+  "schema_version": "5.0",
+  "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+  "through_sequence": 1,
+  "unresolved_observations": []
+}

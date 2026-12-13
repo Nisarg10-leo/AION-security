@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "ontology_version": "https://example.test/aion/garden/cortex-v1",
+  "evidence": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "evidence_id": "synthetic:garden:evidence-1",
+        "source_id": "synthetic:garden:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "8f4acd2bfba6a1297c960ff06ed679e44fac8dd69a876f72c18ee6ce65470d3d"
+        },
+        "locator": "line-1",
+        "excerpt": "Invented garden notebook entry 1 for GENESIS tests."
+      },
+      "kind": "observed",
+      "content": "Invented garden notebook entry 1 for GENESIS tests.",
+      "metadata": {
+        "fixture": true,
+        "attribution": {
+          "format": "notebook"
+        }
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "evidence_id": "synthetic:garden:evidence-2",
+        "source_id": "synthetic:garden:notebook-b",
+        "source_record_id": "entry-2",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-2",
+          "content_sha256": "6ba37b12ca62da17a7c53a3cdc25518780936f224b1ec0a8ee3eeb9cccb604de"
+        },
+        "locator": "line-2",
+        "excerpt": "Invented garden notebook entry 2 for GENESIS tests."
+      },
+      "kind": "observed",
+      "content": "Invented garden notebook entry 2 for GENESIS tests.",
+      "metadata": {
+        "fixture": true,
+        "attribution": {
+          "format": "notebook"
+        }
+      }
+    }
+  ],
+  "entities": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:garden:item",
+        "type_id": "https://example.test/aion/garden/TrialSeedLot",
+        "label": "Fixture SeedLot"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:garden:site-a",
+        "type_id": "https://example.test/aion/garden/Plot",
+        "label": "Fixture site A"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:garden:site-b",
+        "type_id": "https://example.test/aion/garden/Plot",
+        "label": "Fixture site B"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:garden:claim-a",
+        "subject_id": "synthetic:garden:item",
+        "predicate_id": "https://example.test/aion/garden/sownIn",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:garden:site-a"
+        },
+        "source_id": "synthetic:garden:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "8f4acd2bfba6a1297c960ff06ed679e44fac8dd69a876f72c18ee6ce65470d3d"
+        },
+        "evidence_ids": [
+          "synthetic:garden:evidence-1",
+          "synthetic:garden:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/garden/cortex-v1"
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:garden:claim-b",
+        "subject_id": "synthetic:garden:item",
+        "predicate_id": "https://example.test/aion/garden/sownIn",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:garden:site-b"
+        },
+        "source_id": "synthetic:garden:notebook-b",
+        "source_record_id": "entry-2",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-2",
+          "content_sha256": "6ba37b12ca62da17a7c53a3cdc25518780936f224b1ec0a8ee3eeb9cccb604de"
+        },
+        "evidence_ids": [
+          "synthetic:garden:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/garden/cortex-v1",
+        "contradiction_ids": [
+          "synthetic:garden:claim-a"
+        ]
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:garden:claim-literal",
+        "subject_id": "synthetic:garden:item",
+        "predicate_id": "https://example.test/aion/garden/labelledOrganic",
+        "object": {
+          "kind": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "value": "false"
+        },
+        "source_id": "synthetic:garden:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "8f4acd2bfba6a1297c960ff06ed679e44fac8dd69a876f72c18ee6ce65470d3d"
+        },
+        "evidence_ids": [
+          "synthetic:garden:evidence-1"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/garden/cortex-v1"
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    }
+  ]
+}

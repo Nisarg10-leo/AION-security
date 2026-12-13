@@ -1,0 +1,37 @@
+{
+  "admitted": {
+    "edges": 222,
+    "nodes": 124,
+    "scope": "1c864d4a529812f5913b3752ae361683b2be031d7efa5ac416900c5742ca4fe2"
+  },
+  "last-withdrawal": {
+    "edges": 23,
+    "nodes": 18,
+    "scope": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca"
+  },
+  "shared-control-withdrawn": {
+    "edges": 145,
+    "nodes": 89,
+    "scope": "c7cf7da78c58efd964eeb1293abd899db5255bce169eaa815825582e58dd97d5"
+  },
+  "source-withdrawn": {
+    "edges": 145,
+    "nodes": 89,
+    "scope": "d31087836e07322a4478d0595735aad9ede9012f78ff5389615eae45a0d6c339"
+  },
+  "standby": {
+    "edges": 145,
+    "nodes": 89,
+    "scope": "c7fb44334a05a6a6b069d0d01bfdcf49191688c93553254a0014d83c8b9bd462"
+  },
+  "standby-withdrawn": {
+    "edges": 145,
+    "nodes": 89,
+    "scope": "b78f80c95a59d96439de4c63711c9b700f0bdfcfdbb8d6a87ac2632531ac39cf"
+  },
+  "supported-condition": {
+    "edges": 144,
+    "nodes": 87,
+    "scope": "fd7a6f29f9d0155a19edde431989035ced87214e6df7be4c4667e9fa98e316d1"
+  }
+}

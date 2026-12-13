@@ -1,0 +1,351 @@
+{
+  "combined_assessments": null,
+  "context": {
+    "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "policy": "veritas:scoped-decision:1",
+    "rule_pin": {
+      "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+      "rule_set_id": "cybersecurity:nexus",
+      "version": "1"
+    },
+    "scope": {
+      "through_sequence": 6,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd"
+  },
+  "decision": null,
+  "error": null,
+  "findings": null,
+  "gate": null,
+  "guardrails": null,
+  "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+  "message": null,
+  "optimization": null,
+  "proofs": null,
+  "quarantine": null,
+  "replay": {
+    "accepted_commit": {
+      "actor_id": "sentinel:review-authority",
+      "attempted_at": "2026-02-20T12:00:11Z",
+      "committed_at": "2026-02-20T12:00:12Z",
+      "events": [
+        {
+          "affected_ids": [
+            "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a"
+          ],
+          "event_id": "evt:b16c163d23ed275159eb39f88e18ed46cca88ca108b1c0f470569ed11314544c",
+          "evidence_ids": [],
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "operation": {
+            "entity": {
+              "additional_types": [],
+              "record": {
+                "entity_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                "label": null,
+                "schema_version": "1.0",
+                "type_id": "https://aion.example/cybersecurity/CombinedExposureEvidence"
+              }
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Register typed fixture entity",
+            "type": "entity_registered"
+          },
+          "ordinal": 0,
+          "previous_status": null
+        },
+        {
+          "affected_ids": [
+            "d001:claim:d71fa998be1e60642d540046aaf4e2dbeee4588151b2cbae6f56a279fe3ac63c"
+          ],
+          "event_id": "evt:38171189b91edb2b3cbccacd41c98aa281a355702cf77d346645ab702aebd62d",
+          "evidence_ids": [
+            "synthetic:d001:evidence-veritas-sentinel-current"
+          ],
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "operation": {
+            "claim": {
+              "observation": {
+                "metadata": {
+                  "admission_policy": "sentinel:review-policy:1",
+                  "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+                  "interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "passage_end_byte": 232,
+                  "passage_start_byte": 98,
+                  "review_id": "sentinel:review:checkout-assurance-1",
+                  "reviewer_id": "sentinel:review-authority"
+                },
+                "record": {
+                  "claim_id": "d001:claim:d71fa998be1e60642d540046aaf4e2dbeee4588151b2cbae6f56a279fe3ac63c",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-sentinel-current"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/identifier",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-sentinel-current",
+                  "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+                  "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": "2026-02-24T12:00:00Z",
+                    "kind": "known",
+                    "start": "2026-02-14T12:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-14T12:00:00Z",
+                "published_at": "2026-02-14T12:00:00Z",
+                "retrieved_at": "2026-02-14T13:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          "ordinal": 1,
+          "previous_status": null
+        },
+        {
+          "affected_ids": [
+            "d001:claim:9463abfd11a62826cd6180a42445f5bd842410e5f73c29e88deb40cf94f6b92c"
+          ],
+          "event_id": "evt:cd56a0c583c916ff09379cb56b14e8e43e2071ae6f6b0ed427de06e5e480501b",
+          "evidence_ids": [
+            "synthetic:d001:evidence-veritas-sentinel-current"
+          ],
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "operation": {
+            "claim": {
+              "observation": {
+                "metadata": {
+                  "admission_policy": "sentinel:review-policy:1",
+                  "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+                  "interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "passage_end_byte": 232,
+                  "passage_start_byte": 98,
+                  "review_id": "sentinel:review:checkout-assurance-1",
+                  "reviewer_id": "sentinel:review-authority"
+                },
+                "record": {
+                  "claim_id": "d001:claim:9463abfd11a62826cd6180a42445f5bd842410e5f73c29e88deb40cf94f6b92c",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-sentinel-current"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessForCondition",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-sentinel-current",
+                  "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+                  "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": "2026-02-24T12:00:00Z",
+                    "kind": "known",
+                    "start": "2026-02-14T12:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-14T12:00:00Z",
+                "published_at": "2026-02-14T12:00:00Z",
+                "retrieved_at": "2026-02-14T13:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          "ordinal": 2,
+          "previous_status": null
+        },
+        {
+          "affected_ids": [
+            "d001:claim:5021fd0f87dffe9e086997e940cdd0347972438aa55b8082abab9df40416e3b8"
+          ],
+          "event_id": "evt:c0c8c263b68ba1511f8588891cbb019bc3b97fd12a2ad6f8bc0e152976f8f90a",
+          "evidence_ids": [
+            "synthetic:d001:evidence-veritas-sentinel-current"
+          ],
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "operation": {
+            "claim": {
+              "observation": {
+                "metadata": {
+                  "admission_policy": "sentinel:review-policy:1",
+                  "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+                  "interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "passage_end_byte": 232,
+                  "passage_start_byte": 98,
+                  "review_id": "sentinel:review:checkout-assurance-1",
+                  "reviewer_id": "sentinel:review-authority"
+                },
+                "record": {
+                  "claim_id": "d001:claim:5021fd0f87dffe9e086997e940cdd0347972438aa55b8082abab9df40416e3b8",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-sentinel-current"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "sentinel-independent-assurance-register"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessFamily",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-sentinel-current",
+                  "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+                  "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": "2026-02-24T12:00:00Z",
+                    "kind": "known",
+                    "start": "2026-02-14T12:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-14T12:00:00Z",
+                "published_at": "2026-02-14T12:00:00Z",
+                "retrieved_at": "2026-02-14T13:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          "ordinal": 3,
+          "previous_status": null
+        },
+        {
+          "affected_ids": [
+            "d001:claim:a9318f37f61f0690d4090d6a411863ed214327dde50395a5130f0c0edd81efc3"
+          ],
+          "event_id": "evt:e6ca87fe37be35c9427061b9f800acad48581912448c0caaaed792c3e550cbd2",
+          "evidence_ids": [
+            "synthetic:d001:evidence-veritas-sentinel-current"
+          ],
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "operation": {
+            "claim": {
+              "observation": {
+                "metadata": {
+                  "admission_policy": "sentinel:review-policy:1",
+                  "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+                  "interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "passage_end_byte": 232,
+                  "passage_start_byte": 98,
+                  "review_id": "sentinel:review:checkout-assurance-1",
+                  "reviewer_id": "sentinel:review-authority"
+                },
+                "record": {
+                  "claim_id": "d001:claim:a9318f37f61f0690d4090d6a411863ed214327dde50395a5130f0c0edd81efc3",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-sentinel-current"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "confirmed"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessDisposition",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-sentinel-current",
+                  "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+                  "subject_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": "2026-02-24T12:00:00Z",
+                    "kind": "known",
+                    "start": "2026-02-14T12:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-14T12:00:00Z",
+                "published_at": "2026-02-14T12:00:00Z",
+                "retrieved_at": "2026-02-14T13:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          "ordinal": 4,
+          "previous_status": null
+        }
+      ],
+      "request_id": "synthetic:veritas:sentinel-admit-10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+      "sequence": 6
+    },
+    "from_scope": {
+      "through_sequence": 5,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "to_scope": {
+      "through_sequence": 6,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "sentinel.1"
+}

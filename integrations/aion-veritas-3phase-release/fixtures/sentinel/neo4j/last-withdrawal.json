@@ -1,0 +1,285 @@
+{
+  "context": {
+    "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "policy": "veritas:scoped-decision:1",
+    "rule_pin": {
+      "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+      "rule_set_id": "cybersecurity:nexus",
+      "version": "1"
+    },
+    "scope": {
+      "through_sequence": 10,
+      "valid_at": "2026-02-15T12:00:00Z"
+    },
+    "snapshot_fingerprint": "43eaf6194e27e829bf20a7d95713c013f05146c6c6b03a9ec3f41dfe800c9469"
+  },
+  "cutoff_label": "last-withdrawal",
+  "edges": [
+    {
+      "relation": "combinedAsset",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:BusinessAsset:70a627fa3f6271a6b4de46aa96586c501d41c6e52f8488941ff7c612cb8a4413"
+    },
+    {
+      "relation": "combinedDeployment",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Deployment:c3b0feb31defa1796cdf378203ab34d5b707d6a46ac03e3a8dcbd295ec47ac50"
+    },
+    {
+      "relation": "combinedFirst",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:527875c69367e040a8a6b61a90df6850281e5bdfeb0a465a60f167263837b129"
+    },
+    {
+      "relation": "combinedSecond",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:b5e8e5277ab91cee7ae1392be81f2b6c85b0c992b86ae18a6f560acab4bd6ebb"
+    },
+    {
+      "relation": "declaredRequirement",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:062816137f00c546f78f3c7f6cac860803ab334e772eea6a416a402cb6e5170d"
+    },
+    {
+      "relation": "evaluatedCondition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:7384cfd39dce6141ec8c323fdbbce72408c6e3f30da63f07261b7e2b010cfc79"
+    },
+    {
+      "relation": "combinedAffectsDecision",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:100f9783cd0500dbae26cd0f2baed705f8a52bddb2d916b50a6c941bd22e782d"
+    },
+    {
+      "relation": "combinedAffectsDecision",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:228df6f8a82c290fffc8dd883432d71fa4cd5de8a033407e2ddae4e301a7cb93"
+    },
+    {
+      "relation": "combinedAsset",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:BusinessAsset:70a627fa3f6271a6b4de46aa96586c501d41c6e52f8488941ff7c612cb8a4413"
+    },
+    {
+      "relation": "combinedDeployment",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Deployment:c3b0feb31defa1796cdf378203ab34d5b707d6a46ac03e3a8dcbd295ec47ac50"
+    },
+    {
+      "relation": "combinedFirst",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:804f77443d227ad358405eaf64e08a171cd079a01133035a47aa298ff7c65d2f"
+    },
+    {
+      "relation": "combinedSecond",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:91936e0bbcd4d0d09a3b74fe90186d0d5aad6bd59385a35cc3b7b5ae674e0c88"
+    },
+    {
+      "relation": "declaredRequirement",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:2c40ae0045c4c1f32665642a29e06c879bc0a2b92b95052818d80500fd2f9e44"
+    },
+    {
+      "relation": "evaluatedCondition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:da9766b93d2a49e006d363c66a2068cb684553d0b599facb839a83bae7d42b58"
+    },
+    {
+      "relation": "appliesToComposition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:69738d84d08ead8a0ae48b393175a9443d6d1ca864271c09bcbcec386a755483",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714"
+    },
+    {
+      "relation": "protectsAsset",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:69738d84d08ead8a0ae48b393175a9443d6d1ca864271c09bcbcec386a755483",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:BusinessAsset:70a627fa3f6271a6b4de46aa96586c501d41c6e52f8488941ff7c612cb8a4413"
+    },
+    {
+      "relation": "affectsDecision",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:f300e3c75b8eff3a535a18ae495d700ef58478761add19503a53337cf050c29d",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:100f9783cd0500dbae26cd0f2baed705f8a52bddb2d916b50a6c941bd22e782d"
+    },
+    {
+      "relation": "affectsDecision",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:f300e3c75b8eff3a535a18ae495d700ef58478761add19503a53337cf050c29d",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:228df6f8a82c290fffc8dd883432d71fa4cd5de8a033407e2ddae4e301a7cb93"
+    },
+    {
+      "relation": "appliesToComposition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:f300e3c75b8eff3a535a18ae495d700ef58478761add19503a53337cf050c29d",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061"
+    },
+    {
+      "relation": "protectsAsset",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:f300e3c75b8eff3a535a18ae495d700ef58478761add19503a53337cf050c29d",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:BusinessAsset:70a627fa3f6271a6b4de46aa96586c501d41c6e52f8488941ff7c612cb8a4413"
+    },
+    {
+      "relation": "jointCondition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:062816137f00c546f78f3c7f6cac860803ab334e772eea6a416a402cb6e5170d",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:7384cfd39dce6141ec8c323fdbbce72408c6e3f30da63f07261b7e2b010cfc79"
+    },
+    {
+      "relation": "jointCondition",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:2c40ae0045c4c1f32665642a29e06c879bc0a2b92b95052818d80500fd2f9e44",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:da9766b93d2a49e006d363c66a2068cb684553d0b599facb839a83bae7d42b58"
+    },
+    {
+      "relation": "reviewedSource",
+      "source": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:ReviewedAdmission:8d53074cdd9456d528c0ae68aabfabdaa20ad045044417b0fb195e71fe0763a1",
+      "target": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Evidence:d4b8c76e099ac7a8e68cbb9d7d399dfd00e46c02eb27c12fa85398cbebc60d3b"
+    }
+  ],
+  "ledger_snapshot_fingerprint": "43eaf6194e27e829bf20a7d95713c013f05146c6c6b03a9ec3f41dfe800c9469",
+  "nodes": [
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:BusinessAsset:70a627fa3f6271a6b4de46aa96586c501d41c6e52f8488941ff7c612cb8a4413",
+      "kind": "BusinessAsset",
+      "record_id": "synthetic:veritas:critical-payment-data",
+      "state": null
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": "normal-payment-mode",
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:bf7aff75e2bd726cdab13a7ad3cc3756a837f92cb9bceba93e08f3881e1f8714",
+      "kind": "CombinedAssessment",
+      "record_id": "synthetic:veritas:nexus-combined-unapproved",
+      "state": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": "normal-payment-mode",
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:CombinedAssessment:d2a44b545a33c0cf60cd9d84e1995e62f9905e9935bbcac4579f13f8a9681061",
+      "kind": "CombinedAssessment",
+      "record_id": "synthetic:veritas:nexus-combined-main",
+      "state": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:7384cfd39dce6141ec8c323fdbbce72408c6e3f30da63f07261b7e2b010cfc79",
+      "kind": "Condition",
+      "record_id": "synthetic:veritas:nexus-planned-assurance-scope",
+      "state": "UNKNOWN"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Condition:da9766b93d2a49e006d363c66a2068cb684553d0b599facb839a83bae7d42b58",
+      "kind": "Condition",
+      "record_id": "synthetic:veritas:nexus-assurance-scope",
+      "state": "UNKNOWN"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:100f9783cd0500dbae26cd0f2baed705f8a52bddb2d916b50a6c941bd22e782d",
+      "kind": "Decision",
+      "record_id": "synthetic:veritas:decision-nexus-b",
+      "state": "SUPPORTED_UNDER_POLICY"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Decision:228df6f8a82c290fffc8dd883432d71fa4cd5de8a033407e2ddae4e301a7cb93",
+      "kind": "Decision",
+      "record_id": "synthetic:veritas:decision-checkout",
+      "state": "SUPPORTED_UNDER_POLICY"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Deployment:c3b0feb31defa1796cdf378203ab34d5b707d6a46ac03e3a8dcbd295ec47ac50",
+      "kind": "Deployment",
+      "record_id": "synthetic:veritas:deployment-checkout",
+      "state": null
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Evidence:d4b8c76e099ac7a8e68cbb9d7d399dfd00e46c02eb27c12fa85398cbebc60d3b",
+      "kind": "Evidence",
+      "record_id": "synthetic:d001:evidence-veritas-sentinel-current",
+      "state": null
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:527875c69367e040a8a6b61a90df6850281e5bdfeb0a465a60f167263837b129",
+      "kind": "Finding",
+      "record_id": "synthetic:veritas:assessment-nexus-unapproved-a",
+      "state": "POTENTIAL_EXPOSURE"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:804f77443d227ad358405eaf64e08a171cd079a01133035a47aa298ff7c65d2f",
+      "kind": "Finding",
+      "record_id": "synthetic:veritas:assessment-checkout",
+      "state": "MITIGATED_UNDER_POLICY"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:91936e0bbcd4d0d09a3b74fe90186d0d5aad6bd59385a35cc3b7b5ae674e0c88",
+      "kind": "Finding",
+      "record_id": "synthetic:veritas:assessment-nexus-b",
+      "state": "MITIGATED_UNDER_POLICY"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Finding:b5e8e5277ab91cee7ae1392be81f2b6c85b0c992b86ae18a6f560acab4bd6ebb",
+      "kind": "Finding",
+      "record_id": "synthetic:veritas:assessment-nexus-unapproved-b",
+      "state": "POTENTIAL_EXPOSURE"
+    },
+    {
+      "catalog_change_id": "synthetic:veritas:nexus-simulate-review-trigger",
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:69738d84d08ead8a0ae48b393175a9443d6d1ca864271c09bcbcec386a755483",
+      "kind": "Guardrail",
+      "record_id": "guardrail:nexus:b2a8429c3445344940741a5e0cb66c7851d227c3c0173038df1b9789ba5f50d4",
+      "state": "ACTIVE"
+    },
+    {
+      "catalog_change_id": "synthetic:veritas:nexus-simulate-removing-shared-review",
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:Guardrail:f300e3c75b8eff3a535a18ae495d700ef58478761add19503a53337cf050c29d",
+      "kind": "Guardrail",
+      "record_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+      "state": "HELD_FOR_REVIEW"
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:062816137f00c546f78f3c7f6cac860803ab334e772eea6a416a402cb6e5170d",
+      "kind": "JointRequirement",
+      "record_id": "synthetic:veritas:nexus-combined-unapproved-requirement",
+      "state": null
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:JointRequirement:2c40ae0045c4c1f32665642a29e06c879bc0a2b92b95052818d80500fd2f9e44",
+      "kind": "JointRequirement",
+      "record_id": "synthetic:veritas:nexus-combined-main-requirement",
+      "state": null
+    },
+    {
+      "catalog_change_id": null,
+      "configuration": null,
+      "key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca:ReviewedAdmission:8d53074cdd9456d528c0ae68aabfabdaa20ad045044417b0fb195e71fe0763a1",
+      "kind": "ReviewedAdmission",
+      "record_id": "sentinel:review:checkout-assurance-1",
+      "state": "INELIGIBLE"
+    }
+  ],
+  "scenario": "sentinel-synthetic-checkout-v1",
+  "schema_version": "sentinel.projection.1",
+  "scope_key": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca"
+}

@@ -1,0 +1,1149 @@
+{
+  "benchmark_version": "d004b-nexus-workloads/v1",
+  "run_utc": "2026-12-13T07:00:45.974360+00:00",
+  "python_version": "3.12.4",
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "neo4j": {
+    "name": "Neo4j Kernel",
+    "versions": [
+      "5.26.35"
+    ],
+    "edition": "community"
+  },
+  "database": "neo4j",
+  "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+  "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+  "rule_fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+  "scopes": {
+    "3": {
+      "scope": "f42caaa4bae6e824a11615721ef1a5b09f528e12c48ff55daa7a95ae21de7033",
+      "nodes": 959,
+      "edges": 2469
+    },
+    "4": {
+      "scope": "22ffb4e7079e3d4bc0c328e3f222136caea80dec63b4c093bf1d8ee318460fb4",
+      "nodes": 1030,
+      "edges": 2690
+    },
+    "5": {
+      "scope": "e0b8e07e6204bf13bb6ca5191e50b14078a35a9df1d104d18bd5e242daa65803",
+      "nodes": 1046,
+      "edges": 2724
+    },
+    "6": {
+      "scope": "f78a0c274f37dcc589ccaafaea9a1375004241f7a5a396ab559b12201f3749b2",
+      "nodes": 1043,
+      "edges": 2704
+    },
+    "7": {
+      "scope": "12d3c4974c21d72decb3df2e64327ec48c8c9057306263df0c163bb18a2051e1",
+      "nodes": 1044,
+      "edges": 2690
+    },
+    "8": {
+      "scope": "e7450943fa5c50520938b15eef0855dd3608197459b19083dafb14c75d9c2e5d",
+      "nodes": 1060,
+      "edges": 2750
+    },
+    "9": {
+      "scope": "857d5b8d127e1a2f3bd36d259c744c228a53485114d6846a414b52250ba43ae6",
+      "nodes": 1065,
+      "edges": 2736
+    },
+    "10": {
+      "scope": "7db7d8fcc92309fa930f1a395229691282f7f93f1d462f8a438ea061137faa33",
+      "nodes": 1073,
+      "edges": 2764
+    },
+    "11": {
+      "scope": "ba59c1d28f86cfa94e14f603df4dad5839320d08da554622303525be8505519e",
+      "nodes": 1120,
+      "edges": 2914
+    },
+    "12": {
+      "scope": "3ab99824af54c1bed02a4317cada68d57d7f2bec410fcb8b29cded36cef5d8f0",
+      "nodes": 1123,
+      "edges": 2902
+    },
+    "13": {
+      "scope": "0bbc0ae8a6028eb26ff701c9d32ad2323ef29300712b4c9600cfd304e4604f34",
+      "nodes": 1124,
+      "edges": 2874
+    }
+  },
+  "method": {
+    "warmups_per_workload": 3,
+    "iterations_per_workload": 20,
+    "sample_count": 80,
+    "profile_count": 4,
+    "order": "deterministic shuffled rounds",
+    "seed": 73021,
+    "concurrency": 1,
+    "timing": "client wall time includes result consumption; PROFILE is separate"
+  },
+  "latency_summary_ms": {
+    "median": 3.116271022008732,
+    "p95_nearest_rank": 4.472040978726
+  },
+  "workloads": [
+    {
+      "workload": "combined_assessment",
+      "parameters": [
+        "e0b8e07e6204bf13bb6ca5191e50b14078a35a9df1d104d18bd5e242daa65803",
+        "synthetic:veritas:nexus-combined-main"
+      ],
+      "iteration_count": 20,
+      "row_count": 1,
+      "output_sha256": "938b33edb5997c0f4646bd9f055afa13f1e971f8ae335e5753b5b485d20ad240",
+      "result_rows": [
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "recorded_sequence": 5
+        }
+      ],
+      "client_latency_ms": {
+        "median": 2.3551454942207783,
+        "p95_nearest_rank": 3.1680830288678408,
+        "samples": [
+          3.1190000008791685,
+          2.3229580256156623,
+          3.1680830288678408,
+          2.3574159713461995,
+          1.97275000391528,
+          2.268125012051314,
+          2.6306670042686164,
+          5.6892079883255064,
+          2.7784170233644545,
+          2.7447499451227486,
+          2.0666669588536024,
+          2.131458022631705,
+          2.724791003856808,
+          2.352875017095357,
+          2.307332993950695,
+          3.14174999948591,
+          2.447832957841456,
+          2.33129202388227,
+          1.6927080578170717,
+          1.9694590009748936
+        ]
+      },
+      "profile": {
+        "operator": "ProduceResults@neo4j",
+        "details": "combined_id, core_status, recorded_sequence, assessment_result, ontology_record",
+        "estimated_rows": 2.500000000000001e-07,
+        "records": 1,
+        "db_hits": 0,
+        "page_cache_hits": 0,
+        "page_cache_misses": 0,
+        "page_cache_hit_ratio": 0.0,
+        "time_ms": null,
+        "memory_bytes": 0,
+        "children": [
+          {
+            "operator": "Projection@neo4j",
+            "details": "assessment.detail_json AS ontology_record, cache[result.detail_json] AS assessment_result, cache[result.status] AS core_status, cache[result.id] AS combined_id, cache[result.sequence] AS recorded_sequence",
+            "estimated_rows": 2.500000000000001e-07,
+            "records": 1,
+            "db_hits": 1,
+            "page_cache_hits": 0,
+            "page_cache_misses": 0,
+            "page_cache_hit_ratio": 0.0,
+            "time_ms": null,
+            "memory_bytes": null,
+            "children": [
+              {
+                "operator": "CacheProperties@neo4j",
+                "details": "cache[result.status], cache[result.detail_json], cache[result.sequence]",
+                "estimated_rows": 2.500000000000001e-07,
+                "records": 1,
+                "db_hits": 3,
+                "page_cache_hits": 0,
+                "page_cache_misses": 0,
+                "page_cache_hit_ratio": 0.0,
+                "time_ms": null,
+                "memory_bytes": null,
+                "children": [
+                  {
+                    "operator": "Limit@neo4j",
+                    "details": "$limit",
+                    "estimated_rows": 2.500000000000001e-07,
+                    "records": 1,
+                    "db_hits": 0,
+                    "page_cache_hits": 0,
+                    "page_cache_misses": 0,
+                    "page_cache_hit_ratio": 0.0,
+                    "time_ms": null,
+                    "memory_bytes": null,
+                    "children": [
+                      {
+                        "operator": "Filter@neo4j",
+                        "details": "assessment:RdfCombinedExposureAssessment AND (link.role = $autostring_0 AND link.scope = $scope AND assessment.scope = $scope AND assessment.id = $combined_id)",
+                        "estimated_rows": 2.500000000000001e-07,
+                        "records": 1,
+                        "db_hits": 113,
+                        "page_cache_hits": 0,
+                        "page_cache_misses": 0,
+                        "page_cache_hit_ratio": 0.0,
+                        "time_ms": null,
+                        "memory_bytes": null,
+                        "children": [
+                          {
+                            "operator": "Expand(All)@neo4j",
+                            "details": "(result)-[link:AION_LINK]->(assessment)",
+                            "estimated_rows": 2.6900000000000004,
+                            "records": 109,
+                            "db_hits": 111,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": null,
+                            "children": [
+                              {
+                                "operator": "Filter@neo4j",
+                                "details": "(result.scope = $scope AND cache[result.id] = $combined_id)",
+                                "estimated_rows": 0.027500000000000004,
+                                "records": 1,
+                                "db_hits": 12,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "NodeByLabelScan@neo4j",
+                                    "details": "result:AionNexusResult",
+                                    "estimated_rows": 11.0,
+                                    "records": 11,
+                                    "db_hits": 12,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "workload": "historical_states",
+      "parameters": [
+        "synthetic:veritas:nexus-combined-main",
+        3,
+        13
+      ],
+      "iteration_count": 20,
+      "row_count": 11,
+      "output_sha256": "dd6633a8ae8141ed19a3a387ea15615bbf9b8ad0b1e38b51f59461fa7bc9b34d",
+      "result_rows": [
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 3,
+          "core_status": "NOT_ESTABLISHED",
+          "reasoning_snapshot_fingerprint": "f0f2d30f461382dbfcf3b08a851a59e327fcac4cfb8be2e1467fd0f767fd8460",
+          "ledger_snapshot_fingerprint": "f0f2d30f461382dbfcf3b08a851a59e327fcac4cfb8be2e1467fd0f767fd8460"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 4,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+          "ledger_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 5,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "94ab33d79b7940f0722d48a947c7cc3c4a40b7bf147df9b9b23c34eb313cbd17",
+          "ledger_snapshot_fingerprint": "94ab33d79b7940f0722d48a947c7cc3c4a40b7bf147df9b9b23c34eb313cbd17"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 6,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "246eb936316249349af5a33900a0712ebff56a20afb0398302647dba1d5aae26",
+          "ledger_snapshot_fingerprint": "246eb936316249349af5a33900a0712ebff56a20afb0398302647dba1d5aae26"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 7,
+          "core_status": "INSUFFICIENT_EVIDENCE",
+          "reasoning_snapshot_fingerprint": "0fd80c9d8feb0a5de61708e53dadb809b29f696a5365559865e3db8eada3f3db",
+          "ledger_snapshot_fingerprint": "0fd80c9d8feb0a5de61708e53dadb809b29f696a5365559865e3db8eada3f3db"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 8,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "cf34f0aeaebd2f69800305b175189ac21af309d5e67f82986fedd94a99dbf3e5",
+          "ledger_snapshot_fingerprint": "cf34f0aeaebd2f69800305b175189ac21af309d5e67f82986fedd94a99dbf3e5"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 9,
+          "core_status": "CONFLICTING_EVIDENCE",
+          "reasoning_snapshot_fingerprint": "e3bd1c84b76f6766de1ccd8de603c58ef0f091a8d147318d36f69b0d4d87c1fb",
+          "ledger_snapshot_fingerprint": "844993a90e22c64a70dbba671917499a117ac8f07d41fef9323506e1d164f708"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 10,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "4cf308ec845da80cf1b1835f4b2fd85cc15884cecc6f66b274ea2538c3cdb6b4",
+          "ledger_snapshot_fingerprint": "4cf308ec845da80cf1b1835f4b2fd85cc15884cecc6f66b274ea2538c3cdb6b4"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 11,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "8d2a263afc8d24e8a3dd15278df7c03afe8ca508db91eabeec4aa709df70e3cd",
+          "ledger_snapshot_fingerprint": "8d2a263afc8d24e8a3dd15278df7c03afe8ca508db91eabeec4aa709df70e3cd"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 12,
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "reasoning_snapshot_fingerprint": "a4db0551392b8ab5148084071ebbe3402e9cdd14192d79bb8ba3e492850f1985",
+          "ledger_snapshot_fingerprint": "a4db0551392b8ab5148084071ebbe3402e9cdd14192d79bb8ba3e492850f1985"
+        },
+        {
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "recorded_sequence": 13,
+          "core_status": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE",
+          "reasoning_snapshot_fingerprint": "46ca08ba2d4d3fcf61e801b2407b5d06cb074273e3e887153d5a3bb350b32012",
+          "ledger_snapshot_fingerprint": "46ca08ba2d4d3fcf61e801b2407b5d06cb074273e3e887153d5a3bb350b32012"
+        }
+      ],
+      "client_latency_ms": {
+        "median": 3.2615830132272094,
+        "p95_nearest_rank": 4.202999989502132,
+        "samples": [
+          4.202999989502132,
+          3.7379999994300306,
+          3.4474999993108213,
+          3.147292009089142,
+          3.4872499527409673,
+          3.2533329795114696,
+          3.8152500055730343,
+          5.519457976333797,
+          3.1746250460855663,
+          3.503708983771503,
+          3.3790830057114363,
+          2.6033329777419567,
+          2.5893329875543714,
+          2.8147909906692803,
+          2.679458004422486,
+          2.8892920236103237,
+          3.534874995239079,
+          2.4479160201735795,
+          2.52829201053828,
+          3.2698330469429493
+        ]
+      },
+      "profile": {
+        "operator": "ProduceResults@neo4j",
+        "details": "combined_id, recorded_sequence, core_status, core_result, reasoning_snapshot_fingerprint, ledger_snapshot_fingerprint",
+        "estimated_rows": 0.1375,
+        "records": 11,
+        "db_hits": 0,
+        "page_cache_hits": 0,
+        "page_cache_misses": 0,
+        "page_cache_hit_ratio": 0.0,
+        "time_ms": null,
+        "memory_bytes": 0,
+        "children": [
+          {
+            "operator": "Projection@neo4j",
+            "details": "cache[result.ledger_snapshot_fingerprint] AS ledger_snapshot_fingerprint, cache[result.status] AS core_status, cache[result.detail_json] AS core_result, cache[result.id] AS combined_id, cache[result.snapshot_fingerprint] AS reasoning_snapshot_fingerprint",
+            "estimated_rows": 0.1375,
+            "records": 11,
+            "db_hits": 0,
+            "page_cache_hits": 0,
+            "page_cache_misses": 0,
+            "page_cache_hit_ratio": 0.0,
+            "time_ms": null,
+            "memory_bytes": null,
+            "children": [
+              {
+                "operator": "CacheProperties@neo4j",
+                "details": "cache[result.ledger_snapshot_fingerprint], cache[result.snapshot_fingerprint], cache[result.status], cache[result.detail_json]",
+                "estimated_rows": 0.1375,
+                "records": 11,
+                "db_hits": 44,
+                "page_cache_hits": 0,
+                "page_cache_misses": 0,
+                "page_cache_hit_ratio": 0.0,
+                "time_ms": null,
+                "memory_bytes": null,
+                "children": [
+                  {
+                    "operator": "Top@neo4j",
+                    "details": "recorded_sequence ASC LIMIT $limit",
+                    "estimated_rows": 0.1375,
+                    "records": 11,
+                    "db_hits": 0,
+                    "page_cache_hits": 0,
+                    "page_cache_misses": 0,
+                    "page_cache_hit_ratio": 0.0,
+                    "time_ms": null,
+                    "memory_bytes": 3200,
+                    "children": [
+                      {
+                        "operator": "Projection@neo4j",
+                        "details": "cache[result.sequence] AS recorded_sequence",
+                        "estimated_rows": 0.1375,
+                        "records": 11,
+                        "db_hits": 0,
+                        "page_cache_hits": 0,
+                        "page_cache_misses": 0,
+                        "page_cache_hit_ratio": 0.0,
+                        "time_ms": null,
+                        "memory_bytes": null,
+                        "children": [
+                          {
+                            "operator": "Filter@neo4j",
+                            "details": "cache[result.id] = $combined_id AND (cache[result.sequence] >= $from_sequence AND cache[result.sequence] <= $to_sequence)",
+                            "estimated_rows": 0.1375,
+                            "records": 11,
+                            "db_hits": 22,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": null,
+                            "children": [
+                              {
+                                "operator": "NodeByLabelScan@neo4j",
+                                "details": "result:AionNexusResult",
+                                "estimated_rows": 11.0,
+                                "records": 11,
+                                "db_hits": 12,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "workload": "guardrail_dependencies",
+      "parameters": [
+        "3ab99824af54c1bed02a4317cada68d57d7f2bec410fcb8b29cded36cef5d8f0",
+        "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1"
+      ],
+      "iteration_count": 20,
+      "row_count": 1,
+      "output_sha256": "bc1744c5bebe8320cfdaf09659915c47065418f9a64cd1dec95326b7d2ea3e01",
+      "result_rows": [
+        {
+          "guardrail_revision_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1@12:72c8981eed87909f",
+          "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+          "status": "ACTIVE",
+          "recorded_sequence": 12,
+          "combined_id": "synthetic:veritas:nexus-combined-main",
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "change_id": "synthetic:veritas:nexus-simulate-removing-shared-review",
+          "supporting_proof_ids": [
+            "why:45a76efd1bed56269280823a913798662744f42d12f9151a64366fe7f5b15a23",
+            "why:868fbeaecabbc43797447c14e9ab3c56515ea808a7e7a26a3759cb882744211d",
+            "why:0ea18e88d365c2289ee0e3c2aa5ee456b5eaf480cac7972fd620752d5ff78367",
+            "why:2b7a83c480efda69db7f95c6d73d4919fbd6aa893afcb58a2c54ea59727ba53e",
+            "why:bed06851988fccdb0be88a864012bf8d99257f622302332d81399dd29d96904b",
+            "why:066117ad3eb7ce6355c8c5c069450d00b723df332515e52b710a1debee979f40",
+            "why:f494f2c95ce369bfb5b23facb5a5be61228709120858dfaee2f31bc0671d3188",
+            "why:a09751d9e0bf9befbe68831e4404887e330517689fa4042bf992b918d27fbaaf",
+            "why:596dc1b3adc024a983c557b256db7fafc307c9fff3ba59f0b35f16efb3fd644f",
+            "why:dfb1b730b38c5dd6b1c873e482e71a2ab79b9b4ee2cd582c7d842acc7bbbbd8e",
+            "why:053a132a87d34768684ac217068d81ecbb069eba507d05ffbbc1f26b37894023",
+            "why:c967a690dc10da994ba0d8327fc8ccf527f9f64eeab0cdea3f5f94779217b7a7",
+            "why:df013c1e1b5d6353ffd3b22143229c2729631f48e2fce00581d558b94f341adc"
+          ]
+        }
+      ],
+      "client_latency_ms": {
+        "median": 3.1475835130549967,
+        "p95_nearest_rank": 4.180957970675081,
+        "samples": [
+          3.810000023804605,
+          4.180957970675081,
+          3.0386659782379866,
+          2.9220000142231584,
+          2.8400830342434347,
+          3.6409159656614065,
+          3.3582919859327376,
+          8.297124993987381,
+          2.952875045593828,
+          3.703791997395456,
+          3.1135420431382954,
+          2.7072919765487313,
+          3.043290984351188,
+          3.5420830245129764,
+          2.733625005930662,
+          3.181624982971698,
+          3.3686250098980963,
+          3.318249946460128,
+          2.749082981608808,
+          2.872375014703721
+        ]
+      },
+      "profile": {
+        "operator": "ProduceResults@neo4j",
+        "details": "guardrail_revision_id, guardrail_id, status, recorded_sequence, combined_id, asset_id, change_id, supporting_proof_ids",
+        "estimated_rows": 0.03250000000000001,
+        "records": 1,
+        "db_hits": 0,
+        "page_cache_hits": 0,
+        "page_cache_misses": 0,
+        "page_cache_hit_ratio": 0.0,
+        "time_ms": null,
+        "memory_bytes": 0,
+        "children": [
+          {
+            "operator": "Top@neo4j",
+            "details": "recorded_sequence DESC LIMIT $limit",
+            "estimated_rows": 0.03250000000000001,
+            "records": 1,
+            "db_hits": 0,
+            "page_cache_hits": 0,
+            "page_cache_misses": 0,
+            "page_cache_hit_ratio": 0.0,
+            "time_ms": null,
+            "memory_bytes": 2952,
+            "children": [
+              {
+                "operator": "EagerAggregation@neo4j",
+                "details": "cache[guardrail.id] AS guardrail_revision_id, combined.id AS combined_id, cache[change.id] AS change_id, cache[guardrail.sequence] AS recorded_sequence, asset.id AS asset_id, cache[guardrail.status] AS status, cache[guardrail.guardrail_id] AS guardrail_id, collect(DISTINCT cache[proof.id]) AS supporting_proof_ids",
+                "estimated_rows": 0.03250000000000001,
+                "records": 1,
+                "db_hits": 26,
+                "page_cache_hits": 0,
+                "page_cache_misses": 0,
+                "page_cache_hit_ratio": 0.0,
+                "time_ms": null,
+                "memory_bytes": 4624,
+                "children": [
+                  {
+                    "operator": "OptionalExpand(All)@neo4j",
+                    "details": "(guardrail)-[anon_0:AION_LINK]->(combined) WHERE combined:RdfCombinedExposureAssessment AND anon_0.role = $autostring_0 AND combined.scope = $scope AND anon_0.scope = $scope",
+                    "estimated_rows": 0.03250000000000001,
+                    "records": 13,
+                    "db_hits": 468,
+                    "page_cache_hits": 0,
+                    "page_cache_misses": 0,
+                    "page_cache_hit_ratio": 0.0,
+                    "time_ms": null,
+                    "memory_bytes": null,
+                    "children": [
+                      {
+                        "operator": "OptionalExpand(All)@neo4j",
+                        "details": "(guardrail)-[anon_1:AION_LINK]->(asset) WHERE anon_1.scope = $scope AND asset.scope = $scope AND asset:RdfBusinessAsset AND anon_1.role = $autostring_1",
+                        "estimated_rows": 0.03250000000000001,
+                        "records": 13,
+                        "db_hits": 858,
+                        "page_cache_hits": 0,
+                        "page_cache_misses": 0,
+                        "page_cache_hit_ratio": 0.0,
+                        "time_ms": null,
+                        "memory_bytes": null,
+                        "children": [
+                          {
+                            "operator": "Apply@neo4j",
+                            "details": null,
+                            "estimated_rows": 0.03250000000000001,
+                            "records": 13,
+                            "db_hits": 0,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": null,
+                            "children": [
+                              {
+                                "operator": "OptionalExpand(All)@neo4j",
+                                "details": "(guardrail)-[p:AION_LINK]->(proof) WHERE proof:AionNode AND proof.scope = $scope AND p.scope = $scope AND p.role = $autostring_3",
+                                "estimated_rows": 0.03250000000000001,
+                                "records": 13,
+                                "db_hits": 81,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "Filter@neo4j",
+                                    "details": "(guardrail.scope = $scope AND cache[guardrail.guardrail_id] = $guardrail_id)",
+                                    "estimated_rows": 0.03250000000000001,
+                                    "records": 1,
+                                    "db_hits": 14,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": [
+                                      {
+                                        "operator": "NodeByLabelScan@neo4j",
+                                        "details": "guardrail:AionGuardrail",
+                                        "estimated_rows": 13.0,
+                                        "records": 13,
+                                        "db_hits": 14,
+                                        "page_cache_hits": 0,
+                                        "page_cache_misses": 0,
+                                        "page_cache_hit_ratio": 0.0,
+                                        "time_ms": null,
+                                        "memory_bytes": null,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "operator": "Optional@neo4j",
+                                "details": "guardrail, p, proof",
+                                "estimated_rows": 0.03250000000000001,
+                                "records": 13,
+                                "db_hits": 0,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "CacheProperties@neo4j",
+                                    "details": "cache[change.id], cache[guardrail.id], cache[guardrail.sequence], cache[guardrail.status], cache[proof.id]",
+                                    "estimated_rows": 1.562500000000001e-06,
+                                    "records": 13,
+                                    "db_hits": 65,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": [
+                                      {
+                                        "operator": "Filter@neo4j",
+                                        "details": "(anon_2.scope = $scope AND anon_2.role = $autostring_2)",
+                                        "estimated_rows": 1.562500000000001e-06,
+                                        "records": 13,
+                                        "db_hits": 26,
+                                        "page_cache_hits": 0,
+                                        "page_cache_misses": 0,
+                                        "page_cache_hit_ratio": 0.0,
+                                        "time_ms": null,
+                                        "memory_bytes": null,
+                                        "children": [
+                                          {
+                                            "operator": "Expand(Into)@neo4j",
+                                            "details": "(guardrail)-[anon_2:AION_LINK]->(change)",
+                                            "estimated_rows": 0.0006250000000000002,
+                                            "records": 13,
+                                            "db_hits": 39,
+                                            "page_cache_hits": 0,
+                                            "page_cache_misses": 0,
+                                            "page_cache_hit_ratio": 0.0,
+                                            "time_ms": null,
+                                            "memory_bytes": 1000,
+                                            "children": [
+                                              {
+                                                "operator": "Filter@neo4j",
+                                                "details": "change.scope = $scope",
+                                                "estimated_rows": 0.016250000000000004,
+                                                "records": 13,
+                                                "db_hits": 65,
+                                                "page_cache_hits": 0,
+                                                "page_cache_misses": 0,
+                                                "page_cache_hit_ratio": 0.0,
+                                                "time_ms": null,
+                                                "memory_bytes": null,
+                                                "children": [
+                                                  {
+                                                    "operator": "NodeByLabelScan@neo4j",
+                                                    "details": "change:AionNexusChange",
+                                                    "estimated_rows": 0.32500000000000007,
+                                                    "records": 65,
+                                                    "db_hits": 78,
+                                                    "page_cache_hits": 0,
+                                                    "page_cache_misses": 0,
+                                                    "page_cache_hit_ratio": 0.0,
+                                                    "time_ms": null,
+                                                    "memory_bytes": null,
+                                                    "children": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "workload": "combined_provenance",
+      "parameters": [
+        "e0b8e07e6204bf13bb6ca5191e50b14078a35a9df1d104d18bd5e242daa65803",
+        "synthetic:veritas:nexus-combined-main"
+      ],
+      "iteration_count": 20,
+      "row_count": 1,
+      "output_sha256": "9935cfcdc755b7a13b5dddc6faa28404c86ebc56e505422e95a6b76455e32c70",
+      "result_rows": [
+        {
+          "core_status": "MITIGATED_UNDER_POLICY",
+          "requirement_ids": [
+            "synthetic:veritas:nexus-combined-main-requirement"
+          ],
+          "supporting_derivation_ids": [
+            "why:914538244be5efe3e108ec824dee1460bbd7c9479a621931ba12bd44b1ef57da",
+            "why:d973c503f72d98d467b04b9b63f2555750de3f583f8e7380b9c5aa98995bf621"
+          ],
+          "proof_ids": [
+            "why:fb59cbb9999c014b8573837e00e5300b09358989b1c35f6d950815cc156acf0f",
+            "why:f494f2c95ce369bfb5b23facb5a5be61228709120858dfaee2f31bc0671d3188",
+            "why:0ea18e88d365c2289ee0e3c2aa5ee456b5eaf480cac7972fd620752d5ff78367",
+            "why:a09751d9e0bf9befbe68831e4404887e330517689fa4042bf992b918d27fbaaf",
+            "why:053a132a87d34768684ac217068d81ecbb069eba507d05ffbbc1f26b37894023",
+            "why:6630f4a78776f575dff1455151ff6a89300542025a79a7a61428f0c368c38a8b",
+            "why:dfb1b730b38c5dd6b1c873e482e71a2ab79b9b4ee2cd582c7d842acc7bbbbd8e",
+            "why:2b7a83c480efda69db7f95c6d73d4919fbd6aa893afcb58a2c54ea59727ba53e",
+            "why:8f00c5435e8efb5b48da1a043af154353070e6147fa4ffe946c4db84830abce8",
+            "why:45a76efd1bed56269280823a913798662744f42d12f9151a64366fe7f5b15a23",
+            "why:066117ad3eb7ce6355c8c5c069450d00b723df332515e52b710a1debee979f40",
+            "why:df013c1e1b5d6353ffd3b22143229c2729631f48e2fce00581d558b94f341adc",
+            "why:cb03cfa438dd4839a829f766356e4e714907032b8b381149d1b4f4dde6ec832f",
+            "why:596dc1b3adc024a983c557b256db7fafc307c9fff3ba59f0b35f16efb3fd644f",
+            "why:d973c503f72d98d467b04b9b63f2555750de3f583f8e7380b9c5aa98995bf621",
+            "why:914538244be5efe3e108ec824dee1460bbd7c9479a621931ba12bd44b1ef57da"
+          ],
+          "cited_claim_ids": [
+            "d001:claim:58b301294ff12626502d89ca81317c41a97adfd5960b9b75caf5ca42a0c32f89",
+            "d001:claim:352e4891670ac94911c269c99a01f897f4d687a1dccd1ca0172893d3dc59e341",
+            "d001:claim:ccb27e8ff4a0cc8fc1a2d566bb719302c9810a8dbea7a84c8dd691374bcdd49a",
+            "d001:claim:5190eda755e03c553398991f23fc80ef47ead6853e3a376a3629042e323c4d43",
+            "d001:claim:ab32f22408a97076ca5cdb3fda15b36c0dcce04a7a7f599935eb8e854a4714b4",
+            "d001:claim:eea24383c63959f07e2b8a4557addac0ac8f0e981838d950d100685e61e2140f",
+            "d001:claim:9177ec889f4a97c363ef5250201a587e1233afb37ed0d0892afbe5e7058ce1b7",
+            "d001:claim:e6571f59a850651aa10067aff3bb418d7abe9b8cf2159e423fd472f8a63794af",
+            "d001:claim:e86fce7dd738dae2546936cd77066a352eec2c2c4316b13f8152ff5c6ea0debd",
+            "d001:claim:efa1770de411cdcc2949d93223e99dc7f314d3d5d52b541214c93968c9e658aa",
+            "d001:claim:68c5a040fa137621dc6e2bf63203c897cf5f22c65bc3d488877e70d68f635f25",
+            "d001:claim:787792bb526de6917dd1655db38d3827cf7d9a9b38a726dd0f78118b7d6814e6",
+            "d001:claim:ac91566d44dc8e012f356717ae1574dc3ab8cf99edb19e672c59842935af6b19",
+            "d001:claim:958e8aa66537156bfff6d1fd616482ed51cd2d613a93520c47978494f5f7380a",
+            "d001:claim:05518d19203deaac15327cfe06d48d95cd7fe5cbdcfc22e272103f012ed54d9c",
+            "d001:claim:df371345726eecdb9760b594375961a45a626f771fcfa6b5a14d81ed2746f596",
+            "d001:claim:cb8523703aed49f93fb81aa7e4c699821a305fb3ef052a6d56070045961ac95f",
+            "d001:claim:4ccc186673f575ac48012674f670d139b0fb93a2da5c05d0fdef39b285c64a51",
+            "d001:claim:7f2a93f631502ee329393e72b1c838edd4d539e29a006b19f400d0b905b0df06",
+            "d001:claim:b9233e09bc1667c4e777e2e3f373b788bba05942c30bc5ec210187439c4ac8be",
+            "d001:claim:75b501d005b516dc221d409c36223b92e6c8823bd8cd9a55842321d27e4ff7b9",
+            "d001:claim:a5aab1ce52326ce686b0b6af15269539b945440d9cf338183b34107240210181",
+            "d001:claim:21eea844f78ba3681f11a1b75afc7287a7ca454aa568bca87170accd8b8939cb",
+            "d001:claim:1cff34e203f0331005af53dd4aa3cb7b089fb2858bb94283ef1dda9baae45e8f",
+            "d001:claim:7a2be51da52cff8e5b977ed472cfa4647b788310ca4ee7b3e482c9950a4b0866",
+            "d001:claim:526c46379d11d2eae86b226149a474418ffc2f981c4dfb67a8a2b296cd1e31cb",
+            "d001:claim:8e996cc1cf6949a5d2bda04e85b4429118823570cae2b442ee164fc3e66a7c6c",
+            "d001:claim:252ea291f7ebcb48439bd80a22904c015488e71a14bc62b8362115b707b0e114",
+            "d001:claim:1a3e2c7a18008ff12361adf254d8f4dc3f1da924b6013628fa8baf2de3d949bd",
+            "d001:claim:e528131f2aef2662a466ff62714a2f48bac7cd53b57187daa65079fd8142b087",
+            "d001:claim:e7e5733d299d430e1c8b70e810fd322da3b47c5663bfa6656e809c1574cce967",
+            "d001:claim:96bef734bfd16885157abe3d42b8995be5f4e68b200571cb582d47908fc7de33",
+            "d001:claim:9acccd8420f36be5281fae23e6b7723aa000405ec3d7ece9c7973ba2b72739ec",
+            "d001:claim:8ca91cfb6359241b223e34b29bc8a38c9168d092c7ae17fd05bcba13fe2d89e2",
+            "d001:claim:7fbd9eb0ceca08f050ab68a646e3650c7bb7360d1e5339a36874869f550777e8",
+            "d001:claim:5360d6abaa806d62adee79e902c7b93f4c7d83f83721aecddd62b1cc8d6888ca",
+            "d001:claim:8c57d255b43ed00cb54c43c44c336d4b87bd3f40c8c0dd4cba421e40e0007d8a",
+            "d001:claim:f0a7aef085c7b79b9a0bc5bb0a1aaa72550c95b0239e8cee38cb08c26fc93c8f",
+            "d001:claim:f70161142161cc1535a681bebb74ef76a681d52e87c19d2b808818646ca35f39",
+            "d001:claim:94ce89b9dd59933d3496b0ebcd1f604e6643f84b84ffcf76fea2f88404a0bd69",
+            "d001:claim:01368f7af92f79d1b4706e9fbec4925c16d3f6926402c7a277adef894d559b1c",
+            "d001:claim:ac7849046b6ade3dc7b2ac33a6bee8db673253b950d0b1400fd0a6dee025763d",
+            "d001:claim:f0f8112c359b4bc5f5553326392e57bb7a1b1e87aba983cbf513f38e530cabf6",
+            "d001:claim:266fa55cabe4df7f9d132bbb8ec6cc7d926738ada0c6360bcc1d88980cc94025",
+            "d001:claim:31affa6956277d27494a8448042ec70f015537e4c00331c88c42c08b39dee7ca",
+            "d001:claim:e88a5753036e22a153066c5469e07cd6747feaaba10e644f14ec782247f4564a",
+            "d001:claim:43d26240c187789c011e3927f322c720f81387b4cede90a3cfaf7329f238509b",
+            "d001:claim:81a759d03d05460cca4bfafde89e5cf9d5f9bfce38bc64ec30382474c75dc346",
+            "d001:claim:2b7b60fc7bbf3261fcb1efb7c1b13b3c69accf88420486555e459d03cd6d3e5c",
+            "d001:claim:fc8893c58cadc4ea4bf93ea0003a13ce9322ac092d3c545848434f4bc4ae58c5",
+            "d001:claim:95ccd680059cbb11b4b24b06ab7dcf4ead4fe61e0732f97562c08d248ff84f0c",
+            "d001:claim:c85258efea20076af2fe7fb177eced919ace6691f04c12338c692874828293ba",
+            "d001:claim:2cf6d9c2c230a397604580e5cd441790c8f1af2daacbcb59bf8d86d18b438fc2",
+            "d001:claim:7611e2ba102103b387ef0f9a9cd9bea35aef1b9d83108bcfea4352f39ab5a000",
+            "d001:claim:4e55b87d7da3b753aad2ae899d5663e38b102cf5b0a365ac24884d3a3ca56f70",
+            "d001:claim:ef0598b07e9613c7f6381bf4c9c226a11b0200d707833e4741439ece4f9fa45e",
+            "d001:claim:86feffa3b05f8cbf889337fede6d7550e4bab50ccc2ec448b766a7a060b56c59",
+            "d001:claim:83dc1d0ed445d34fb249a8203a111a002ec269f53310de916a766d9fdc8a881d",
+            "d001:claim:595f26d68fe0ebe623c637fd909a1d85a11cf06485328a1bcd685e88fc0f4a88",
+            "d001:claim:178c08506b10526ff0a0194d830036e9d7635b05655591f0e5ed0569aa82a760",
+            "d001:claim:634749ba03ec7a7f03d6488f8fa902591ef8735c75603662d1a72d2ed9cfaaa9",
+            "d001:claim:764289cf4abc20bbdcbb586cca62dbff220d6104acfb3a39e1e70bf7dc278577",
+            "d001:claim:effec18f4997109b578c6c7b3046dc22e21f9f7db797b3bba44852d3ef82d3ce",
+            "d001:claim:f1fb4e4872dfaca51b351ed19da9be771ffca0487592adb161e1fdc35d261440",
+            "d001:claim:06af783e86d4f31fb33ac4f931e1b4960eb258ea6055d330b400724c15f0b36f",
+            "d001:claim:52094a3cf4f97af8849bebf6c0999495aed906af9046de0e67b2c3ed0a56077e",
+            "d001:claim:8aa4dfffbe15167a8bd4a2ec511453c524acf850d7cd9022a0c4602bfb0a3747",
+            "d001:claim:00c8eaddc968e4e6521fbeeab2e798334076b425215408b764abdf220f77a469",
+            "d001:claim:562808136a8d247ee9369d709b77a28b5924e04cfa2022e104c1eb8c896763e1",
+            "d001:claim:cf6b1571f98be737dfad34eeb5dd25941996531a5f51016ee694337bffb16198",
+            "d001:claim:aa2791eff1ccd97095766a16be3397aea7e11e483834e570ba5a73563e6b59bf",
+            "d001:claim:f16d69092b8f94a5de2d14b5beed807f56dd310362d8680cbaecfcb925eb03a6",
+            "d001:claim:878baa55aa4f8f4ff1fb287c91df0c1088098046aca330747c8ab5b9b242d8de",
+            "d001:claim:4481c7b419d7ed564bb7a2fa4560ea0169c17314f2d21a010d6efaebfddcffd3",
+            "d001:claim:eac53c1beb06e8010546032cee20b00ab70e74b6c55e3aa5fc91b4f6ce47f0b6",
+            "d001:claim:a0cd975ec254f0cd60f66db67948cd7c10a30e0b106b4787d291274a9d2cfa2b",
+            "d001:claim:685295dbf8af1df275a85295dd08f80ce0fbedb6beea44db86b19258850fc2fc",
+            "d001:claim:003fa0f3302805feb8606df58a07915f9bd4de56f80a3f9a45a3b04db366a1b6",
+            "d001:claim:ce65f6f2771d31d794af03a421315e214a96dc570417737334ee9c50bfb5f1f6",
+            "d001:claim:704042db4b5f4a17a0ec6e440c24d7e002935ba8cf98976837de3c1f861e56d2",
+            "d001:claim:4ac8b290079f8b775efcea9edda33c1e5cb60d97dd9ef5c2308a4af8db132ff1",
+            "d001:claim:fd1e627a95695d07be401124eafde9ed0e1ae8bcc7a0e7301b83b148787996b0",
+            "d001:claim:ada8d429922b68e3783cdafcd2d5dbc0dadd2bcf8d6d0ed62990560eef435734",
+            "d001:claim:9e533298702e068479256ac610615aa21ab0f59950847adfc250c1df2e4207c1",
+            "d001:claim:b49e2f26dbf2eeaf2da2c4b3df40e55d30c2b149efbe61052632cbcf900a07a1",
+            "d001:claim:18660de028bb7d4d94cec5ef15a5c69832abe89c505ce5d6e8542775eafc3478",
+            "d001:claim:093cc1775b2099af9092442bcce7035cf0668645ddadf0697334c8174415a149",
+            "d001:claim:d0b99de57a2b82ac126e988d8a7d430fdefa72ea0b88a5cb001b49a0c4fa4a44",
+            "d001:claim:8ec239f4948dd5c455735e24f1604a360abb69971d92f945ffbe1c8f77f09ed6",
+            "d001:claim:b0740610d91dfdf65d0ad705f9eeab72fd1ea162f66f44e10afc8ec64d97541c"
+          ],
+          "evidence_ids": [
+            "synthetic:d001:evidence-veritas-nexus-assurance-roles",
+            "synthetic:d001:evidence-a1",
+            "synthetic:d001:evidence-veritas-nexus-review-a",
+            "synthetic:d001:evidence-veritas-nexus-b-primary",
+            "synthetic:d001:evidence-inventory",
+            "synthetic:d001:evidence-veritas-inventory",
+            "synthetic:d001:evidence-b1",
+            "synthetic:d001:evidence-veritas-checkout-monitor",
+            "synthetic:d001:evidence-veritas-nexus-review-b",
+            "synthetic:d001:evidence-veritas-checkout-pass",
+            "synthetic:d001:evidence-veritas-nexus-members",
+            "synthetic:d001:evidence-veritas-nexus-advisory-b"
+          ]
+        }
+      ],
+      "client_latency_ms": {
+        "median": 3.454645979218185,
+        "p95_nearest_rank": 4.472040978726,
+        "samples": [
+          3.191124997101724,
+          3.3663749927654862,
+          3.853166999761015,
+          3.5429169656708837,
+          3.113458980806172,
+          3.6635000142268836,
+          4.472040978726,
+          7.776166021358222,
+          3.925250028260052,
+          2.865707967430353,
+          3.9664579671807587,
+          2.567416988313198,
+          3.72737500583753,
+          3.8499590009450912,
+          3.1115419697016478,
+          3.097417007666081,
+          2.828833006788045,
+          3.617582959122956,
+          3.2096669892780483,
+          3.0553749529644847
+        ]
+      },
+      "profile": {
+        "operator": "ProduceResults@neo4j",
+        "details": "core_status, requirement_ids, supporting_derivation_ids, proof_ids, cited_claim_ids, evidence_ids",
+        "estimated_rows": 2.500000000000001e-07,
+        "records": 1,
+        "db_hits": 0,
+        "page_cache_hits": 0,
+        "page_cache_misses": 0,
+        "page_cache_hit_ratio": 0.0,
+        "time_ms": null,
+        "memory_bytes": 0,
+        "children": [
+          {
+            "operator": "Projection@neo4j",
+            "details": "result.status AS core_status",
+            "estimated_rows": 2.500000000000001e-07,
+            "records": 1,
+            "db_hits": 1,
+            "page_cache_hits": 0,
+            "page_cache_misses": 0,
+            "page_cache_hit_ratio": 0.0,
+            "time_ms": null,
+            "memory_bytes": null,
+            "children": [
+              {
+                "operator": "Limit@neo4j",
+                "details": "$limit",
+                "estimated_rows": 2.500000000000001e-07,
+                "records": 1,
+                "db_hits": 0,
+                "page_cache_hits": 0,
+                "page_cache_misses": 0,
+                "page_cache_hit_ratio": 0.0,
+                "time_ms": null,
+                "memory_bytes": null,
+                "children": [
+                  {
+                    "operator": "Apply@neo4j",
+                    "details": null,
+                    "estimated_rows": 2.500000000000001e-07,
+                    "records": 1,
+                    "db_hits": 0,
+                    "page_cache_hits": 0,
+                    "page_cache_misses": 0,
+                    "page_cache_hit_ratio": 0.0,
+                    "time_ms": null,
+                    "memory_bytes": null,
+                    "children": [
+                      {
+                        "operator": "Apply@neo4j",
+                        "details": null,
+                        "estimated_rows": 2.500000000000001e-07,
+                        "records": 1,
+                        "db_hits": 0,
+                        "page_cache_hits": 0,
+                        "page_cache_misses": 0,
+                        "page_cache_hit_ratio": 0.0,
+                        "time_ms": null,
+                        "memory_bytes": null,
+                        "children": [
+                          {
+                            "operator": "OrderedAggregation@neo4j",
+                            "details": "result, collect(DISTINCT requirement.id) AS requirement_ids, collect(DISTINCT support.assertion_id) AS supporting_derivation_ids",
+                            "estimated_rows": 2.500000000000001e-07,
+                            "records": 1,
+                            "db_hits": 7,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": 1344,
+                            "children": [
+                              {
+                                "operator": "OptionalExpand(All)@neo4j",
+                                "details": "(assessment)-[support:AION_EDGE]->(requirement) WHERE requirement.scope = $scope AND requirement:RdfJointExposureRequirement AND support.scope = $scope AND support.predicate = $autostring_1",
+                                "estimated_rows": 2.500000000000001e-07,
+                                "records": 2,
+                                "db_hits": 49,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "Filter@neo4j",
+                                    "details": "assessment:RdfCombinedExposureAssessment AND (anon_0.role = $autostring_0 AND assessment.id = $combined_id AND assessment.scope = $scope AND anon_0.scope = $scope)",
+                                    "estimated_rows": 2.500000000000001e-07,
+                                    "records": 1,
+                                    "db_hits": 113,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": [
+                                      {
+                                        "operator": "Expand(All)@neo4j",
+                                        "details": "(result)-[anon_0:AION_LINK]->(assessment)",
+                                        "estimated_rows": 2.6900000000000004,
+                                        "records": 109,
+                                        "db_hits": 111,
+                                        "page_cache_hits": 0,
+                                        "page_cache_misses": 0,
+                                        "page_cache_hit_ratio": 0.0,
+                                        "time_ms": null,
+                                        "memory_bytes": null,
+                                        "children": [
+                                          {
+                                            "operator": "Filter@neo4j",
+                                            "details": "(result.scope = $scope AND result.id = $combined_id)",
+                                            "estimated_rows": 0.027500000000000004,
+                                            "records": 1,
+                                            "db_hits": 12,
+                                            "page_cache_hits": 0,
+                                            "page_cache_misses": 0,
+                                            "page_cache_hit_ratio": 0.0,
+                                            "time_ms": null,
+                                            "memory_bytes": null,
+                                            "children": [
+                                              {
+                                                "operator": "NodeByLabelScan@neo4j",
+                                                "details": "result:AionNexusResult",
+                                                "estimated_rows": 11.0,
+                                                "records": 11,
+                                                "db_hits": 12,
+                                                "page_cache_hits": 0,
+                                                "page_cache_misses": 0,
+                                                "page_cache_hit_ratio": 0.0,
+                                                "time_ms": null,
+                                                "memory_bytes": null,
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "operator": "EagerAggregation@neo4j",
+                            "details": "collect(DISTINCT proof.id) AS proof_ids",
+                            "estimated_rows": 2.500000000000001e-07,
+                            "records": 1,
+                            "db_hits": 32,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": 4352,
+                            "children": [
+                              {
+                                "operator": "OptionalExpand(All)@neo4j",
+                                "details": "(result)-[anon_1:AION_LINK]->(proof) WHERE anon_1.scope = $scope AND proof:AionDerivation AND proof.scope = $scope AND anon_1.role = $autostring_2",
+                                "estimated_rows": 2.500000000000001e-07,
+                                "records": 16,
+                                "db_hits": 361,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "Argument@neo4j",
+                                    "details": "result",
+                                    "estimated_rows": 2.500000000000001e-07,
+                                    "records": 1,
+                                    "db_hits": 0,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "operator": "EagerAggregation@neo4j",
+                        "details": "collect(DISTINCT claim.id) AS cited_claim_ids, collect(DISTINCT evidence.id) AS evidence_ids",
+                        "estimated_rows": 2.500000000000001e-07,
+                        "records": 1,
+                        "db_hits": 282,
+                        "page_cache_hits": 0,
+                        "page_cache_misses": 0,
+                        "page_cache_hit_ratio": 0.0,
+                        "time_ms": null,
+                        "memory_bytes": 25928,
+                        "children": [
+                          {
+                            "operator": "OptionalExpand(All)@neo4j",
+                            "details": "(claim)-[anon_3:AION_EDGE]->(evidence) WHERE anon_3.scope = $scope AND anon_3.predicate = $autostring_4 AND evidence.scope = $scope AND evidence:AionEvidence",
+                            "estimated_rows": 2.500000000000001e-07,
+                            "records": 90,
+                            "db_hits": 1215,
+                            "page_cache_hits": 0,
+                            "page_cache_misses": 0,
+                            "page_cache_hit_ratio": 0.0,
+                            "time_ms": null,
+                            "memory_bytes": null,
+                            "children": [
+                              {
+                                "operator": "OptionalExpand(All)@neo4j",
+                                "details": "(result)-[anon_2:AION_LINK]->(claim) WHERE anon_2.scope = $scope AND claim:AionAssertion AND claim.scope = $scope AND anon_2.role = $autostring_3",
+                                "estimated_rows": 2.500000000000001e-07,
+                                "records": 90,
+                                "db_hits": 509,
+                                "page_cache_hits": 0,
+                                "page_cache_misses": 0,
+                                "page_cache_hit_ratio": 0.0,
+                                "time_ms": null,
+                                "memory_bytes": null,
+                                "children": [
+                                  {
+                                    "operator": "Argument@neo4j",
+                                    "details": "result",
+                                    "estimated_rows": 2.500000000000001e-07,
+                                    "records": 1,
+                                    "db_hits": 0,
+                                    "page_cache_hits": 0,
+                                    "page_cache_misses": 0,
+                                    "page_cache_hit_ratio": 0.0,
+                                    "time_ms": null,
+                                    "memory_bytes": null,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "no_new_indexes": true
+}

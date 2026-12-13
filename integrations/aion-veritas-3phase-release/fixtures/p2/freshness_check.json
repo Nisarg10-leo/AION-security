@@ -1,0 +1,81 @@
+{
+  "checked_utc": "2026-12-12T08:43:54Z",
+  "sources": {
+    "osv": {
+      "source": "osv",
+      "snapshot_id": "20261211T202925Z",
+      "checked_utc": "2026-12-12T08:44:00Z",
+      "is_stale": true,
+      "local": {
+        "x_goog_generation": "1797020366153789",
+        "etag": "\"dbb69934b134bb1a60e8f1c04f340a3e\"",
+        "last_modified": "Fri, 11 Dec 2026 20:19:26 GMT",
+        "all_zip_last_modified_utc": "2026-12-11T20:19:26Z",
+        "modified_csv_latest_entry": "2026-12-11T21:01:09.824523067Z"
+      },
+      "remote": {
+        "x_goog_generation": "1797064471811682",
+        "etag": "\"cbebb2790ad17655b55cc8516a2fdb2d\"",
+        "last_modified": "Sat, 12 Dec 2026 08:34:31 GMT",
+        "content_length": "3344512292",
+        "modified_csv_x_goog_generation": "1797064415236238",
+        "modified_csv_latest_entry": "2026-12-12T08:30:09.695494056Z"
+      },
+      "new_or_modified_entries_since_all_zip": 28974,
+      "new_or_modified_entries_since_modified_csv": 28662,
+      "delta_scan_capped": false
+    },
+    "nvd": {
+      "source": "nvd",
+      "snapshot_id": "20261212T080957Z",
+      "checked_utc": "2026-12-12T08:44:10Z",
+      "is_stale": false,
+      "local": {
+        "modified_last_modified": "2026-12-10T10:00:08-05:00",
+        "modified_sha256": "ee9c581a3e8e972559244d53dd85a0c5cea340aab42a9176a1f77203f1bdb536",
+        "api_total_results": 445487
+      },
+      "remote": {
+        "modified_last_modified": "2026-12-10T10:00:08-05:00",
+        "modified_sha256": "ee9c581a3e8e972559244d53dd85a0c5cea340aab42a9176a1f77203f1bdb536",
+        "api_total_results": 445487
+      }
+    },
+    "cwe": {
+      "source": "cwe",
+      "snapshot_id": "20261212T071640Z",
+      "checked_utc": "2026-12-12T08:44:13Z",
+      "is_stale": false,
+      "local": {
+        "catalog_version": "5.0",
+        "catalog_date": "2026-10-28",
+        "xml_member_filename": "cwec_v5.0.xml",
+        "http_last_modified": "Tue, 27 Oct 2026 19:46:06 GMT",
+        "http_etag": null,
+        "zip_size_bytes": 2119263
+      },
+      "remote": {
+        "etag": null,
+        "last_modified": "Tue, 27 Oct 2026 19:46:06 GMT",
+        "content_length": "2119263"
+      }
+    },
+    "mitre": {
+      "source": "mitre",
+      "snapshot_id": "20261212T072502Z",
+      "checked_utc": "2026-12-12T08:44:13Z",
+      "is_stale": false,
+      "local_domain_versions": {
+        "x-mitre-collection--1f5f1533-f617-4ca8-9ab4-6a02367fa019": "20.1",
+        "x-mitre-collection--90c00720-636b-4485-b342-8751d232bf09": "20.1",
+        "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858": "20.1"
+      },
+      "remote_latest_versions": {
+        "x-mitre-collection--1f5f1533-f617-4ca8-9ab4-6a02367fa019": "20.1",
+        "x-mitre-collection--90c00720-636b-4485-b342-8751d232bf09": "20.1",
+        "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858": "20.1"
+      },
+      "version_differences": {}
+    }
+  }
+}

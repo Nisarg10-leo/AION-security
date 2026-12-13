@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "task_id": "synthetic:library:task-1",
+  "ontology_version": "https://example.test/aion/library/v1",
+  "question": "Which branches are reported as holding this fixture book?",
+  "entity_ids": [
+    "synthetic:library:item"
+  ],
+  "max_claims": 4,
+  "context_token_budget": 512
+}

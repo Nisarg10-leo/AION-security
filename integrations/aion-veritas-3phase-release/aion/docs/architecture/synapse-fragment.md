@@ -1,0 +1,11 @@
+# Supported reasoning fragment
+
+Rules are finite, function-free, positive Horn clauses over binary CORTEX predicates. A base fact is the ground subject, predicate and object of a visible eligible claim. A rule has an ID, typed variables, one to six conjunctive body atoms, one head atom, a version and provenance. Body order is retained for proof references. The engine allows an entity variable in subject position and a variable or typed literal in object position. Object predicates require entity variables. Datatype predicates permit the v1 boolean, integer and string literal profiles. Named class declarations and transitive subclass information come from the pinned ontology.
+
+Head variables must be bound by positive premises, variables must have one declared type, and repeated variables unify to the same ground value. Variable declarations must subtype every position in which they occur. Runtime joins check actual entity membership and literal datatype. No variable can create a new entity. Literal values can come from eligible facts and the finite constants declared in heads and bodies.
+
+Conjunction joins all premises. Rules contribute their head whenever the body is satisfied. The supported set is the least fixed point starting from the eligible base assertions. Cycles contribute only where chains ultimately originate in those assertions. Losing the last grounded path removes support and produces no opposite assertion.
+
+Negation, existential heads, general functions, entity constants in rule syntax, arithmetic, external calls, arbitrary Python, SPARQL and other query expressions, randomized inference, aggregation, confidence scores, and non-monotonic priorities are outside the profile. CORTEX shape validation applies during source admission. SYNAPSE output is a separate support projection and does not create or validate synthetic source assertions.
+
+Default inference budgets are 200,000 work steps, 2,048 ground facts and 4,096 justifications. Wire limits are 256 KiB for an approved rule set and 4 MiB for a reasoning view. Each set holds up to 128 rules, each rule up to 12 variables, and the registry up to 64 versioned sets. The session retains up to 16,384 combined conclusion and invalidation entries. Exhaustion produces an explicit incomplete result.

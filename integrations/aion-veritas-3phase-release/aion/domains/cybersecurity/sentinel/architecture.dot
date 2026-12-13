@@ -1,0 +1,48 @@
+digraph SENTINEL {
+  graph [rankdir=TB, bgcolor="white", pad=0.32, nodesep=0.37, ranksep=0.7,
+         label="AION SENTINEL · Synthetic decision assurance", labelloc=t,
+         fontname="DejaVu Sans", fontsize=21, fontcolor="#10243c"];
+  node [shape=box, style="filled,rounded", fontname="DejaVu Sans", fontsize=10,
+        color="#6086a6", fillcolor="#eff6fa", fontcolor="#10243c", margin="0.15,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#57728c", fontcolor="#284a62", arrowsize=0.7];
+
+  subgraph cluster_input {
+    label="Proposal inputs";
+    fontname="DejaVu Sans"; color="#aabfcb"; style=rounded;
+    source [label="Independently recorded\nsynthetic advisory"];
+    provider [label="Optional proposal provider\nFixture and unavailable modes", fillcolor="#fff4db"];
+    quarantine [label="Untrusted candidate\nQuarantine and review record", fillcolor="#fff4db"];
+    provider -> quarantine [label="typed JSON"];
+    source -> provider [style=dashed];
+  }
+  subgraph cluster_authority {
+    label="Authorized admission";
+    fontname="DejaVu Sans"; color="#aabfcb"; style=rounded;
+    admission [label="SENTINEL\nExact source bytes, typed scope, freshness"];
+    reviewer [label="Separate reviewer capability\nPinned interpretation"];
+    cortex [label="CORTEX\nType, identifier and cardinality"];
+    history [label="MNEMOSYNE\nAppend-only trusted log", fillcolor="#e3f2ea", color="#478466"];
+    reviewer -> admission;
+    admission -> cortex [label="approved interpretation"];
+    cortex -> history [label="validated commit"];
+  }
+  subgraph cluster_analysis {
+    label="Scoped preventive analysis";
+    fontname="DejaVu Sans"; color="#aabfcb"; style=rounded;
+    synapse [label="SYNAPSE / NEXUS\nEligible evidence and two-finding proof"];
+    prevent [label="PREVENT\nConditional guardrail and change gate"];
+    options [label="COUNTERFACTUAL\nIsolated options and constraints"];
+    command [label="Command Center\nRead-only snapshot-bound operations"];
+    projection [label="Neo4j export\nRebuildable scoped projection"];
+    synapse -> prevent;
+    synapse -> options;
+    synapse -> command;
+    prevent -> command;
+    options -> command;
+    synapse -> projection;
+  }
+  quarantine -> admission [label="bounded review"];
+  source -> history [label="independent ingestion"];
+  history -> admission [label="point-in-time reference"];
+  history -> synapse [label="current and historical views"];
+}

@@ -1,0 +1,11 @@
+{
+  "accepted_request_id": null,
+  "analytical": null,
+  "change_id": "synthetic:prevent:remove-checkout-primary",
+  "op": "evaluate_change",
+  "schema_version": "dashboard.1",
+  "state": {
+    "scenario": "prevent",
+    "sequence": 2
+  }
+}

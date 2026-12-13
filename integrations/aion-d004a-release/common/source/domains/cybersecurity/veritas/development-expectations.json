@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "fixture": "Northstar Synthetic Bank",
+  "severity_only_input": {"prior_assessment_threshold": "high", "unchanged_finding_severity": "high"},
+  "expected_status": {
+    "2": {"checkout": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["INSUFFICIENT_EVIDENCE", "INSUFFICIENT_EVIDENCE"]},
+    "3": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["INSUFFICIENT_EVIDENCE", "INSUFFICIENT_EVIDENCE"]},
+    "4": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "5": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "6": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "7": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "8": {"checkout": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "9": {"checkout": ["CONFLICTING_EVIDENCE", "CONFLICTING_EVIDENCE"], "payments": ["SUPPORTED_UNDER_POLICY", "MITIGATED_UNDER_POLICY"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]},
+    "10": {"checkout": ["CONFLICTING_EVIDENCE", "CONFLICTING_EVIDENCE"], "payments": ["INSUFFICIENT_EVIDENCE", "POTENTIAL_EXPOSURE"], "processor": ["REVIEW_REQUIRED", "POTENTIAL_EXPOSURE"]}
+  },
+  "expected_defensive_outcomes": {
+    "feasible_option_ids": ["synthetic:veritas:option-restore-checkout", "synthetic:veritas:option-restore-processor"],
+    "tight_downtime_status": "NO_FEASIBLE_OPTION",
+    "cost_units": 250,
+    "parallel_minutes": 25
+  }
+}

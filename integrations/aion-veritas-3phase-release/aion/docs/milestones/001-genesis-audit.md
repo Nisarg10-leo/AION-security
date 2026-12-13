@@ -1,0 +1,15 @@
+# GENESIS audit for CORTEX
+
+Baseline was a clean local `main` at `caf29b4`, with no Git remote. The offline run used Ubuntu 24.04.3 LTS x86_64 under WSL2, Python 3.12.3 and pip 24.0. The complete suite reported 117 passed in 0.35 seconds, zero failed and zero skipped. Ruff lint and formatting, mypy (17 files), pip check, and all nine schema drift checks passed. The nine examples also independently validated against the published draft 2020-12 schemas. Both fixture demos reproduced their earlier results. Tests exercise local files, validation, real store operations, candidate rules and evidence resolution.
+
+| Boundary | Baseline finding | CORTEX treatment |
+| --- | --- | --- |
+| Store and status | Pipeline denied an `accepted` claim, then a direct reference-store write persisted the same claim with absent evidence. | Hide the raw writer behind trusted composition. CORTEX commits only validated whole batches, with a write capability, and preserves epistemic status. |
+| Unknown concepts | A structurally clean unknown predicate was classified as a gap given no information about source mapping or alternatives. | Keep the historical v1 result vocabulary. In CORTEX, unknown, ambiguous and suspected gap are distinct, and the last requires a configured, bounded review and verified supporting content. |
+| Namespaces and provenance | Individual IDs were collision-checked, but no domain/version registry owned namespaces. A digest was recorded without an integrity check. | Scope CORTEX state to one domain/version, validate namespace ownership, and calculate integrity from original content when supplied. |
+| Isolation and authorization | Models and nested declarations use frozen fields and tuple containers. The existing candidate validator builds new definitions, reads a snapshot, and checks a principal grant bound to the proposal digest. No ordinary mutable collection escape was confirmed. In-process reflection is outside this boundary. | Retain the GENESIS tests. The CORTEX service re-parses candidate values and owns its private state and write capability. |
+| Time and serialization | UTC normalization, explicit unknown validity, duplicate JSON member rejection and canonical object ordering reproduced. No ambiguity was found within the documented v1 time subset. | Keep wire semantics. Apply deterministic ontology normalization and resource bounds at CORTEX ingress. |
+| Formal profile | Inheritance was unsupported and rejected by the closed Turtle loader, so circularity could not be expressed or checked. | Add explicit hierarchy validation, inheritance-aware checks, disjointness and a bounded SHACL cardinality profile. |
+| Input limits | Baseline parsing had no byte or triple ceiling. | Bound CORTEX files, JSON bodies, graph triples, declaration counts and in-memory batches. |
+
+The confirmed baseline bypass was reproduced using a raw `MemoryKnowledgeStore.put_claim` call. The CORTEX regression suite tests the absence of that public raw setter and the behavior of the authorized ingest path. GENESIS retains a private writer port for its adapter wiring and corruption-injection regression.

@@ -1,0 +1,8 @@
+{
+  "change_id": "synthetic:prevent:remove-checkout-primary",
+  "schema_version": "prevent.1",
+  "scope": {
+    "through_sequence": 2,
+    "valid_at": "2026-02-15T12:00:00Z"
+  }
+}

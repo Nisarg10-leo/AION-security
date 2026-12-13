@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "mutation_id": "synthetic:library:extension",
+  "base_version": "https://example.test/aion/library/v1",
+  "proposed_version": "https://example.test/aion/library/v2",
+  "operations": [
+    {
+      "op": "add_entity_type",
+      "entity_type": {
+        "type_id": "https://example.test/aion/library/Archive"
+      }
+    },
+    {
+      "op": "add_predicate",
+      "predicate": {
+        "kind": "object",
+        "predicate_id": "https://example.test/aion/library/cataloguedAt",
+        "domain": "https://example.test/aion/library/Book",
+        "range": "https://example.test/aion/library/Branch"
+      }
+    }
+  ],
+  "supporting_evidence_ids": [
+    "synthetic:library:evidence-1"
+  ],
+  "gap_explanation": "The synthetic source describes cataloguedAt, absent from fixture v1.",
+  "affected_concepts": [
+    "https://example.test/aion/library/Archive",
+    "https://example.test/aion/library/cataloguedAt"
+  ],
+  "validation_status": "pending",
+  "approval_status": "pending"
+}

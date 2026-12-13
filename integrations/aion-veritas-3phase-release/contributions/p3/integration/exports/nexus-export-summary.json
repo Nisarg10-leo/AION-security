@@ -1,0 +1,348 @@
+{
+  "export_version": "d004b-nexus-projection/v1",
+  "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+  "scopes": [
+    {
+      "scope": "f42caaa4bae6e824a11615721ef1a5b09f528e12c48ff55daa7a95ae21de7033",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 3,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "f0f2d30f461382dbfcf3b08a851a59e327fcac4cfb8be2e1467fd0f767fd8460",
+        "ledger_snapshot_fingerprint": "f0f2d30f461382dbfcf3b08a851a59e327fcac4cfb8be2e1467fd0f767fd8460"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "NOT_ESTABLISHED",
+        "proof_count": 0,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 959,
+      "edges": 2469
+    },
+    {
+      "scope": "22ffb4e7079e3d4bc0c328e3f222136caea80dec63b4c093bf1d8ee318460fb4",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 4,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+        "ledger_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+        "guardrail_status": "ACTIVE"
+      },
+      "nodes": 1030,
+      "edges": 2690
+    },
+    {
+      "scope": "e0b8e07e6204bf13bb6ca5191e50b14078a35a9df1d104d18bd5e242daa65803",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 5,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "94ab33d79b7940f0722d48a947c7cc3c4a40b7bf147df9b9b23c34eb313cbd17",
+        "ledger_snapshot_fingerprint": "94ab33d79b7940f0722d48a947c7cc3c4a40b7bf147df9b9b23c34eb313cbd17"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 16,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 1046,
+      "edges": 2724
+    },
+    {
+      "scope": "f78a0c274f37dcc589ccaafaea9a1375004241f7a5a396ab559b12201f3749b2",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 6,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "246eb936316249349af5a33900a0712ebff56a20afb0398302647dba1d5aae26",
+        "ledger_snapshot_fingerprint": "246eb936316249349af5a33900a0712ebff56a20afb0398302647dba1d5aae26"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 1043,
+      "edges": 2704
+    },
+    {
+      "scope": "12d3c4974c21d72decb3df2e64327ec48c8c9057306263df0c163bb18a2051e1",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 7,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "0fd80c9d8feb0a5de61708e53dadb809b29f696a5365559865e3db8eada3f3db",
+        "ledger_snapshot_fingerprint": "0fd80c9d8feb0a5de61708e53dadb809b29f696a5365559865e3db8eada3f3db"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "INSUFFICIENT_EVIDENCE",
+        "proof_count": 0,
+        "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+        "guardrail_status": "HELD_FOR_REVIEW"
+      },
+      "nodes": 1044,
+      "edges": 2690
+    },
+    {
+      "scope": "e7450943fa5c50520938b15eef0855dd3608197459b19083dafb14c75d9c2e5d",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 8,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "cf34f0aeaebd2f69800305b175189ac21af309d5e67f82986fedd94a99dbf3e5",
+        "ledger_snapshot_fingerprint": "cf34f0aeaebd2f69800305b175189ac21af309d5e67f82986fedd94a99dbf3e5"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+        "guardrail_status": "ACTIVE"
+      },
+      "nodes": 1060,
+      "edges": 2750
+    },
+    {
+      "scope": "857d5b8d127e1a2f3bd36d259c744c228a53485114d6846a414b52250ba43ae6",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 9,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "e3bd1c84b76f6766de1ccd8de603c58ef0f091a8d147318d36f69b0d4d87c1fb",
+        "ledger_snapshot_fingerprint": "844993a90e22c64a70dbba671917499a117ac8f07d41fef9323506e1d164f708"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "CONFLICTING_EVIDENCE",
+        "proof_count": 0,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 1065,
+      "edges": 2736
+    },
+    {
+      "scope": "7db7d8fcc92309fa930f1a395229691282f7f93f1d462f8a438ea061137faa33",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 10,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "4cf308ec845da80cf1b1835f4b2fd85cc15884cecc6f66b274ea2538c3cdb6b4",
+        "ledger_snapshot_fingerprint": "4cf308ec845da80cf1b1835f4b2fd85cc15884cecc6f66b274ea2538c3cdb6b4"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 1073,
+      "edges": 2764
+    },
+    {
+      "scope": "ba59c1d28f86cfa94e14f603df4dad5839320d08da554622303525be8505519e",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 11,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "8d2a263afc8d24e8a3dd15278df7c03afe8ca508db91eabeec4aa709df70e3cd",
+        "ledger_snapshot_fingerprint": "8d2a263afc8d24e8a3dd15278df7c03afe8ca508db91eabeec4aa709df70e3cd"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+        "guardrail_status": "RETIRED"
+      },
+      "nodes": 1120,
+      "edges": 2914
+    },
+    {
+      "scope": "3ab99824af54c1bed02a4317cada68d57d7f2bec410fcb8b29cded36cef5d8f0",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 12,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "a4db0551392b8ab5148084071ebbe3402e9cdd14192d79bb8ba3e492850f1985",
+        "ledger_snapshot_fingerprint": "a4db0551392b8ab5148084071ebbe3402e9cdd14192d79bb8ba3e492850f1985"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "MITIGATED_UNDER_POLICY",
+        "proof_count": 13,
+        "guardrail_id": "guardrail:nexus:3a58afad0d41f196888ca2e85d40fe59e725d766891dd69ca5869332d5aaf9f1",
+        "guardrail_status": "ACTIVE"
+      },
+      "nodes": 1123,
+      "edges": 2902
+    },
+    {
+      "scope": "0bbc0ae8a6028eb26ff701c9d32ad2323ef29300712b4c9600cfd304e4604f34",
+      "source_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+      "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+      "scenario": "nexus",
+      "context": {
+        "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+        "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+        "rule_pin": {
+          "rule_set_id": "cybersecurity:nexus",
+          "version": "1",
+          "fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035"
+        },
+        "policy": "nexus:shared-defensive-assurance:1",
+        "scope": {
+          "through_sequence": 13,
+          "valid_at": "2026-02-15T12:00:00+00:00"
+        },
+        "snapshot_fingerprint": "46ca08ba2d4d3fcf61e801b2407b5d06cb074273e3e887153d5a3bb350b32012",
+        "ledger_snapshot_fingerprint": "46ca08ba2d4d3fcf61e801b2407b5d06cb074273e3e887153d5a3bb350b32012"
+      },
+      "result": {
+        "combined_id": "synthetic:veritas:nexus-combined-main",
+        "status": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE",
+        "proof_count": 13,
+        "guardrail_id": null,
+        "guardrail_status": null
+      },
+      "nodes": 1124,
+      "edges": 2874
+    }
+  ],
+  "scope_count": 11
+}

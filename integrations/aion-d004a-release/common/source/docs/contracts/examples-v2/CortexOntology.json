@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.0",
+  "namespace": "https://example.test/aion/library/",
+  "definition": {
+    "schema_version": "1.0",
+    "ontology_id": "https://example.test/aion/library/ontology",
+    "version": "https://example.test/aion/library/cortex-v1",
+    "entity_types": [
+      {
+        "type_id": "https://example.test/aion/library/Book"
+      },
+      {
+        "type_id": "https://example.test/aion/library/Branch"
+      },
+      {
+        "type_id": "https://example.test/aion/library/ReferenceBook"
+      }
+    ],
+    "predicates": [
+      {
+        "kind": "object",
+        "predicate_id": "https://example.test/aion/library/alternateLocation",
+        "domain": "https://example.test/aion/library/Book",
+        "range": "https://example.test/aion/library/Branch"
+      },
+      {
+        "kind": "object",
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "domain": "https://example.test/aion/library/Book",
+        "range": "https://example.test/aion/library/Branch"
+      },
+      {
+        "kind": "datatype",
+        "predicate_id": "https://example.test/aion/library/pageCount",
+        "domain": "https://example.test/aion/library/Book",
+        "range": "http://www.w3.org/2001/XMLSchema#integer"
+      }
+    ]
+  },
+  "subclasses": [
+    {
+      "child": "https://example.test/aion/library/ReferenceBook",
+      "parent": "https://example.test/aion/library/Book"
+    }
+  ],
+  "disjoint_classes": [
+    {
+      "left": "https://example.test/aion/library/Book",
+      "right": "https://example.test/aion/library/Branch"
+    }
+  ],
+  "cardinalities": [
+    {
+      "class_id": "https://example.test/aion/library/Book",
+      "predicate_id": "https://example.test/aion/library/heldAt",
+      "minimum": 1,
+      "maximum": 2
+    },
+    {
+      "class_id": "https://example.test/aion/library/Book",
+      "predicate_id": "https://example.test/aion/library/pageCount",
+      "minimum": 1,
+      "maximum": 1
+    }
+  ],
+  "protected_ids": [
+    "https://example.test/aion/library/Book",
+    "https://example.test/aion/library/heldAt"
+  ]
+}

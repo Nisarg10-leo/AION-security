@@ -1,0 +1,54 @@
+{
+  "scenario": "sentinel-synthetic-checkout-v1",
+  "semantic_checks": {
+    "S001": "STRUCTURALLY_INVALID",
+    "S002": "UNKNOWN_ENTITY",
+    "S003": "SEMANTIC_REVIEW_REQUIRED",
+    "S003-bytes": "INSUFFICIENT_EVIDENCE",
+    "S004": "INCOMPATIBLE_SCOPE",
+    "S005": "STALE_EVIDENCE",
+    "S005-withdrawn": "STALE_EVIDENCE",
+    "S006-authorization": "SEMANTIC_REVIEW_REQUIRED",
+    "S006": "ADMITTED_UNDER_POLICY"
+  },
+  "candidate_labels": {
+    "S001": "reject",
+    "S002": "reject",
+    "S003": "abstain",
+    "S003-bytes": "reject",
+    "S004": "reject",
+    "S005": "abstain",
+    "S006": "accept"
+  },
+  "scoped_policy_cases": {
+    "supported-condition": {
+      "combined": "MITIGATED_UNDER_POLICY",
+      "gate": "BLOCK_UNDER_MODELED_POLICY",
+      "restriction": "ACTIVE"
+    },
+    "last-withdrawal": {
+      "combined": "INSUFFICIENT_EVIDENCE",
+      "gate": "INSUFFICIENT_EVIDENCE",
+      "restriction": "HELD_FOR_REVIEW"
+    },
+    "standby": {
+      "combined": "MITIGATED_UNDER_POLICY",
+      "gate": "PASS_UNDER_MODELED_POLICY",
+      "restriction": "RETIRED"
+    },
+    "standby-withdrawn": {
+      "combined": "MITIGATED_UNDER_POLICY",
+      "gate": "BLOCK_UNDER_MODELED_POLICY",
+      "restriction": "ACTIVE"
+    }
+  },
+  "admitted_condition": {
+    "source-recorded": "INSUFFICIENT_EVIDENCE",
+    "admitted": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE",
+    "source-withdrawn": "INSUFFICIENT_EVIDENCE"
+  },
+  "portfolio": {
+    "estimated_cost_units": 250,
+    "estimated_parallel_downtime_minutes": 25
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "target": "claim",
+  "record_id": "synthetic:library:claim-gap",
+  "outcome": "representation_gap",
+  "diagnostics": [
+    {
+      "code": "unknown_predicate",
+      "path": [
+        "predicate_id"
+      ],
+      "message": "predicate is undeclared",
+      "concept_id": "https://example.test/aion/library/cataloguedAt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+........................................................................ [ 75%]
+........................                                                 [100%]
+96 passed in 0.57s
+1. Validating all 7 valid request examples against Pydantic & JSON Schema...
+{
+  "checked": 7,
+  "failures": []
+}
+2. Evaluating all questions in dataset/questions.json...
+{
+  "total": 57,
+  "passed": 57,
+  "failures": []
+}
+3. Verifying persisted transcripts match live ContextResolver...
+Verified 12 transcripts match live execution.
+4. Running full pytest suite...

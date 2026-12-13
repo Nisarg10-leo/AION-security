@@ -1,0 +1,21 @@
+// Additive application inventory schema. No destructive statements.
+CREATE CONSTRAINT veritas_demo_vuln_id IF NOT EXISTS FOR (n:Vulnerability) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_package_name IF NOT EXISTS FOR (n:Package) REQUIRE n.name IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_service_id IF NOT EXISTS FOR (n:Service) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_decision_id IF NOT EXISTS FOR (n:RiskAcceptanceDecision) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_inventory_id IF NOT EXISTS FOR (n:VeritasInventory) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_control_id IF NOT EXISTS FOR (n:SecurityControl) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT veritas_demo_revision_id IF NOT EXISTS FOR (n:AdvisoryRevision) REQUIRE n.id IS UNIQUE;
+CREATE INDEX veritas_demo_control_status IF NOT EXISTS FOR (n:SecurityControl) ON (n.status);
+CREATE INDEX veritas_demo_revision_status IF NOT EXISTS FOR (n:AdvisoryRevision) ON (n.status);
+CREATE INDEX veritas_demo_exposure_verdict IF NOT EXISTS FOR (n:ExposureAssessment) ON (n.verdict);
+CREATE CONSTRAINT aion_repo_assessment_id IF NOT EXISTS FOR (n:AionRepoAssessment) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_repository_id IF NOT EXISTS FOR (n:AionRepoRepository) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_manifest_snapshot_id IF NOT EXISTS FOR (n:AionRepoManifestSnapshot) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_dependency_occurrence_id IF NOT EXISTS FOR (n:AionRepoDependencyOccurrence) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_dependency_id IF NOT EXISTS FOR (n:AionRepoDependency) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_advisory_query_id IF NOT EXISTS FOR (n:AionRepoAdvisoryQuery) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_advisory_id IF NOT EXISTS FOR (n:AionRepoAdvisory) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_advisory_revision_id IF NOT EXISTS FOR (n:AionRepoAdvisoryRevision) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_evidence_id IF NOT EXISTS FOR (n:AionRepoEvidence) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT aion_repo_crypto_asset_id IF NOT EXISTS FOR (n:AionRepoCryptographicAsset) REQUIRE n.id IS UNIQUE;

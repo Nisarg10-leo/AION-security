@@ -1,0 +1,260 @@
+{
+  "schema_version": "4.0",
+  "rule_set_id": "library:reasoning",
+  "version": "1",
+  "domain_id": "library",
+  "ontology_version": "https://example.test/aion/library/synapse-v1",
+  "ontology_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+  "rules": [
+    {
+      "rule_id": "backup-path",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/backup",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/decision",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    },
+    {
+      "rule_id": "cascade",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/decision",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/followup",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    },
+    {
+      "rule_id": "cycle",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/followup",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/decision",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    },
+    {
+      "rule_id": "isolated",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/isolatedInput",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/isolatedOutput",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    },
+    {
+      "rule_id": "primary",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        },
+        {
+          "name": "z",
+          "type_id": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/heldAt",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        },
+        {
+          "predicate_id": "https://example.test/aion/library/pageCount",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "z"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/decision",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    },
+    {
+      "rule_id": "self",
+      "version": "1",
+      "provenance": "synthetic controlled rule; fixture policy",
+      "variables": [
+        {
+          "name": "x",
+          "type_id": "https://example.test/aion/library/Book"
+        },
+        {
+          "name": "y",
+          "type_id": "https://example.test/aion/library/Branch"
+        }
+      ],
+      "body": [
+        {
+          "predicate_id": "https://example.test/aion/library/followup",
+          "subject": {
+            "kind": "variable",
+            "name": "x"
+          },
+          "object": {
+            "kind": "variable",
+            "name": "y"
+          }
+        }
+      ],
+      "head": {
+        "predicate_id": "https://example.test/aion/library/followup",
+        "subject": {
+          "kind": "variable",
+          "name": "x"
+        },
+        "object": {
+          "kind": "variable",
+          "name": "y"
+        }
+      }
+    }
+  ],
+  "disabled_rule_ids": []
+}

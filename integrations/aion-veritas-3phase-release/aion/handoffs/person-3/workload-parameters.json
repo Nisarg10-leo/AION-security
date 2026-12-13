@@ -1,0 +1,15 @@
+{
+  "asset": "synthetic:veritas:critical-payment-data",
+  "change": "synthetic:prevent:remove-checkout-primary",
+  "claim": "d001:claim:ea5b48f1970de5fe9005c106532fc49196d7ca79bbcffcee383659453cd5fb92",
+  "decision": "synthetic:veritas:decision-checkout",
+  "event": "evt:0f2817f67c0ddfabbcf79a9d81911cce0244e28bed55df754fcda372e6b91bda",
+  "previousScope": "668f35a9182848036c3a820bd00b02d71eca8b99f759642a89d089f115006a23",
+  "repository": "synthetic:d001:repo-transitive",
+  "scope": "01c84c67f6c54a4027005fe7c081abc3683ea31802c75169a4e481a83c856736",
+  "scopes": {
+    "prevent-5": "e145d6971946a8e88dada7d604308db48347f68557498dafb529e5c3b9a8a9d5",
+    "veritas-2": "668f35a9182848036c3a820bd00b02d71eca8b99f759642a89d089f115006a23",
+    "veritas-3": "01c84c67f6c54a4027005fe7c081abc3683ea31802c75169a4e481a83c856736"
+  }
+}

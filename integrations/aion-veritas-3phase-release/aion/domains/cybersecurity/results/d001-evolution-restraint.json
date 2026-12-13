@@ -1,0 +1,618 @@
+{
+  "assessments": [
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/mitigationOption",
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [],
+      "gap_id": "gap:06258e7da80d622eb60277eb43ad3183398f1c7a390529a513f7fcc2eb7c4b9c",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/vulnerabilityHasRemediation"
+        }
+      ],
+      "next_action": "reuse the existing representation",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "alias",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": "https://aion.example/cybersecurity/mitigationOption",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "alias",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "NO_GAP"
+    },
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/vulnerabiltyHasRemediation",
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "catalog marks this term as an incorrect mapping"
+      ],
+      "gap_id": "gap:fc04b26234cc14ca6101127177fb44305bc8e11acce82d88e39e3f497ed14d2d",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/vulnerabilityHasRemediation"
+        }
+      ],
+      "next_action": "apply the existing mapping",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "typo",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": "https://aion.example/cybersecurity/vulnerabiltyHasRemediation",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "typo",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "MAPPING_ERROR"
+    },
+    {
+      "affected_ids": [
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "source evidence is absent at the cutoff"
+      ],
+      "gap_id": "gap:b429d973d855a1a54cdfb867691cfc379f1f8f2782be05dd46967957521bc12d",
+      "mappings": [],
+      "next_action": "resolve evidence",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "missing-evidence",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": null,
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "missing-evidence",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "MISSING_INFORMATION"
+    },
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/repositoryContainsComponent",
+        "synthetic:d001:repo-direct",
+        "synthetic:d001:unknown-package"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "one or more participants are unresolved at the cutoff"
+      ],
+      "gap_id": "gap:c21157c72b09a5aecf54dde08f46a79acef4039a4f67e703d4d5a2b88c954791",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/repositoryContainsComponent"
+        }
+      ],
+      "next_action": "resolve entity IDs",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-inventory"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "unresolved-package",
+        "original_description": "D001 SYNTHETIC | inventory | PyPI and npm inventory for d001-demo. The direct repo declares direct-occurrence resolved to PyPI 1.2. The transitive repo declares parent-occurrence, which depends on middle-occurrence, which depends on child-occurrence resolved to PyPI 1.8. The unrelated repo has no dependency path.",
+        "original_term": "https://aion.example/cybersecurity/repositoryContainsComponent",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:unknown-package",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:repo-direct"
+        },
+        "semantic_key": "unresolved-package",
+        "source_fingerprint": {
+          "content_sha256": "3aa58d0f7c9dbdd5a2ce2bd2ac53097eeb669b58d494db3a375689057fd2e271",
+          "snapshot_id": "synthetic:d001:snapshot-inventory"
+        },
+        "source_id": "synthetic:d001:source-inventory",
+        "source_record_id": "synthetic:d001:record-inventory",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "MISSING_INFORMATION"
+    },
+    {
+      "affected_ids": [
+        "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+        "https://aion.example/cybersecurity/repositoryHasDependency",
+        "synthetic:d001:repo-direct"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "existing term or mapping has an incompatible signature"
+      ],
+      "gap_id": "gap:6f49fd2a279005f05a2086ee959fe7722ead06dc5f72641932c12e25748c942d",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/repositoryHasDependency"
+        }
+      ],
+      "next_action": "correct the assertion",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-inventory"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "malformed-role",
+        "original_description": "D001 SYNTHETIC | inventory | PyPI and npm inventory for d001-demo. The direct repo declares direct-occurrence resolved to PyPI 1.2. The transitive repo declares parent-occurrence, which depends on middle-occurrence, which depends on child-occurrence resolved to PyPI 1.8. The unrelated repo has no dependency path.",
+        "original_term": "https://aion.example/cybersecurity/repositoryHasDependency",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:repo-direct"
+        },
+        "semantic_key": "malformed-role",
+        "source_fingerprint": {
+          "content_sha256": "3aa58d0f7c9dbdd5a2ce2bd2ac53097eeb669b58d494db3a375689057fd2e271",
+          "snapshot_id": "synthetic:d001:snapshot-inventory"
+        },
+        "source_id": "synthetic:d001:source-inventory",
+        "source_record_id": "synthetic:d001:record-inventory",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "MAPPING_ERROR"
+    },
+    {
+      "affected_ids": [
+        "synthetic:d001:revision-a1"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "multiple explicit representations are compatible"
+      ],
+      "gap_id": "gap:9a63db8aa8c0dd91a2058928ac55123c2050825702453b9c4a4fd6552c13e430",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/advisoryRevisionStatus"
+        },
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/identifier"
+        }
+      ],
+      "next_action": "review mappings",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "ambiguous",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": null,
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#string",
+            "kind": "literal",
+            "value": "active"
+          },
+          "subject_id": "synthetic:d001:revision-a1"
+        },
+        "semantic_key": "ambiguous",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "AMBIGUOUS"
+    },
+    {
+      "affected_ids": [
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "only source reports enter adaptation"
+      ],
+      "gap_id": "gap:c08ee5a895bc850da9078659b45082ee7307929395f34683135ffc47da89bd12",
+      "mappings": [],
+      "next_action": "review epistemic status",
+      "observation": {
+        "epistemic_status": "derived",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "derived-source",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": null,
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "derived-source",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "UNSUPPORTED_ASSERTION"
+    },
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/vulnerabilityHasRemediation",
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [
+        "existing-remediation"
+      ],
+      "failed_requirements": [],
+      "gap_id": "gap:ac149ff03e2ca652251578f8b0794c658c5ea0b6e1b8490b6f4fbab386d4f3fd",
+      "mappings": [
+        {
+          "kind": "binary",
+          "predicate_id": "https://aion.example/cybersecurity/vulnerabilityHasRemediation"
+        }
+      ],
+      "next_action": "reuse the existing representation",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "existing",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": "https://aion.example/cybersecurity/vulnerabilityHasRemediation",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "existing",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "NO_GAP"
+    },
+    {
+      "affected_ids": [
+        "https://aion.example/cybersecurity/unreviewedLabel",
+        "synthetic:d001:remediation",
+        "synthetic:d001:vulnerability"
+      ],
+      "alternatives": [
+        "unknown terminology",
+        "undeclared equivalence"
+      ],
+      "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "base_version": "https://aion.example/cybersecurity/v1",
+      "competency_questions": [],
+      "failed_requirements": [
+        "structured requirement lacks an adequate declared mapping"
+      ],
+      "gap_id": "gap:67cdb3691b975a476e4625c6b95e9532f254e9fd145d6eb314b57b6a2ea433f6",
+      "mappings": [],
+      "next_action": "review representation intent",
+      "observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:d001:evidence-a1"
+        ],
+        "extraction_method": "synthetic-structured-observation",
+        "observation_id": "unreviewed-label",
+        "original_description": "D001 SYNTHETIC | a1 | Source A reports synthetic PyPI [1.0, 2.0), designates primary weakness A and lists the synthetic update as an available remediation.",
+        "original_term": "https://aion.example/cybersecurity/unreviewedLabel",
+        "recorded_at": "2026-02-10T00:00:00Z",
+        "requirement": {
+          "kind": "binary",
+          "object": {
+            "entity_id": "synthetic:d001:remediation",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:d001:vulnerability"
+        },
+        "semantic_key": "unreviewed-label",
+        "source_fingerprint": {
+          "content_sha256": "61c699c871eb91aec3c2b583320885a8af5058da77f53e9f4fe96602aff628e6",
+          "snapshot_id": "synthetic:d001:snapshot-a1"
+        },
+        "source_id": "synthetic:d001:source-advisory-a",
+        "source_record_id": "synthetic:d001:record-advisory-a",
+        "source_times": {
+          "modified_at": "2026-01-03T00:00:00Z",
+          "published_at": "2026-01-02T00:00:00Z",
+          "retrieved_at": "2026-01-04T00:00:00Z"
+        },
+        "valid_time": {
+          "end": null,
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      },
+      "schema_version": "5.0",
+      "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+      "state": "SUSPECTED_SCHEMA_GAP"
+    }
+  ],
+  "base_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+  "base_version": "https://aion.example/cybersecurity/v1",
+  "incomplete": false,
+  "isolated": true,
+  "original_rule_pin": {
+    "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+    "rule_set_id": "cybersecurity:d001",
+    "version": "1"
+  },
+  "query": {
+    "known_at": null,
+    "ontology_version": "https://aion.example/cybersecurity/v1",
+    "schema_version": "3.0",
+    "through_sequence": 1,
+    "unknown_mode": "exclude",
+    "valid_at": "2026-01-15T00:00:00Z"
+  },
+  "ranked": [
+    {
+      "added_classes": 0,
+      "added_definitions": [],
+      "added_properties": 0,
+      "candidate_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+      "candidate_id": "NO_CHANGE",
+      "candidate_rule_pin": {
+        "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+        "rule_set_id": "cybersecurity:d001",
+        "version": "1"
+      },
+      "candidate_version": "https://aion.example/cybersecurity/v1",
+      "competency_ids": [
+        "existing-remediation"
+      ],
+      "gates_failed": [],
+      "lost_conclusions": 0,
+      "observation_ids": [
+        "alias",
+        "existing"
+      ],
+      "preserved_assertions": 110,
+      "preserved_conclusions": 6,
+      "preserved_negative_assertions": 1,
+      "preserved_unsupported_conclusions": 1,
+      "proof_graph_preserved": true,
+      "proposal": {
+        "mappings": [],
+        "operations": []
+      },
+      "provenance_preserved": 0,
+      "reinterpretations": [],
+      "supplemental_new_conclusions": 0,
+      "supplemental_pin": null,
+      "supplemental_rule_ids": [],
+      "supplemental_status": "NOT_REQUESTED",
+      "unexpected_conclusions": 0
+    }
+  ],
+  "recommendation": "NO_CHANGE",
+  "redundant_candidates": 0,
+  "schema_version": "5.0",
+  "snapshot_fingerprint": "c1c54764e45563829a722a0fdbea9343674dabd83aea722d652caddfd7c7f12d",
+  "through_sequence": 1,
+  "unresolved_observations": [
+    "ambiguous",
+    "derived-source",
+    "malformed-role",
+    "missing-evidence",
+    "typo",
+    "unresolved-package",
+    "unreviewed-label"
+  ]
+}

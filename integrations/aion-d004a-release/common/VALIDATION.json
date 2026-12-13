@@ -1,0 +1,162 @@
+{
+  "baseline_checks": {
+    "mypy": "Success: no issues found in 77 source files",
+    "pip": "No broken requirements found.",
+    "ruff": "All checks passed!",
+    "ruff-format": "164 files already formatted",
+    "schemas": "Verified 9 v1 schemas\nVerified 4 v2 schemas\nVerified 5 v3 schemas\nVerified 3 v4 schemas\nVerified 4 v5 schemas"
+  },
+  "baseline_fixture_hashes": {
+    "domains/cybersecurity/competency/questions.json": "1336e0d5d4863e5916370f451f794ebbf7df28f2c254199f5216bb6abcc8e9d6",
+    "domains/cybersecurity/cortex-manifest.json": "2df4957dac38a75c47ab13dcbdbad25729ae1d4341f65254df46d2f1b4d6fc80",
+    "domains/cybersecurity/evolution/qualified-a.json": "4f32d1d2cada6f60f6e67b7e77634b78f5f4dc597ed3c741e364fc6c46bb5aae",
+    "domains/cybersecurity/evolution/qualified-b.json": "c72f303064b934231b5dd809b58e72bf65de6e76cfc5cf79c136689f9b719c51",
+    "domains/cybersecurity/evolution/restraint.json": "c8bdaa4718e536881c8cff80aecf5ba07343eed083f6e492cfd31944bf7b6ce1",
+    "domains/cybersecurity/examples/CurrentQuery.json": "508a90d35304a374c2aa0878d5e9ceb60ce64b0ad6f70a107d843d4cc0241d19",
+    "domains/cybersecurity/examples/EventLog.json": "1cd57c1cb3d306a2dcd589884ed48502b759c65eb837c9ef58ba60b5788032f7",
+    "domains/cybersecurity/examples/HistoricalQuery.json": "08600c9d0f79db5b31ee1b6ab4f7437921b183bfd76d2b158083616d2970113d",
+    "domains/cybersecurity/examples/transaction-correction.json": "f719ec4c3834dbd9e7dbd7cab4d7413f9fed1652351a687e11e679e9dcc0fa26",
+    "domains/cybersecurity/examples/transaction-initial.json": "fc068572936b981609f8d07fb57bf33eb43caefc8be0f4909c96a81c63f4cde0",
+    "domains/cybersecurity/examples/transaction-withdraw-a.json": "3e030939133fe34d77c1af683d25bc6afa49541ba74e715586fc030cde975ed9",
+    "domains/cybersecurity/examples/transaction-withdraw-b.json": "0f732aa5000a08c63a8a9ef731e56540e385643d5f344abe6c31220c641a0e4a",
+    "domains/cybersecurity/records.json": "4e5485c767ac600d47b1a0e9778314d22e6db062616e62920c8932aee412520f",
+    "domains/cybersecurity/results/d001-conformance.json": "137fb87809d87234ac7b42c7f9b87b7acc72a772075d0edb933c0a2f826b2b06",
+    "domains/cybersecurity/results/d001-corrected-reasoning.json": "d0da1319339b87425622b506ac0f401510dba90fd95f90e2e5edb4659855b54b",
+    "domains/cybersecurity/results/d001-evolution-qualified-a.json": "e6dd1f9a94c2672ed0ac32b17b86a573ca33f58892239539d5cfbf5cc6c75b79",
+    "domains/cybersecurity/results/d001-evolution-qualified-b.json": "dd29f0d132c6f26e33974a691c42a320d67ad27897adbe4aa90ef1ed3d2f9d20",
+    "domains/cybersecurity/results/d001-evolution-restraint.json": "d8b62541cc28faa2761d78c23bed301d5fb6193b0262f61d1394da9a737a056d",
+    "domains/cybersecurity/results/d001-example-proof.json": "af968f942604133fcbb467b8e7af571d5dc699ca8fda3fb8a13d21420fa0b5ca",
+    "domains/cybersecurity/results/d001-experiments.json": "34006ef87de1e85d1df87d9eeeb22c18b0d413c4c7e837a2eba20ad22f1bbe43",
+    "domains/cybersecurity/results/d001-initial-reasoning.json": "0c207fa3726eaabd69c5747209fb3e7099d3e16693172081caf2d064b115c100",
+    "domains/cybersecurity/results/d001-retained-reasoning.json": "73543f8f015dc40b83a57025454452a390be88faae5a043bc3179d005b73f2f1",
+    "domains/cybersecurity/results/d001-withdrawn-reasoning.json": "b99e7bc0cd941e853f76b9fba89940f79610abdd25cb68b37b2e46dfca56e6c5",
+    "domains/cybersecurity/rules/d001.json": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+    "domains/cybersecurity/veritas/comparison.json": "28e7247af5a94cdea8cef14459bdac43c934e2ad116581b0bd01fb3bf1a13038",
+    "domains/cybersecurity/veritas/cortex-manifest.json": "3328d585599bdecbdd36faa86f84b511c2d07909363db25e24f9bf25cde73590",
+    "domains/cybersecurity/veritas/demo-results.json": "62c600be65172a764342f2f760c9faf27b0a774ba148455ce457ac8c66856020",
+    "domains/cybersecurity/veritas/development-expectations.json": "bebf7e0d0aed1685e1073c022ff095688f37309970ffda099df6dd96d1a2d6bb",
+    "domains/cybersecurity/veritas/events/01-initial.json": "1f748452ea017ae56e454cc588b9f89a4316800794ddc6f96952ff4f4b9e7b89",
+    "domains/cybersecurity/veritas/events/02-institution.json": "4982a5f9164771d00bba6566db0c8257f8614f99e6292651160579fa3bf8b3f4",
+    "domains/cybersecurity/veritas/events/03-control-change.json": "d8673a953a30de022cd9f365fc8a1008499cb5c4fc00fe7d10db73afdda73c24",
+    "domains/cybersecurity/veritas/events/04-asset-change.json": "72a933118577c682bff2bb09975dc634764c7356cccabeb22ee8d94f9317a5f4",
+    "domains/cybersecurity/veritas/events/05-unrelated.json": "b7d20cbccf0fb1b12090ba50d4777959d692925c50e9de60669c1941ee182d8f",
+    "domains/cybersecurity/veritas/events/06-independent.json": "753e80d5c5f1cd4c5b6863671cff7a05225435cd9a88e4ccfa1c74d49b958610",
+    "domains/cybersecurity/veritas/events/07-unsupported-control.json": "857068721961a78c6cc9bceff730850dd256849683b75c4a6c7a84551795f1d9",
+    "domains/cybersecurity/veritas/events/08-apparent-conflict.json": "83be484a90f03598cc93b99e0e22ece182f9acbaddd33904cc2eeef0a0e23742",
+    "domains/cybersecurity/veritas/events/09-conflict.json": "778225c916842d3a9ffc3120f96ff00f1c51108a44b6f9e7c57f89a8aba41f3a",
+    "domains/cybersecurity/veritas/events/10-missing-control.json": "91a69221b182b25f9ea6cc5e11c5b9f9b6e09701f580aea2c4f169b9122aa516",
+    "domains/cybersecurity/veritas/integration/EventLog.json": "8a3d33fce52647ca49e6684a5f2f08f7c4210cfb7341c13d67054f9be24dd0e6",
+    "domains/cybersecurity/veritas/integration/Operations.schema.json": "afca9b2291dc0f2a67015b2a7b8819557fa68f9ac859c6b20e69a3c756c83fdf",
+    "domains/cybersecurity/veritas/integration/Request.schema.json": "529a92bdbbaeb2eea704ad482f042d8cbdb2a63f76b700741a83ebdb6de008a7",
+    "domains/cybersecurity/veritas/integration/Response.schema.json": "ecfc0058778a7c2227026998a23576abe0e70c90a92b4a6f5c41c8409d6588ae",
+    "domains/cybersecurity/veritas/integration/assess-exposure.request.json": "42af5b6644102b502a2357bb43f85b92e4a8f94dfe73a577bc0d335c571543a1",
+    "domains/cybersecurity/veritas/integration/assess-exposure.response.json": "18da2ba9bdbc14e7a469ee824546f2350e7ca42ab1671f13a96f706355ee09b4",
+    "domains/cybersecurity/veritas/integration/assess-risk-decision.request.json": "be2d5734d3005056588ba4ea019929a2b33025a08385030de6622c97651e984a",
+    "domains/cybersecurity/veritas/integration/assess-risk-decision.response.json": "c0351bb3e0f56b60d221e56461a410632e4c26898a44eba8c91a771a5325d89b",
+    "domains/cybersecurity/veritas/integration/evaluate-defensive-options.request.json": "7b94064b58376238649d52338393283e0e48c8bff7306ea19b678755f4729c61",
+    "domains/cybersecurity/veritas/integration/evaluate-defensive-options.response.json": "a797ec467173674ae48bb39291e8491faaa6fc7d8b01303aaf75781e1ae0c194",
+    "domains/cybersecurity/veritas/integration/explain-decision-change.request.json": "b0d4861027681d60997efde109d4465b1a94f1eebc98003dd631f3b759ca3855",
+    "domains/cybersecurity/veritas/integration/explain-decision-change.response.json": "00141c1dbbe8fab17a6f8d4b24671d019879a71592cda1ae6011f584248d17f5",
+    "domains/cybersecurity/veritas/integration/list-affected-decisions.request.json": "f9f50ac06d6e57ef8c4c810b7b2bed00622785c4c8ad08c3ad0760d6c5efbb67",
+    "domains/cybersecurity/veritas/integration/list-affected-decisions.response.json": "00141c1dbbe8fab17a6f8d4b24671d019879a71592cda1ae6011f584248d17f5",
+    "domains/cybersecurity/veritas/integration/reconstruct-historical-assessment.request.json": "d6f30ce00308a23c0aab43140fbfcb6e8569cb1c41699557d91f57bccf0f21bf",
+    "domains/cybersecurity/veritas/integration/reconstruct-historical-assessment.response.json": "1fcadd0cfe1dc584a3b815a5e39977b47714e57605c0deed969e8970e25cf9af",
+    "domains/cybersecurity/veritas/prevent/Catalog.schema.json": "eab94a066356720beed95f3bd1ba5e61a0af4be5c3b3300bd77dbea0edc7d962",
+    "domains/cybersecurity/veritas/prevent/EventLog.json": "fa7d50f10df100ad09821c1c380c2bb37f24aec621706329cdc31578e4283ef2",
+    "domains/cybersecurity/veritas/prevent/GateRequest.schema.json": "4d25f5e8d274bd24b4fec30a28eb3d3a2ba0dc4a1661746a1d781724009013d5",
+    "domains/cybersecurity/veritas/prevent/GateResult.schema.json": "735113e7d08c2d286989c03c1bf62f23a5bd5ab2536935f956c5358a1dfc64cd",
+    "domains/cybersecurity/veritas/prevent/Guardrail.schema.json": "90a223a4419109742bb5d26d0aae8146258ef8c8cb90b2943dc2563cc163787a",
+    "domains/cybersecurity/veritas/prevent/catalog.json": "024cc39a50bae32d23eff3021ba282b026829d7c5526e6f9e743b776b66a6cc3",
+    "domains/cybersecurity/veritas/prevent/expected.json": "a3740c685ce7ea0f14c12fc3b8a71f788da327576e6eaec0e149beb5e2855310",
+    "domains/cybersecurity/veritas/prevent/gate-after.request.json": "1ad0ad75d779851d48f6341f1e95f0f7c66bf5ac6b0053dc668a5f4afa174250",
+    "domains/cybersecurity/veritas/prevent/gate-after.response.json": "11a43eccbd76686a8fa7ed0436032bf881c74804a5ac3f6e5b700976c0a1fb0f",
+    "domains/cybersecurity/veritas/prevent/gate-before.request.json": "6bd36448604d25cc4f0e84f630c57a4eb4ce8d1985ccd043278b6ef5f6a64761",
+    "domains/cybersecurity/veritas/prevent/gate-before.response.json": "69aa8fabbb3d8de535c1828e214fd9b35c34c1b1bdfa5f36acbd6a9752fb7865",
+    "domains/cybersecurity/veritas/prevent/results.json": "b9018b220bf27a6a6724b624dac276ecc1756b2d28cdb63ed02ec10592f91bc5",
+    "domains/cybersecurity/veritas/prevent/timings.json": "05e2599f00182be400cace04a7dd57361497ef9399f150eac40f748b69b333e1",
+    "domains/cybersecurity/veritas/records.json": "608002428b9033cd9f6d9e11f433cc0b0471ab05cb9c25a264759657a882a7ad",
+    "domains/cybersecurity/veritas/rules.json": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2"
+  },
+  "branches_audited": [
+    "main",
+    "domain/cybersecurity-d001",
+    "domain/cybersecurity-veritas"
+  ],
+  "conformance": {
+    "cybersecurity": {
+      "diagnostics": 0,
+      "outcome": "VALIDATED"
+    },
+    "veritas": {
+      "diagnostics": 0,
+      "outcome": "VALIDATED"
+    }
+  },
+  "demo_checks": {
+    "D001": {
+      "passed": 16,
+      "total": 16
+    },
+    "PREVENT": 7,
+    "PREVENT_expected_outcomes": [
+      24,
+      24
+    ],
+    "PREVENT_policy_breaking_identified": [
+      9,
+      9
+    ],
+    "VERITAS_and_COUNTERFACTUAL": 16,
+    "mock_gate_exit_codes": {
+      "block": 3,
+      "pass": 0
+    }
+  },
+  "discrepancies": [],
+  "environment": {
+    "network": "disabled during verification",
+    "python": "3.12.3"
+  },
+  "final_handoff_verification": {
+    "fixtures": "Verified 441 JSON instances.",
+    "graph_projection": "Reference CSV export regenerated byte-identically.",
+    "mypy": "Success: no issues found in 81 source files",
+    "pip": "No broken requirements found.",
+    "pytest_result": "414 passed in 30.51s",
+    "ruff": "All checks passed!",
+    "ruff-format": "180 files already formatted",
+    "schemas": "Verified 9 v1 schemas\nVerified 4 v2 schemas\nVerified 5 v3 schemas\nVerified 3 v4 schemas\nVerified 4 v5 schemas"
+  },
+  "homeostasis": {
+    "finding": "Available local refs have only PLASTICITY and applied domain releases. Sequential activation is deferred in the PLASTICITY report. No remote is configured to inspect other copies.",
+    "status": "PENDING"
+  },
+  "implementation_notes": [
+    "PREVENT guardrails, catalog entries and gate replies are application contracts. The published RDF ontology covers the VERITAS domain.",
+    "Person 5 standalone archive passed checksum and offline CLI smoke checks. The executable and persisted example JSON matched after parsing."
+  ],
+  "limitations": [
+    "Reproduction covers the pinned local branches and synthetic development datasets.",
+    "Timed comparisons in the source package are baseline records. D004-A scaling is separately measured.",
+    "Optional LLM provider, production feeds and independent holdouts were not part of baseline verification."
+  ],
+  "projection": {
+    "edges": 2191,
+    "nodes": 806,
+    "scenario": "prevent",
+    "scope": "e145d6971946a8e88dada7d604308db48347f68557498dafb529e5c3b9a8a9d5"
+  },
+  "projection_execution_status": "VERIFIED_LOCAL_EXPORT; NEO4J_LOAD_AND_PROFILE_PROVISIONAL",
+  "pytest_baseline": "410 passed in 25.04s",
+  "scaling": {
+    "first_incomplete_population": 59,
+    "largest_completed_population": 58,
+    "matched_configurations": 6,
+    "matched_measured_pairs": 30,
+    "results_sha256": "ef13f7015485251ee5b001948a604ad913750636608532cf111ab495b44edd39",
+    "status": "VERIFIED"
+  },
+  "schema_fixture_check": "Verified 441 JSON instances.",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "status": "VERIFIED"
+}

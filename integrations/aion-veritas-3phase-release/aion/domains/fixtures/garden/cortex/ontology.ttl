@@ -1,0 +1,21 @@
+# Synthetic GENESIS fixture. These declarations describe invented garden records.
+@prefix ex: <https://example.test/aion/garden/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:ontology a owl:Ontology ; owl:versionIRI ex:cortex-v1 .
+ex:Plot a owl:Class .
+ex:SeedLot a owl:Class .
+ex:sownIn a owl:ObjectProperty ; rdfs:domain ex:SeedLot ; rdfs:range ex:Plot .
+ex:labelledOrganic a owl:DatatypeProperty ; rdfs:domain ex:SeedLot ; rdfs:range xsd:boolean .
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+ex:TrialSeedLot a owl:Class ; rdfs:subClassOf ex:SeedLot .
+ex:SeedLot owl:disjointWith ex:Plot .
+ex:PresenceShape a sh:NodeShape ;
+    sh:targetClass ex:SeedLot ;
+    sh:property [ sh:path ex:sownIn ; sh:minCount 1 ; sh:maxCount 2 ] ;
+    sh:property [ sh:path ex:labelledOrganic ; sh:minCount 1 ; sh:maxCount 1 ] .
+ex:alternateLocation a owl:ObjectProperty ; rdfs:domain ex:SeedLot ; rdfs:range ex:Plot .

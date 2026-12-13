@@ -1,0 +1,402 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "estimated_cost_units": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Cost Units",
+          "type": "integer"
+        },
+        "estimated_downtime_minutes": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Estimated Downtime Minutes",
+          "type": "integer"
+        },
+        "option_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Option Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "option_id",
+        "estimated_cost_units",
+        "estimated_downtime_minutes"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "AssessmentRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "op": {
+          "const": "assess_exposure",
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "assessment_id"
+      ],
+      "title": "AssessmentRequest",
+      "type": "object"
+    },
+    "ChangesRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "before_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Before Sequence",
+          "type": "integer"
+        },
+        "decision_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Decision Id"
+        },
+        "op": {
+          "enum": [
+            "list_affected_decisions",
+            "explain_decision_change"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "before_sequence"
+      ],
+      "title": "ChangesRequest",
+      "type": "object"
+    },
+    "DecisionRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "decision_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Decision Id",
+          "type": "string"
+        },
+        "op": {
+          "enum": [
+            "assess_risk_decision",
+            "reconstruct_historical_assessment"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "decision_id"
+      ],
+      "title": "DecisionRequest",
+      "type": "object"
+    },
+    "Options": {
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "items": {
+            "$ref": "#/$defs/Action"
+          },
+          "maxItems": 8,
+          "minItems": 1,
+          "title": "Actions",
+          "type": "array"
+        },
+        "compatible_pairs": {
+          "default": [],
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+                "type": "string"
+              },
+              {
+                "maxLength": 200,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+                "type": "string"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 28,
+          "title": "Compatible Pairs",
+          "type": "array"
+        },
+        "downtime_model": {
+          "enum": [
+            "serial",
+            "parallel"
+          ],
+          "title": "Downtime Model",
+          "type": "string"
+        },
+        "max_cost_units": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Max Cost Units",
+          "type": "integer"
+        },
+        "max_downtime_minutes": {
+          "maximum": 10000000000,
+          "minimum": 0,
+          "title": "Max Downtime Minutes",
+          "type": "integer"
+        },
+        "required_assessment_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Required Assessment Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "actions",
+        "required_assessment_ids",
+        "max_downtime_minutes",
+        "max_cost_units",
+        "downtime_model"
+      ],
+      "title": "Options",
+      "type": "object"
+    },
+    "OptionsRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "evaluate_defensive_options",
+          "title": "Op",
+          "type": "string"
+        },
+        "request": {
+          "$ref": "#/$defs/Options"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        }
+      },
+      "required": [
+        "op",
+        "scope",
+        "request"
+      ],
+      "title": "OptionsRequest",
+      "type": "object"
+    },
+    "Request": {
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "discriminator": {
+            "mapping": {
+              "assess_exposure": "#/$defs/AssessmentRequest",
+              "assess_risk_decision": "#/$defs/DecisionRequest",
+              "evaluate_defensive_options": "#/$defs/OptionsRequest",
+              "explain_decision_change": "#/$defs/ChangesRequest",
+              "list_affected_decisions": "#/$defs/ChangesRequest",
+              "reconstruct_historical_assessment": "#/$defs/DecisionRequest"
+            },
+            "propertyName": "op"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/AssessmentRequest"
+            },
+            {
+              "$ref": "#/$defs/DecisionRequest"
+            },
+            {
+              "$ref": "#/$defs/ChangesRequest"
+            },
+            {
+              "$ref": "#/$defs/OptionsRequest"
+            }
+          ],
+          "title": "Query"
+        },
+        "schema_version": {
+          "const": "veritas.1",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "query"
+      ],
+      "title": "Request",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "through_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Through Sequence",
+          "type": "integer"
+        },
+        "valid_at": {
+          "format": "date-time",
+          "title": "Valid At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_at",
+        "through_sequence"
+      ],
+      "title": "Scope",
+      "type": "object"
+    },
+    "State": {
+      "additionalProperties": false,
+      "properties": {
+        "scenario": {
+          "default": "prevent",
+          "enum": [
+            "veritas",
+            "prevent"
+          ],
+          "title": "Scenario",
+          "type": "string"
+        },
+        "sequence": {
+          "default": 2,
+          "maximum": 4096,
+          "minimum": 2,
+          "title": "Sequence",
+          "type": "integer"
+        }
+      },
+      "title": "State",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "accepted_request_id": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Accepted Request Id"
+    },
+    "analytical": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Request"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "change_id": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Change Id"
+    },
+    "op": {
+      "enum": [
+        "load",
+        "reset",
+        "graph",
+        "decisions",
+        "guardrails",
+        "evaluate_change",
+        "replay_event",
+        "historical_decision",
+        "mitigation",
+        "analytical"
+      ],
+      "title": "Op",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "dashboard.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "state": {
+      "$ref": "#/$defs/State"
+    }
+  },
+  "required": [
+    "schema_version",
+    "op"
+  ],
+  "title": "DashboardRequest",
+  "type": "object"
+}

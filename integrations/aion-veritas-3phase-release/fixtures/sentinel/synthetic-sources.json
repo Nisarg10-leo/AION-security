@@ -1,0 +1,86 @@
+[
+  {
+    "evidence": {
+      "content": "D001 SYNTHETIC | veritas-sentinel-current | Synthetic payment institution. Assurance bulletin \u2014 A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+      "kind": "observed",
+      "metadata": {
+        "synthetic": true
+      },
+      "record": {
+        "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+        "excerpt": "D001 SYNTHETIC | veritas-sentinel-current | Synthetic payment institution. Assurance bulletin \u2014 A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+        "locator": "synthetic:d001:fixture/veritas-sentinel-current",
+        "schema_version": "1.0",
+        "source_fingerprint": {
+          "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+          "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+        },
+        "source_id": "synthetic:d001:source-veritas-sentinel-current",
+        "source_record_id": "synthetic:d001:record-veritas-sentinel-current"
+      }
+    },
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "previous_id": null,
+    "source_times": {
+      "modified_at": "2026-02-14T12:00:00Z",
+      "published_at": "2026-02-14T12:00:00Z",
+      "retrieved_at": "2026-02-14T13:00:00Z"
+    }
+  },
+  {
+    "evidence": {
+      "content": "D001 SYNTHETIC | veritas-sentinel-old | Synthetic payment institution. Assurance bulletin \u2014 A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+      "kind": "observed",
+      "metadata": {
+        "synthetic": true
+      },
+      "record": {
+        "evidence_id": "synthetic:d001:evidence-veritas-sentinel-old",
+        "excerpt": "D001 SYNTHETIC | veritas-sentinel-old | Synthetic payment institution. Assurance bulletin \u2014 A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+        "locator": "synthetic:d001:fixture/veritas-sentinel-old",
+        "schema_version": "1.0",
+        "source_fingerprint": {
+          "content_sha256": "7ea5e71420c61a59006d17b59d9084ae9e2baf76b58239f9b9169063664c7b20",
+          "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-old"
+        },
+        "source_id": "synthetic:d001:source-veritas-sentinel-old",
+        "source_record_id": "synthetic:d001:record-veritas-sentinel-old"
+      }
+    },
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "previous_id": null,
+    "source_times": {
+      "modified_at": "2026-01-21T12:00:00Z",
+      "published_at": "2026-01-21T12:00:00Z",
+      "retrieved_at": "2026-01-21T13:00:00Z"
+    }
+  },
+  {
+    "evidence": {
+      "content": "D001 SYNTHETIC | veritas-sentinel-planned | Synthetic payment institution. Assurance bulletin \u2014 A review of the synthetic checkout configuration is scheduled for next week.",
+      "kind": "observed",
+      "metadata": {
+        "synthetic": true
+      },
+      "record": {
+        "evidence_id": "synthetic:d001:evidence-veritas-sentinel-planned",
+        "excerpt": "D001 SYNTHETIC | veritas-sentinel-planned | Synthetic payment institution. Assurance bulletin \u2014 A review of the synthetic checkout configuration is scheduled for next week.",
+        "locator": "synthetic:d001:fixture/veritas-sentinel-planned",
+        "schema_version": "1.0",
+        "source_fingerprint": {
+          "content_sha256": "685eeb78fa6ffba7af7af59447d02590de6e6e1d0235f8e7c4737ac25649b88d",
+          "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-planned"
+        },
+        "source_id": "synthetic:d001:source-veritas-sentinel-planned",
+        "source_record_id": "synthetic:d001:record-veritas-sentinel-planned"
+      }
+    },
+    "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+    "previous_id": null,
+    "source_times": {
+      "modified_at": "2026-02-14T12:00:00Z",
+      "published_at": "2026-02-14T12:00:00Z",
+      "retrieved_at": "2026-02-14T13:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "d001": {
+    "cardinalities": 29,
+    "namespace": "https://aion.example/cybersecurity/",
+    "ontology_fingerprint": "7bcea125fd4876c4c41451571fc782dd98b685810a18cb89295233e3da83e0db",
+    "ontology_ttl_sha256": "03012481e3be635f3b12f712357a336e06c6b4750f08bc42e27ee99361d3e8e2",
+    "ontology_version": "https://aion.example/cybersecurity/v1",
+    "rule_pin": {
+      "fingerprint": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc",
+      "rule_set_id": "cybersecurity:d001",
+      "version": "1"
+    }
+  },
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "veritas": {
+    "cardinalities": 71,
+    "namespace": "https://aion.example/cybersecurity/",
+    "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+    "ontology_ttl_sha256": "17f9051d81162d95fb921019f3932483b05062c56d815b3cca6dceb8672380e8",
+    "ontology_version": "https://aion.example/cybersecurity/veritas-v1",
+    "rule_pin": {
+      "fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2",
+      "rule_set_id": "cybersecurity:veritas",
+      "version": "1"
+    }
+  }
+}

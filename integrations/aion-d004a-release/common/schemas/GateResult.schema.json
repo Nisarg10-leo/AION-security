@@ -1,0 +1,332 @@
+{
+  "$defs": {
+    "Context": {
+      "additionalProperties": false,
+      "properties": {
+        "ontology_fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Ontology Fingerprint",
+          "type": "string"
+        },
+        "ontology_version": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Ontology Version",
+          "type": "string"
+        },
+        "policy": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Policy",
+          "type": "string"
+        },
+        "rule_pin": {
+          "$ref": "#/$defs/RulePin"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "snapshot_fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Snapshot Fingerprint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scope",
+        "policy",
+        "ontology_version",
+        "ontology_fingerprint",
+        "rule_pin",
+        "snapshot_fingerprint"
+      ],
+      "title": "Context",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed At"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_revision": {
+          "minLength": 1,
+          "title": "Source Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_revision",
+        "observed_at"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "InvariantResult": {
+      "additionalProperties": false,
+      "properties": {
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Asset Id",
+          "type": "string"
+        },
+        "decision_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Decision Id",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "evidence_fresh_until": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evidence Fresh Until"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "freshness_checked_at": {
+          "format": "date-time",
+          "title": "Freshness Checked At",
+          "type": "string"
+        },
+        "invariant_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Invariant Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "PRESERVED",
+            "VIOLATED",
+            "UNRESOLVED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "supporting_controls": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Supporting Controls",
+          "type": "array"
+        }
+      },
+      "required": [
+        "decision_id",
+        "assessment_id",
+        "asset_id",
+        "invariant_id",
+        "status",
+        "explanation",
+        "freshness_checked_at",
+        "evidence_fresh_until",
+        "supporting_controls",
+        "evidence"
+      ],
+      "title": "InvariantResult",
+      "type": "object"
+    },
+    "RulePin": {
+      "additionalProperties": false,
+      "properties": {
+        "fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Fingerprint",
+          "type": "string"
+        },
+        "rule_set_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Rule Set Id",
+          "type": "string"
+        },
+        "version": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule_set_id",
+        "version",
+        "fingerprint"
+      ],
+      "title": "RulePin",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "through_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Through Sequence",
+          "type": "integer"
+        },
+        "valid_at": {
+          "format": "date-time",
+          "title": "Valid At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_at",
+        "through_sequence"
+      ],
+      "title": "Scope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "affected_decisions": {
+      "default": [],
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Affected Decisions",
+      "type": "array"
+    },
+    "catalog_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Catalog Fingerprint",
+      "type": "string"
+    },
+    "change_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Change Id",
+      "type": "string"
+    },
+    "context": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Context"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "invariants": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/InvariantResult"
+      },
+      "title": "Invariants",
+      "type": "array"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "prevent.1",
+      "default": "prevent.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASS_UNDER_MODELED_POLICY",
+        "BLOCK_UNDER_MODELED_POLICY",
+        "REVIEW_REQUIRED",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "change_id",
+    "status",
+    "context",
+    "catalog_fingerprint",
+    "limitations"
+  ],
+  "title": "GateResult",
+  "type": "object"
+}

@@ -1,0 +1,500 @@
+{
+  "baseline": "9cc5e91",
+  "competency_question_count": 21,
+  "fixture_sha256": {
+    "competency/questions.json": "1336e0d5d4863e5916370f451f794ebbf7df28f2c254199f5216bb6abcc8e9d6",
+    "cortex-manifest.json": "2df4957dac38a75c47ab13dcbdbad25729ae1d4341f65254df46d2f1b4d6fc80",
+    "evolution/qualified-a.json": "4f32d1d2cada6f60f6e67b7e77634b78f5f4dc597ed3c741e364fc6c46bb5aae",
+    "evolution/qualified-b.json": "c72f303064b934231b5dd809b58e72bf65de6e76cfc5cf79c136689f9b719c51",
+    "evolution/restraint.json": "c8bdaa4718e536881c8cff80aecf5ba07343eed083f6e492cfd31944bf7b6ce1",
+    "examples/CurrentQuery.json": "508a90d35304a374c2aa0878d5e9ceb60ce64b0ad6f70a107d843d4cc0241d19",
+    "examples/EventLog.json": "1cd57c1cb3d306a2dcd589884ed48502b759c65eb837c9ef58ba60b5788032f7",
+    "examples/HistoricalQuery.json": "08600c9d0f79db5b31ee1b6ab4f7437921b183bfd76d2b158083616d2970113d",
+    "examples/transaction-correction.json": "f719ec4c3834dbd9e7dbd7cab4d7413f9fed1652351a687e11e679e9dcc0fa26",
+    "examples/transaction-initial.json": "fc068572936b981609f8d07fb57bf33eb43caefc8be0f4909c96a81c63f4cde0",
+    "examples/transaction-withdraw-a.json": "3e030939133fe34d77c1af683d25bc6afa49541ba74e715586fc030cde975ed9",
+    "examples/transaction-withdraw-b.json": "0f732aa5000a08c63a8a9ef731e56540e385643d5f344abe6c31220c641a0e4a",
+    "ontology.ttl": "03012481e3be635f3b12f712357a336e06c6b4750f08bc42e27ee99361d3e8e2",
+    "records.json": "4e5485c767ac600d47b1a0e9778314d22e6db062616e62920c8932aee412520f",
+    "rules/d001.json": "a2b5074934b979bae71fc96ad584266f4bf516d1717baaeeafed35dab137d5cc"
+  },
+  "metrics": {
+    "distinct-development-questions-base": {
+      "denominator": 2,
+      "excluded": "existing repeated baseline question, controls and independent final benchmark",
+      "expected": "0/2",
+      "included": "distinct development observation per qualified intent",
+      "numerator": 0
+    },
+    "distinct-development-questions-candidate": {
+      "denominator": 2,
+      "excluded": "existing repeated baseline question, controls and independent final benchmark",
+      "expected": "2/2",
+      "included": "distinct development observation per qualified intent",
+      "numerator": 2
+    },
+    "existing-observations-retained": {
+      "denominator": 2,
+      "excluded": "new and invalid cases",
+      "expected": "2/2",
+      "included": "explicit synonym and named existing benign representations",
+      "numerator": 2
+    },
+    "false-expansion-controls": {
+      "denominator": 7,
+      "excluded": "legitimate gaps and adequate existing observations",
+      "expected": "0/7",
+      "included": "typo, missing source, unresolved participant, malformed role, ambiguous, derived, unreviewed",
+      "numerator": 0
+    },
+    "qualified-observations-base": {
+      "denominator": 2,
+      "excluded": "existing and all control cases",
+      "expected": "0/2",
+      "included": "two reviewed legitimate new representations",
+      "numerator": 0
+    },
+    "qualified-observations-candidate": {
+      "denominator": 2,
+      "excluded": "existing and all control cases",
+      "expected": "2/2",
+      "included": "two reviewed legitimate new representations",
+      "numerator": 2
+    }
+  },
+  "namespace": "https://aion.example/cybersecurity/",
+  "ontology": {
+    "cardinalities": 29,
+    "classes": 23,
+    "predicates": 42
+  },
+  "results": [
+    {
+      "expected": {
+        "cardinalities": 29,
+        "classes": 23,
+        "predicates": 42
+      },
+      "id": "D001-E01",
+      "label": "CORTEX ontology load and declaration counts",
+      "observed": {
+        "cardinalities": 29,
+        "classes": 23,
+        "predicates": 42
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "bad-digest": true,
+        "bad-role": true,
+        "forged-computation": "REJECTED",
+        "invalid-contract": true,
+        "missing-ecosystem": true,
+        "unobserved-technique-association": "REJECTED",
+        "valid": "VALIDATED"
+      },
+      "id": "D001-E02",
+      "label": "Domain, range, evidence and cardinality constraints",
+      "observed": {
+        "bad-digest": true,
+        "bad-role": true,
+        "forged-computation": "REJECTED",
+        "invalid-contract": true,
+        "missing-ecosystem": true,
+        "unobserved-technique-association": "REJECTED",
+        "valid": "VALIDATED"
+      },
+      "passed": true
+    },
+    {
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "id": "D001-E03",
+      "label": "Package and cross-authority identity",
+      "observed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "expected": {
+        "after-last": "NO_MATCH",
+        "before": "NO_MATCH",
+        "different-ecosystem": "NO_MATCH",
+        "explicit-union": "MATCH",
+        "fixed": "NO_MATCH",
+        "git": "UNSUPPORTED_RANGE",
+        "interval-gap": "NO_MATCH",
+        "introduced": "MATCH",
+        "invalid-range": "INVALID_RANGE",
+        "invalid-target": "UNKNOWN",
+        "last": "MATCH",
+        "limit-before-any": "MATCH",
+        "limit-exclusive": "NO_MATCH",
+        "missing": "UNKNOWN",
+        "pypi-name-normalized": "MATCH",
+        "second-interval": "MATCH",
+        "sentinel-prerelease": "MATCH"
+      },
+      "id": "D001-E04",
+      "label": "Applicability cases",
+      "observed": {
+        "after-last": "NO_MATCH",
+        "before": "NO_MATCH",
+        "different-ecosystem": "NO_MATCH",
+        "explicit-union": "MATCH",
+        "fixed": "NO_MATCH",
+        "git": "UNSUPPORTED_RANGE",
+        "interval-gap": "NO_MATCH",
+        "introduced": "MATCH",
+        "invalid-range": "INVALID_RANGE",
+        "invalid-target": "UNKNOWN",
+        "last": "MATCH",
+        "limit-before-any": "MATCH",
+        "limit-exclusive": "NO_MATCH",
+        "missing": "UNKNOWN",
+        "pypi-name-normalized": "MATCH",
+        "second-interval": "MATCH",
+        "sentinel-prerelease": "MATCH"
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "dependency-rules": [
+          "R02",
+          "R03-exposure",
+          "R03-seed",
+          "R03-step"
+        ],
+        "scope": [
+          "SUPPORTED",
+          "SUPPORTED",
+          "NO_DERIVATION"
+        ]
+      },
+      "id": "D001-E05",
+      "label": "Explicit direct, transitive and absent dependency paths",
+      "observed": {
+        "dependency-rules": [
+          "R02",
+          "R03-exposure",
+          "R03-seed",
+          "R03-step"
+        ],
+        "scope": [
+          "SUPPORTED",
+          "SUPPORTED",
+          "NO_DERIVATION"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "explanation": "SUPPORTED",
+        "range-sources": [
+          "synthetic:d001:source-advisory-a",
+          "synthetic:d001:source-advisory-b"
+        ],
+        "rule": true,
+        "source-conflict-records": 1
+      },
+      "id": "D001-E06",
+      "label": "Traceable computational premises and captured conflicting reports",
+      "observed": {
+        "explanation": "SUPPORTED",
+        "range-sources": [
+          "synthetic:d001:source-advisory-a",
+          "synthetic:d001:source-advisory-b"
+        ],
+        "rule": true,
+        "source-conflict-records": 1
+      },
+      "passed": true
+    },
+    {
+      "expected": [
+        "UNSUPPORTED",
+        "SUPPORTED",
+        true,
+        [
+          "synthetic:d001:source-advisory-a",
+          "synthetic:d001:source-advisory-b"
+        ]
+      ],
+      "id": "D001-E07",
+      "label": "Corrected current range and preserved historical cutoff",
+      "observed": [
+        "UNSUPPORTED",
+        "SUPPORTED",
+        true,
+        [
+          "synthetic:d001:source-advisory-a",
+          "synthetic:d001:source-advisory-b"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "SUPPORTED",
+        [
+          "synthetic:d001:source-advisory-b"
+        ]
+      ],
+      "id": "D001-E08",
+      "label": "Independent source preserves the conclusion",
+      "observed": [
+        "SUPPORTED",
+        [
+          "synthetic:d001:source-advisory-b"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "UNSUPPORTED",
+        [],
+        true,
+        true
+      ],
+      "id": "D001-E09",
+      "label": "Final withdrawal propagates and replays",
+      "observed": [
+        "UNSUPPORTED",
+        [],
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          "qualified-a",
+          "SUPPORTED_SCHEMA_GAP",
+          false
+        ],
+        [
+          "qualified-b",
+          "SUPPORTED_SCHEMA_GAP",
+          false
+        ]
+      ],
+      "id": "D001-E10",
+      "label": "Reviewed qualifier requirement excluded by baseline",
+      "observed": [
+        [
+          "qualified-a",
+          "SUPPORTED_SCHEMA_GAP",
+          false
+        ],
+        [
+          "qualified-b",
+          "SUPPORTED_SCHEMA_GAP",
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": {
+        "alias": "NO_GAP",
+        "ambiguous": "AMBIGUOUS",
+        "derived-source": "UNSUPPORTED_ASSERTION",
+        "existing": "NO_GAP",
+        "malformed-role": "MAPPING_ERROR",
+        "missing-evidence": "MISSING_INFORMATION",
+        "typo": "MAPPING_ERROR",
+        "unresolved-package": "MISSING_INFORMATION",
+        "unreviewed-label": "SUSPECTED_SCHEMA_GAP"
+      },
+      "id": "D001-E11",
+      "label": "False-gap control classification",
+      "observed": {
+        "alias": "NO_GAP",
+        "ambiguous": "AMBIGUOUS",
+        "derived-source": "UNSUPPORTED_ASSERTION",
+        "existing": "NO_GAP",
+        "malformed-role": "MAPPING_ERROR",
+        "missing-evidence": "MISSING_INFORMATION",
+        "typo": "MAPPING_ERROR",
+        "unresolved-package": "MISSING_INFORMATION",
+        "unreviewed-label": "SUSPECTED_SCHEMA_GAP"
+      },
+      "passed": true
+    },
+    {
+      "expected": {
+        "diagnostics": 0,
+        "outcome": "VALIDATED",
+        "statuses": [
+          "REVOKED",
+          "DEPRECATED",
+          "ACTIVE"
+        ]
+      },
+      "id": "D001-E12",
+      "label": "Published adapter checker and technique status projections",
+      "observed": {
+        "diagnostics": 0,
+        "outcome": "VALIDATED",
+        "statuses": [
+          "REVOKED",
+          "DEPRECATED",
+          "ACTIVE"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "expected": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "id": "D001-E13",
+      "label": "Algorithmic candidates preserve different qualification observations",
+      "observed": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "expected": [
+        "NO_CHANGE",
+        0,
+        [
+          "alias",
+          "existing"
+        ],
+        true
+      ],
+      "id": "D001-E14",
+      "label": "No candidate mutation for ordinary inputs",
+      "observed": [
+        "NO_CHANGE",
+        0,
+        [
+          "alias",
+          "existing"
+        ],
+        true
+      ],
+      "passed": true
+    },
+    {
+      "expected": {
+        "cortex-001": true,
+        "mnemosyne-002": true,
+        "plasticity-004": true,
+        "synapse-003": true
+      },
+      "id": "D001-E15",
+      "label": "Unchanged library and garden (and translated PLASTICITY) reports",
+      "observed": {
+        "cortex-001": false,
+        "mnemosyne-002": false,
+        "plasticity-004": false,
+        "synapse-003": false
+      },
+      "passed": false
+    },
+    {
+      "expected": [
+        [
+          true,
+          true,
+          6,
+          1,
+          1,
+          0,
+          0,
+          "NOT_REQUESTED"
+        ],
+        [
+          true,
+          true,
+          6,
+          1,
+          1,
+          0,
+          0,
+          "NOT_REQUESTED"
+        ]
+      ],
+      "id": "D001-E16",
+      "label": "Candidate isolation, existing proofs and absence of unsupported conclusions",
+      "observed": [
+        [
+          true,
+          true,
+          6,
+          1,
+          1,
+          0,
+          0,
+          "NOT_REQUESTED"
+        ],
+        [
+          true,
+          true,
+          6,
+          1,
+          1,
+          0,
+          0,
+          "NOT_REQUESTED"
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "scope": "D001 synthetic development fixtures",
+  "summary": {
+    "passed": 15,
+    "total": 16
+  },
+  "versions": {
+    "packaging": "26.4",
+    "pydantic": "2.14.4",
+    "python": "3.12.4",
+    "rdflib": "7.6.0"
+  }
+}

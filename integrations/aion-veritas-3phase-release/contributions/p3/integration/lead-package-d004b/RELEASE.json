@@ -1,0 +1,7 @@
+{
+  "baseline_commit": "72aa5a961c22e77d864ada242ad5527a02befda7",
+  "nexus_commit": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+  "scope": "NEXUS additive overlay for the D004-A source checkout",
+  "test_summary": "426 passed, zero failures and skips; N001\u2013N015 all passed",
+  "role_notices": "domains/cybersecurity/nexus/TEAM-NOTICES.md"
+}

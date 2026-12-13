@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "url": "http://127.0.0.1:8000/",
+  "verified": [
+    "inventory",
+    "control change",
+    "proposal gate",
+    "patch review",
+    "OPT-D",
+    "infeasible budget",
+    "reset"
+  ]
+}

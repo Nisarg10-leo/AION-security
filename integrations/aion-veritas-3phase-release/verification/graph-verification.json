@@ -1,0 +1,296 @@
+{
+  "d004a_evidence_rows": 22,
+  "legacy_scopes": {
+    "veritas-2": {
+      "nodes": 751,
+      "edges": 2034,
+      "foreign_edges": 0
+    },
+    "veritas-3": {
+      "nodes": 777,
+      "edges": 2117,
+      "foreign_edges": 0
+    },
+    "prevent-5": {
+      "nodes": 806,
+      "edges": 2191,
+      "foreign_edges": 0
+    },
+    "nexus-3": {
+      "nodes": 959,
+      "edges": 2469,
+      "foreign_edges": 0
+    },
+    "nexus-4": {
+      "nodes": 1030,
+      "edges": 2690,
+      "foreign_edges": 0
+    },
+    "nexus-5": {
+      "nodes": 1046,
+      "edges": 2724,
+      "foreign_edges": 0
+    },
+    "nexus-6": {
+      "nodes": 1043,
+      "edges": 2704,
+      "foreign_edges": 0
+    },
+    "nexus-7": {
+      "nodes": 1044,
+      "edges": 2690,
+      "foreign_edges": 0
+    },
+    "nexus-8": {
+      "nodes": 1060,
+      "edges": 2750,
+      "foreign_edges": 0
+    },
+    "nexus-9": {
+      "nodes": 1065,
+      "edges": 2736,
+      "foreign_edges": 0
+    },
+    "nexus-10": {
+      "nodes": 1073,
+      "edges": 2764,
+      "foreign_edges": 0
+    },
+    "nexus-11": {
+      "nodes": 1120,
+      "edges": 2914,
+      "foreign_edges": 0
+    },
+    "nexus-12": {
+      "nodes": 1123,
+      "edges": 2902,
+      "foreign_edges": 0
+    },
+    "nexus-13": {
+      "nodes": 1124,
+      "edges": 2874,
+      "foreign_edges": 0
+    }
+  },
+  "nexus_history": {
+    "3": "NOT_ESTABLISHED",
+    "4": "MITIGATED_UNDER_POLICY",
+    "5": "MITIGATED_UNDER_POLICY",
+    "6": "MITIGATED_UNDER_POLICY",
+    "7": "INSUFFICIENT_EVIDENCE",
+    "8": "MITIGATED_UNDER_POLICY",
+    "9": "CONFLICTING_EVIDENCE",
+    "10": "MITIGATED_UNDER_POLICY",
+    "11": "MITIGATED_UNDER_POLICY",
+    "12": "MITIGATED_UNDER_POLICY",
+    "13": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE"
+  },
+  "nexus_cutoff_4_proofs": 13,
+  "nexus_cutoff_4_guardrail": "ACTIVE",
+  "sentinel_scope_read_profile": {
+    "returned_rows": 200,
+    "plan": {
+      "args": {
+        "Order": "relation ASC, source ASC, target ASC",
+        "GlobalMemory": 126880,
+        "planner-impl": "IDP",
+        "Memory": 0,
+        "string-representation": "Cypher 5\n\nPlanner COST\n\nRuntime SLOTTED\n\nRuntime version 5.26.35\n\n+------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| Operator         | Id | Details                                                                                              | Estimated Rows | Rows | DB Hits | Memory (Bytes) | Page Cache Hits/Misses | Ordered by                           |\n+------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +ProduceResults  |  0 | source, relation, target                                                                             |              0 |  200 |       0 |              0 |                    0/0 |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+                                      |\n| +Top             |  1 | relation ASC, source ASC, target ASC LIMIT $limit                                                    |              0 |  200 |       0 |         126816 |                    0/0 | relation ASC, source ASC, target ASC |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +Projection      |  2 | r.relation AS relation, cache[n.record_id] AS source, cache[target.record_id] AS target              |              0 |  222 |     444 |                |                    0/0 |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +Filter          |  3 | (n.scope = $scope AND r.scope = $scope) AND ($record IS NULL OR cache[n.record_id] = $record OR cach |              0 |  222 |     666 |                |                    0/0 |                                      |\n| |                |    | e[target.record_id] = $record) AND n:AionSentinelRecord                                              |                |      |         |                |                        |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +Expand(All)     |  4 | (target)<-[r:AION_SENTINEL_REL]-(n)                                                                  |             48 |  222 |     568 |                |                    0/0 |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +CacheProperties |  5 | cache[target.record_id]                                                                              |             29 |  124 |     124 |                |                    0/0 |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +Filter          |  6 | target.scope = $scope                                                                                |             29 |  124 |     585 |                |                    0/0 |                                      |\n| |                +----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n| +NodeByLabelScan |  7 | target:AionSentinelRecord                                                                            |            585 |  585 |     586 |                |                    0/0 |                                      |\n+------------------+----+------------------------------------------------------------------------------------------------------+----------------+------+---------+----------------+------------------------+--------------------------------------+\n\nTotal database accesses: 2973, total allocated memory: 126880\n",
+        "runtime": "SLOTTED",
+        "runtime-impl": "SLOTTED",
+        "version": "5",
+        "DbHits": 0,
+        "Details": "source, relation, target",
+        "planner-version": "5.26.35",
+        "runtime-version": "5.26.35",
+        "Id": 0,
+        "EstimatedRows": 0.09379617187500004,
+        "planner": "COST",
+        "PageCacheMisses": 0,
+        "Rows": 200,
+        "PageCacheHits": 0
+      },
+      "pageCacheMisses": 0,
+      "children": [
+        {
+          "args": {
+            "Order": "relation ASC, source ASC, target ASC",
+            "Details": "relation ASC, source ASC, target ASC LIMIT $limit",
+            "Memory": 126816,
+            "Id": 1,
+            "EstimatedRows": 0.09379617187500004,
+            "PageCacheMisses": 0,
+            "DbHits": 0,
+            "Rows": 200,
+            "PageCacheHits": 0
+          },
+          "pageCacheMisses": 0,
+          "children": [
+            {
+              "args": {
+                "Details": "r.relation AS relation, cache[n.record_id] AS source, cache[target.record_id] AS target",
+                "Id": 2,
+                "PageCacheMisses": 0,
+                "EstimatedRows": 0.09379617187500004,
+                "DbHits": 444,
+                "Rows": 222,
+                "PageCacheHits": 0
+              },
+              "pageCacheMisses": 0,
+              "children": [
+                {
+                  "args": {
+                    "Details": "(n.scope = $scope AND r.scope = $scope) AND ($record IS NULL OR cache[n.record_id] = $record OR cache[target.record_id] = $record) AND n:AionSentinelRecord",
+                    "Id": 3,
+                    "PageCacheMisses": 0,
+                    "EstimatedRows": 0.09379617187500004,
+                    "DbHits": 666,
+                    "Rows": 222,
+                    "PageCacheHits": 0
+                  },
+                  "pageCacheMisses": 0,
+                  "children": [
+                    {
+                      "args": {
+                        "Details": "(target)<-[r:AION_SENTINEL_REL]-(n)",
+                        "Id": 4,
+                        "PageCacheMisses": 0,
+                        "EstimatedRows": 48.45,
+                        "DbHits": 568,
+                        "Rows": 222,
+                        "PageCacheHits": 0
+                      },
+                      "pageCacheMisses": 0,
+                      "children": [
+                        {
+                          "args": {
+                            "Details": "cache[target.record_id]",
+                            "Id": 5,
+                            "PageCacheMisses": 0,
+                            "EstimatedRows": 29.25,
+                            "DbHits": 124,
+                            "Rows": 124,
+                            "PageCacheHits": 0
+                          },
+                          "pageCacheMisses": 0,
+                          "children": [
+                            {
+                              "args": {
+                                "Details": "target.scope = $scope",
+                                "Id": 6,
+                                "PageCacheMisses": 0,
+                                "EstimatedRows": 29.25,
+                                "DbHits": 585,
+                                "Rows": 124,
+                                "PageCacheHits": 0
+                              },
+                              "pageCacheMisses": 0,
+                              "children": [
+                                {
+                                  "args": {
+                                    "Details": "target:AionSentinelRecord",
+                                    "Id": 7,
+                                    "PageCacheMisses": 0,
+                                    "EstimatedRows": 585.0,
+                                    "DbHits": 586,
+                                    "Rows": 585,
+                                    "PageCacheHits": 0
+                                  },
+                                  "pageCacheMisses": 0,
+                                  "dbHits": 586,
+                                  "identifiers": [
+                                    "target"
+                                  ],
+                                  "operatorType": "NodeByLabelScan@neo4j",
+                                  "rows": 585,
+                                  "pageCacheHitRatio": 0.0,
+                                  "pageCacheHits": 0
+                                }
+                              ],
+                              "dbHits": 585,
+                              "identifiers": [
+                                "target"
+                              ],
+                              "operatorType": "Filter@neo4j",
+                              "rows": 124,
+                              "pageCacheHitRatio": 0.0,
+                              "pageCacheHits": 0
+                            }
+                          ],
+                          "dbHits": 124,
+                          "identifiers": [
+                            "target"
+                          ],
+                          "operatorType": "CacheProperties@neo4j",
+                          "rows": 124,
+                          "pageCacheHitRatio": 0.0,
+                          "pageCacheHits": 0
+                        }
+                      ],
+                      "dbHits": 568,
+                      "identifiers": [
+                        "target",
+                        "r",
+                        "n"
+                      ],
+                      "operatorType": "Expand(All)@neo4j",
+                      "rows": 222,
+                      "pageCacheHitRatio": 0.0,
+                      "pageCacheHits": 0
+                    }
+                  ],
+                  "dbHits": 666,
+                  "identifiers": [
+                    "target",
+                    "r",
+                    "n"
+                  ],
+                  "operatorType": "Filter@neo4j",
+                  "rows": 222,
+                  "pageCacheHitRatio": 0.0,
+                  "pageCacheHits": 0
+                }
+              ],
+              "dbHits": 444,
+              "identifiers": [
+                "source",
+                "target",
+                "r",
+                "relation",
+                "n"
+              ],
+              "operatorType": "Projection@neo4j",
+              "rows": 222,
+              "pageCacheHitRatio": 0.0,
+              "pageCacheHits": 0
+            }
+          ],
+          "dbHits": 0,
+          "identifiers": [
+            "source",
+            "target",
+            "r",
+            "relation",
+            "n"
+          ],
+          "operatorType": "Top@neo4j",
+          "rows": 200,
+          "pageCacheHitRatio": 0.0,
+          "pageCacheHits": 0
+        }
+      ],
+      "dbHits": 0,
+      "identifiers": [
+        "source",
+        "target",
+        "r",
+        "relation",
+        "n"
+      ],
+      "operatorType": "ProduceResults@neo4j",
+      "rows": 200,
+      "pageCacheHitRatio": 0.0,
+      "pageCacheHits": 0
+    }
+  }
+}

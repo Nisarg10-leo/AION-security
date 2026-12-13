@@ -1,0 +1,11 @@
+{
+  "query": {
+    "commit_id": "synthetic:veritas:sentinel-admit-10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+    "op": "replay_evidence_event",
+    "scope": {
+      "through_sequence": 5,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "sentinel.1"
+}

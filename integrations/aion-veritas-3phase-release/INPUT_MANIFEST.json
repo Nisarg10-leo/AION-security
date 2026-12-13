@@ -1,0 +1,37 @@
+{
+  "P1": {
+    "filename": "AION-FINAL-FREEZE.zip",
+    "sha256": "e1732321fb54f1ca3fdf3f75f8ef0711d7cae996fc5cd82d4b7746edd51756d7",
+    "size": 42565636,
+    "members": 732
+  },
+  "P2": {
+    "filename": "aion-data-eng-master.zip",
+    "sha256": "3b39f6123388a56046ce508450dfedd03c1a5f827096027f1c6e1f2ba09aa771",
+    "size": 342265,
+    "members": 169
+  },
+  "P3": {
+    "filename": "AION_VERITAS_GRAPH_INFRASTRUCTURE.zip",
+    "sha256": "9676adb091212a7d4ab0df55ceaf6146899eafd728d43e325550e7536ea6f311",
+    "size": 9147707,
+    "members": 948
+  },
+  "P4": {
+    "filename": "AION_Person4_D004A_Completed.zip",
+    "sha256": "90b5f1d7306125181faa2d86c506f4a2e6da96988b7934eeac87ddc0c0d292c4",
+    "size": 123664,
+    "members": 66
+  },
+  "P5": {
+    "filename": "AION_Person5_Current_Work.zip",
+    "sha256": "4d412c967bd7c7eabe2e9dab055197baf88512d271f3f123ba4f5f0a5ebdc428",
+    "size": 1926845,
+    "members": 536
+  },
+  "audit": {
+    "filename": "PERSON4_INDEPENDENT_AUDIT_REPORT.md",
+    "sha256": "0987c9f17749af8fea492498204fc33e5e3957bc6c444ee90ee763505d874555",
+    "size": 12673
+  }
+}

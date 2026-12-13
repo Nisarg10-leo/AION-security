@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "evidence": [
+    {
+      "schema_version": "1.0",
+      "evidence_id": "synthetic:library:evidence-1",
+      "source_id": "synthetic:library:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "locator": "line-1",
+      "excerpt": "Invented library notebook entry 1 for GENESIS tests."
+    },
+    {
+      "schema_version": "1.0",
+      "evidence_id": "synthetic:library:evidence-2",
+      "source_id": "synthetic:library:notebook-b",
+      "source_record_id": "entry-2",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-2"
+      },
+      "locator": "line-2",
+      "excerpt": "Invented library notebook entry 2 for GENESIS tests."
+    }
+  ],
+  "entities": [
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:library:item",
+      "type_id": "https://example.test/aion/library/Book",
+      "label": "Fixture Book"
+    },
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:library:site-a",
+      "type_id": "https://example.test/aion/library/Branch",
+      "label": "Fixture site A"
+    },
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:library:site-b",
+      "type_id": "https://example.test/aion/library/Branch",
+      "label": "Fixture site B"
+    }
+  ],
+  "claims": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:library:claim-a",
+      "subject_id": "synthetic:library:item",
+      "predicate_id": "https://example.test/aion/library/heldAt",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:library:site-a"
+      },
+      "source_id": "synthetic:library:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "evidence_ids": [
+        "synthetic:library:evidence-1",
+        "synthetic:library:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/library/v1"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:library:claim-b",
+      "subject_id": "synthetic:library:item",
+      "predicate_id": "https://example.test/aion/library/heldAt",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:library:site-b"
+      },
+      "source_id": "synthetic:library:notebook-b",
+      "source_record_id": "entry-2",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-2"
+      },
+      "evidence_ids": [
+        "synthetic:library:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/library/v1",
+      "contradiction_ids": [
+        "synthetic:library:claim-a"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:library:claim-literal",
+      "subject_id": "synthetic:library:item",
+      "predicate_id": "https://example.test/aion/library/pageCount",
+      "object": {
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "128"
+      },
+      "source_id": "synthetic:library:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "evidence_ids": [
+        "synthetic:library:evidence-1"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/library/v1"
+    }
+  ],
+  "invalid_claim": {
+    "schema_version": "1.0",
+    "claim_id": "synthetic:library:claim-invalid",
+    "subject_id": "synthetic:library:item",
+    "predicate_id": "https://example.test/aion/library/heldAt",
+    "object": {
+      "kind": "entity",
+      "entity_id": "synthetic:library:item"
+    },
+    "source_id": "synthetic:library:notebook-a",
+    "source_record_id": "entry-1",
+    "source_fingerprint": {
+      "snapshot_id": "fixture-snapshot-1"
+    },
+    "evidence_ids": [
+      "synthetic:library:evidence-1"
+    ],
+    "extraction_method": "synthetic.manual",
+    "epistemic_status": "reported",
+    "valid_time": {
+      "kind": "unknown"
+    },
+    "transaction_time": {
+      "recorded_at": "2026-01-06T12:00:00Z"
+    },
+    "ontology_version": "https://example.test/aion/library/v1"
+  },
+  "gap_claim": {
+    "schema_version": "1.0",
+    "claim_id": "synthetic:library:claim-gap",
+    "subject_id": "synthetic:library:item",
+    "predicate_id": "https://example.test/aion/library/cataloguedAt",
+    "object": {
+      "kind": "entity",
+      "entity_id": "synthetic:library:site-a"
+    },
+    "source_id": "synthetic:library:notebook-a",
+    "source_record_id": "entry-1",
+    "source_fingerprint": {
+      "snapshot_id": "fixture-snapshot-1"
+    },
+    "evidence_ids": [
+      "synthetic:library:evidence-1"
+    ],
+    "extraction_method": "synthetic.manual",
+    "epistemic_status": "reported",
+    "valid_time": {
+      "kind": "unknown"
+    },
+    "transaction_time": {
+      "recorded_at": "2026-01-06T12:00:00Z"
+    },
+    "ontology_version": "https://example.test/aion/library/v1"
+  },
+  "proposal": {
+    "schema_version": "1.0",
+    "mutation_id": "synthetic:library:extension",
+    "base_version": "https://example.test/aion/library/v1",
+    "proposed_version": "https://example.test/aion/library/v2",
+    "operations": [
+      {
+        "op": "add_entity_type",
+        "entity_type": {
+          "type_id": "https://example.test/aion/library/Archive"
+        }
+      },
+      {
+        "op": "add_predicate",
+        "predicate": {
+          "kind": "object",
+          "predicate_id": "https://example.test/aion/library/cataloguedAt",
+          "domain": "https://example.test/aion/library/Book",
+          "range": "https://example.test/aion/library/Branch"
+        }
+      }
+    ],
+    "supporting_evidence_ids": [
+      "synthetic:library:evidence-1"
+    ],
+    "gap_explanation": "The synthetic source describes cataloguedAt, absent from fixture v1.",
+    "affected_concepts": [
+      "https://example.test/aion/library/Archive",
+      "https://example.test/aion/library/cataloguedAt"
+    ],
+    "validation_status": "pending",
+    "approval_status": "pending"
+  }
+}

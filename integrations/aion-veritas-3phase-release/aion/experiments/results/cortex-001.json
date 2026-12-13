@@ -1,0 +1,500 @@
+{
+  "configuration": "CORTEX synthetic library and garden, in-memory independent scopes",
+  "fixture_sha256": {
+    "garden": {
+      "cortex-manifest.json": "b6e9cc3bb932aba94ee5a6e6ca07f89635408327d15e5775fdd074e0e4873200",
+      "ontology.ttl": "ba5ee002611aedbd52eb9c2219223fa52b918f14d78812c1f5ffb47cc7085f07",
+      "records.json": "cb5d28ea734a9c30c2dec8b289af1a20eab7459417c9b0529a894f76b32be072"
+    },
+    "library": {
+      "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+      "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+      "records.json": "5699bc3e41bf51249505c3297def42f14b30e6e427b0ab25105c2d19f9dcfe3e"
+    },
+    "malformed": {
+      "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+      "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+      "records.json": "fdc61903a7cfe67350aaa26caa72dfcf645c332e7db9fc515d28450cd15e579d"
+    }
+  },
+  "limitations": [
+    "No downstream reasoning trial",
+    "Authenticity and entailment unverified",
+    "Local elapsed times only"
+  ],
+  "ontology_sha256": {
+    "garden": "5e6ec66f60d6b8186c22553d5d0e7400c4082e6844d08492359b3425877c749e",
+    "library": "d3abda07996ec5ddf6f1523e7ff6bd031d977e7bf6bf9aaec319e40c27347fff"
+  },
+  "results": [
+    {
+      "elapsed_seconds": 0.004869,
+      "expected": {
+        "garden": {
+          "initial": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "invalid_relationship": {
+            "codes": [
+              "invalid_domain_range"
+            ],
+            "outcome": "REJECTED"
+          },
+          "validation_read_only": true
+        },
+        "library": {
+          "initial": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "invalid_relationship": {
+            "codes": [
+              "invalid_domain_range"
+            ],
+            "outcome": "REJECTED"
+          },
+          "validation_read_only": true
+        }
+      },
+      "experiment": "C001",
+      "observed": {
+        "garden": {
+          "initial": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "invalid_relationship": {
+            "codes": [
+              "invalid_domain_range"
+            ],
+            "outcome": "REJECTED"
+          },
+          "validation_read_only": true
+        },
+        "library": {
+          "initial": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "invalid_relationship": {
+            "codes": [
+              "invalid_domain_range"
+            ],
+            "outcome": "REJECTED"
+          },
+          "validation_read_only": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.003793,
+      "expected": {
+        "garden": {
+          "evidence_count": 3,
+          "identical_replay": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "independent_conflicting_reports": true,
+          "missing_evidence": {
+            "codes": [
+              "unresolved_evidence"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "new_snapshot": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "prior_claims_preserved": true,
+          "same_snapshot_changed_content": {
+            "codes": [
+              "source_fingerprint_conflict"
+            ],
+            "outcome": "REJECTED"
+          },
+          "wrong_digest": {
+            "codes": [
+              "digest_mismatch"
+            ],
+            "outcome": "REJECTED"
+          }
+        },
+        "library": {
+          "evidence_count": 3,
+          "identical_replay": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "independent_conflicting_reports": true,
+          "missing_evidence": {
+            "codes": [
+              "unresolved_evidence"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "new_snapshot": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "prior_claims_preserved": true,
+          "same_snapshot_changed_content": {
+            "codes": [
+              "source_fingerprint_conflict"
+            ],
+            "outcome": "REJECTED"
+          },
+          "wrong_digest": {
+            "codes": [
+              "digest_mismatch"
+            ],
+            "outcome": "REJECTED"
+          }
+        }
+      },
+      "experiment": "C002",
+      "observed": {
+        "garden": {
+          "evidence_count": 3,
+          "identical_replay": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "independent_conflicting_reports": true,
+          "missing_evidence": {
+            "codes": [
+              "unresolved_evidence"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "new_snapshot": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "prior_claims_preserved": true,
+          "same_snapshot_changed_content": {
+            "codes": [
+              "source_fingerprint_conflict"
+            ],
+            "outcome": "REJECTED"
+          },
+          "wrong_digest": {
+            "codes": [
+              "digest_mismatch"
+            ],
+            "outcome": "REJECTED"
+          }
+        },
+        "library": {
+          "evidence_count": 3,
+          "identical_replay": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "independent_conflicting_reports": true,
+          "missing_evidence": {
+            "codes": [
+              "unresolved_evidence"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "new_snapshot": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "prior_claims_preserved": true,
+          "same_snapshot_changed_content": {
+            "codes": [
+              "source_fingerprint_conflict"
+            ],
+            "outcome": "REJECTED"
+          },
+          "wrong_digest": {
+            "codes": [
+              "digest_mismatch"
+            ],
+            "outcome": "REJECTED"
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.006344,
+      "expected": {
+        "garden": {
+          "ambiguous": {
+            "codes": [
+              "ambiguous_mapping"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "extension_flags": [
+            false,
+            false,
+            true
+          ],
+          "suspected": {
+            "codes": [
+              "suspected_representation_gap",
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "unknown": {
+            "codes": [
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          }
+        },
+        "library": {
+          "ambiguous": {
+            "codes": [
+              "ambiguous_mapping"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "extension_flags": [
+            false,
+            false,
+            true
+          ],
+          "suspected": {
+            "codes": [
+              "suspected_representation_gap",
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "unknown": {
+            "codes": [
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          }
+        }
+      },
+      "experiment": "C003",
+      "observed": {
+        "garden": {
+          "ambiguous": {
+            "codes": [
+              "ambiguous_mapping"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "extension_flags": [
+            false,
+            false,
+            true
+          ],
+          "suspected": {
+            "codes": [
+              "suspected_representation_gap",
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "unknown": {
+            "codes": [
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          }
+        },
+        "library": {
+          "ambiguous": {
+            "codes": [
+              "ambiguous_mapping"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "extension_flags": [
+            false,
+            false,
+            true
+          ],
+          "suspected": {
+            "codes": [
+              "suspected_representation_gap",
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          },
+          "unknown": {
+            "codes": [
+              "unknown_predicate"
+            ],
+            "outcome": "QUARANTINED"
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.002202,
+      "expected": {
+        "garden": {
+          "claims": 3,
+          "reported_status_preserved": true,
+          "validation": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          }
+        },
+        "library": {
+          "claims": 3,
+          "reported_status_preserved": true,
+          "validation": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          }
+        }
+      },
+      "experiment": "C004",
+      "observed": {
+        "garden": {
+          "claims": 3,
+          "reported_status_preserved": true,
+          "validation": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          }
+        },
+        "library": {
+          "claims": 3,
+          "reported_status_preserved": true,
+          "validation": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.002205,
+      "expected": {
+        "garden": {
+          "active_fingerprint_preserved": true,
+          "added_predicates": 1,
+          "candidate": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "candidate_fingerprint_differs": true,
+          "corpus_preserved": true,
+          "unauthorized": {
+            "codes": [
+              "unauthorized"
+            ],
+            "outcome": "REJECTED"
+          }
+        },
+        "library": {
+          "active_fingerprint_preserved": true,
+          "added_predicates": 1,
+          "candidate": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "candidate_fingerprint_differs": true,
+          "corpus_preserved": true,
+          "unauthorized": {
+            "codes": [
+              "unauthorized"
+            ],
+            "outcome": "REJECTED"
+          }
+        }
+      },
+      "experiment": "C005",
+      "observed": {
+        "garden": {
+          "active_fingerprint_preserved": true,
+          "added_predicates": 1,
+          "candidate": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "candidate_fingerprint_differs": true,
+          "corpus_preserved": true,
+          "unauthorized": {
+            "codes": [
+              "unauthorized"
+            ],
+            "outcome": "REJECTED"
+          }
+        },
+        "library": {
+          "active_fingerprint_preserved": true,
+          "added_predicates": 1,
+          "candidate": {
+            "codes": [],
+            "outcome": "VALIDATED"
+          },
+          "candidate_fingerprint_differs": true,
+          "corpus_preserved": true,
+          "unauthorized": {
+            "codes": [
+              "unauthorized"
+            ],
+            "outcome": "REJECTED"
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.010103,
+      "expected": {
+        "garden": {
+          "codes": [],
+          "outcome": "VALIDATED"
+        },
+        "library": {
+          "codes": [],
+          "outcome": "VALIDATED"
+        },
+        "malformed": {
+          "codes": [
+            "digest_mismatch",
+            "invalid_domain_range",
+            "unresolved_evidence",
+            "unsupported_evidence"
+          ],
+          "outcome": "REJECTED"
+        }
+      },
+      "experiment": "C006",
+      "observed": {
+        "garden": {
+          "codes": [],
+          "outcome": "VALIDATED"
+        },
+        "library": {
+          "codes": [],
+          "outcome": "VALIDATED"
+        },
+        "malformed": {
+          "codes": [
+            "digest_mismatch",
+            "invalid_domain_range",
+            "unresolved_evidence",
+            "unsupported_evidence"
+          ],
+          "outcome": "REJECTED"
+        }
+      },
+      "passed": true
+    }
+  ],
+  "versions": {
+    "pydantic": "2.14.4",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  }
+}

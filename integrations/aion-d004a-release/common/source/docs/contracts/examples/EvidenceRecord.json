@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "evidence_id": "synthetic:library:evidence-1",
+  "source_id": "synthetic:library:notebook-a",
+  "source_record_id": "entry-1",
+  "source_fingerprint": {
+    "snapshot_id": "fixture-snapshot-1"
+  },
+  "locator": "line-1",
+  "excerpt": "Invented library notebook entry 1 for GENESIS tests."
+}

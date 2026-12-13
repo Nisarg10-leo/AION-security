@@ -1,0 +1,21 @@
+{
+  "accepted_request_id": null,
+  "analytical": {
+    "query": {
+      "decision_id": "synthetic:veritas:decision-checkout",
+      "op": "reconstruct_historical_assessment",
+      "scope": {
+        "through_sequence": 2,
+        "valid_at": "2026-02-15T12:00:00Z"
+      }
+    },
+    "schema_version": "veritas.1"
+  },
+  "change_id": null,
+  "op": "historical_decision",
+  "schema_version": "dashboard.1",
+  "state": {
+    "scenario": "veritas",
+    "sequence": 3
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "5.0",
+  "observations": [
+    {
+      "observation_id": "obs-qualified",
+      "semantic_key": "qualified",
+      "requirement": {
+        "kind": "qualified",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        },
+        "qualifier": {
+          "kind": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "128"
+        }
+      },
+      "original_term": null,
+      "original_description": "synthetic structured source observation",
+      "source_id": "synthetic:library:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1",
+        "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+      },
+      "source_times": {
+        "published_at": "2026-01-12T00:00:00Z",
+        "modified_at": "2026-01-15T00:00:00Z",
+        "retrieved_at": "2026-01-21T00:00:00Z"
+      },
+      "recorded_at": "2026-01-06T12:00:00Z",
+      "valid_time": {
+        "kind": "known",
+        "start": "2026-01-01T00:00:00Z",
+        "end": "2026-02-01T00:00:00Z"
+      },
+      "validity": null,
+      "evidence_ids": [
+        "synthetic:library:evidence-1",
+        "synthetic:library:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported"
+    },
+    {
+      "observation_id": "obs-alias",
+      "semantic_key": "alias",
+      "requirement": {
+        "kind": "binary",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "original_term": "https://example.test/aion/library/synonym",
+      "original_description": "synthetic structured source observation",
+      "source_id": "synthetic:library:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1",
+        "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+      },
+      "source_times": {
+        "published_at": "2026-01-12T00:00:00Z",
+        "modified_at": "2026-01-15T00:00:00Z",
+        "retrieved_at": "2026-01-21T00:00:00Z"
+      },
+      "recorded_at": "2026-01-06T12:00:00Z",
+      "valid_time": {
+        "kind": "known",
+        "start": "2026-01-01T00:00:00Z",
+        "end": "2026-02-01T00:00:00Z"
+      },
+      "validity": null,
+      "evidence_ids": [
+        "synthetic:library:evidence-1",
+        "synthetic:library:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "dev-other-qualified",
+      "observation": {
+        "observation_id": "dev-new-qualified",
+        "semantic_key": "qualified",
+        "requirement": {
+          "kind": "qualified",
+          "subject_id": "synthetic:library:item",
+          "object": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-b"
+          },
+          "qualifier": {
+            "kind": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "128"
+          }
+        },
+        "original_term": null,
+        "original_description": "synthetic structured source observation",
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "source_times": {
+          "published_at": "2026-01-12T00:00:00Z",
+          "modified_at": "2026-01-15T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "valid_time": {
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z",
+          "end": "2026-02-01T00:00:00Z"
+        },
+        "validity": null,
+        "evidence_ids": [
+          "synthetic:library:evidence-1",
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported"
+      }
+    }
+  ],
+  "negative_assertions": [
+    {
+      "check_id": "control:invalid",
+      "claim": {
+        "schema_version": "1.0",
+        "claim_id": "control:wrong-domain-range",
+        "subject_id": "synthetic:library:item",
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:item"
+        },
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "evidence_ids": [
+          "synthetic:library:evidence-1",
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z",
+          "end": "2026-02-01T00:00:00Z"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z",
+          "superseded_at": null
+        },
+        "ontology_version": "https://example.test/aion/library/synapse-v1",
+        "derivation_ids": [],
+        "contradiction_ids": []
+      },
+      "expected_code": "invalid_domain_range"
+    }
+  ],
+  "unsupported_conclusions": [
+    {
+      "predicate_id": "https://example.test/aion/library/followup",
+      "subject_id": "synthetic:library:item",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:library:item"
+      }
+    }
+  ]
+}

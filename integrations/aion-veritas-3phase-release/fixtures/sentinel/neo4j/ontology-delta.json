@@ -1,0 +1,147 @@
+{
+  "additional_derived_predicate": "https://aion.example/cybersecurity/nexusEligibleMember",
+  "classes": {
+    "https://aion.example/cybersecurity/CombinedExposureAssessment": [
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedFirst",
+        "range": "https://aion.example/cybersecurity/ExposureAssessment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedSecond",
+        "range": "https://aion.example/cybersecurity/ExposureAssessment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedDeployment",
+        "range": "https://aion.example/cybersecurity/Deployment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedAsset",
+        "range": "https://aion.example/cybersecurity/BusinessAsset",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedConfiguration",
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedProtectiveControl",
+        "range": "https://aion.example/cybersecurity/SecurityControl",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedAffectsDecision",
+        "range": "https://aion.example/cybersecurity/RiskAcceptanceDecision",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/combinedSupportedBy",
+        "range": "https://aion.example/cybersecurity/JointExposureRequirement",
+        "role": "derived"
+      }
+    ],
+    "https://aion.example/cybersecurity/CombinedExposureEvidence": [
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/witnessForCondition",
+        "range": "https://aion.example/cybersecurity/ExposureCondition",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/witnessFamily",
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/witnessDisposition",
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "role": "asserted"
+      }
+    ],
+    "https://aion.example/cybersecurity/ExposureCondition": [
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/conditionDeployment",
+        "range": "https://aion.example/cybersecurity/Deployment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/conditionAsset",
+        "range": "https://aion.example/cybersecurity/BusinessAsset",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/conditionConfiguration",
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/conditionKind",
+        "range": "http://www.w3.org/2001/XMLSchema#string",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/conditionHasWitness",
+        "range": "https://aion.example/cybersecurity/CombinedExposureEvidence",
+        "role": "derived"
+      }
+    ],
+    "https://aion.example/cybersecurity/JointExposureRequirement": [
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/jointForAssessment",
+        "range": "https://aion.example/cybersecurity/CombinedExposureAssessment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/jointFirst",
+        "range": "https://aion.example/cybersecurity/ExposureAssessment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/jointSecond",
+        "range": "https://aion.example/cybersecurity/ExposureAssessment",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "one",
+        "predicate_iri": "https://aion.example/cybersecurity/jointCondition",
+        "range": "https://aion.example/cybersecurity/ExposureCondition",
+        "role": "asserted"
+      },
+      {
+        "cardinality": "many",
+        "predicate_iri": "https://aion.example/cybersecurity/jointHasWitness",
+        "range": "https://aion.example/cybersecurity/CombinedExposureEvidence",
+        "role": "derived"
+      }
+    ]
+  },
+  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+  "sentinel_external_contracts": [
+    "Candidate",
+    "Admission",
+    "GuardrailRecord",
+    "Projection"
+  ],
+  "sentinel_new_authoritative_ontology_terms": []
+}

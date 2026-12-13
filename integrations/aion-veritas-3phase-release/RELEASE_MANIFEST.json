@@ -1,0 +1,70 @@
+{
+  "P2_reported_revision": "890a50665950281c834746bf114081f6d02f2d96",
+  "P2_verified_revision": null,
+  "application": {
+    "command": "./start.sh",
+    "recorded_fallback": "web/offline.html",
+    "url": "http://127.0.0.1:8765/"
+  },
+  "core": {
+    "branch": "domain/cybersecurity-sentinel",
+    "bundle_sha256": "e1732321fb54f1ca3fdf3f75f8ef0711d7cae996fc5cd82d4b7746edd51756d7",
+    "commit": "ad9f36ead7b3c015eaebc865a8ac4b081e86124b"
+  },
+  "graph_archive_sha256": "974b2233bcfe9e7527dbe9aa2e4e5bb648f84156af55d8e986b946dcbb07822b",
+  "independent_evaluation": "DEFERRED",
+  "identity_store": "Local SQLite stores account profiles, scrypt password hashes, sessions, public GitHub repository snapshots, and up to 50 account-scoped complete or partial repository assessment responses",
+  "github_oauth": "Optional local server configuration required; no client credentials bundled; temporary GitHub access token discarded after public account and repository retrieval",
+  "interface": "Black-and-gold responsive project home and tabbed workspace with animated evidence-orbit identity",
+  "java": "21",
+  "live_model": "Ollama local Qwen3.5 2B synthetic item suggestion and rationale verified; review-only with no changes applied; three-phase proposal evaluation remains offline",
+  "neo4j": "Community 5.26.35",
+  "pins": {
+    "P1": {
+      "archive": "AION-FINAL-FREEZE.zip",
+      "sha256": "e1732321fb54f1ca3fdf3f75f8ef0711d7cae996fc5cd82d4b7746edd51756d7"
+    },
+    "P2": {
+      "archive": "aion-data-eng-master.zip",
+      "sha256": "3b39f6123388a56046ce508450dfedd03c1a5f827096027f1c6e1f2ba09aa771"
+    },
+    "P3": {
+      "archive": "AION_VERITAS_GRAPH_INFRASTRUCTURE.zip",
+      "sha256": "9676adb091212a7d4ab0df55ceaf6146899eafd728d43e325550e7536ea6f311"
+    },
+    "P4": {
+      "archive": "AION_Person4_D004A_Completed.zip",
+      "sha256": "90b5f1d7306125181faa2d86c506f4a2e6da96988b7934eeac87ddc0c0d292c4"
+    },
+    "P5": {
+      "archive": "AION_Person5_Current_Work.zip",
+      "sha256": "4d412c967bd7c7eabe2e9dab055197baf88512d271f3f123ba4f5f0a5ebdc428"
+    },
+    "audit": {
+      "archive": "PERSON4_INDEPENDENT_AUDIT_REPORT.md",
+      "sha256": "0987c9f17749af8fea492498204fc33e5e3957bc6c444ee90ee763505d874555"
+    }
+  },
+  "python": "3.12 x86-64 Linux",
+  "release": "AION-UNIFIED",
+  "repository_source_review": "Local extension: bounded, commit-pinned, language-agnostic heuristic review across common source and configuration files; not a complete SAST scan; dependency parsing remains limited to documented manifests and exact PyPI/npm OSV queries",
+  "scopes": [
+    "P2-source-grounded",
+    "D004-A-veritas",
+    "D004-A-prevent",
+    "D004-B-nexus",
+    "SENTINEL-synthetic"
+  ],
+  "three_phase": {
+    "advisory_snapshot_sha256": "b1a4a18f80d9138c7cd91979d2480cd7e44409e5f8c59b1bdbc93bb02fd85174",
+    "browser": "verification/three-phase-browser.json",
+    "command": "./start-veritas.sh",
+    "core_unchanged_files": 452,
+    "dependency_lock": "requirements-three-phase.txt",
+    "evaluation": "verification/three-phase-results.json",
+    "proposal_evaluation": "offline",
+    "url": "http://127.0.0.1:8000/"
+  },
+  "verification": "VALIDATION.json",
+  "repository_source_review_verification": "Python, JavaScript and Turtle syntax checks passed; the local app returned HTTP 200. The integration tests, a live multi-language source scan and a Neo4j round-trip for source-review nodes were not run."
+}

@@ -1,0 +1,229 @@
+{
+  "synthetic": true,
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "ontology_version": "https://aion.example/cybersecurity/veritas-v1",
+  "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+  "policy": "veritas:scoped-decision:1",
+  "rule_pin": {
+    "rule_set_id": "cybersecurity:veritas",
+    "version": "1",
+    "fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2"
+  },
+  "veritas_sequence_bounds": {
+    "min_sequence": 1,
+    "max_sequence": 10
+  },
+  "prevent_sequence_bounds": {
+    "min_sequence": 1,
+    "max_sequence": 6
+  },
+  "packages": [
+    {
+      "entity_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "purl": "pkg:pypi/d001-demo",
+      "ecosystem": "pypi",
+      "name": "d001-demo",
+      "aliases": ["D001_Demo", "d001_demo", "d001-demo (pypi)", "pypi d001-demo", "pkg:pypi/d001-demo"]
+    },
+    {
+      "entity_id": "d001:package:42aab0ba8fb4fbc411c4163b4340d6c9fcf7bc3f74a1ec69ea0aa1db5daa7305",
+      "purl": "pkg:npm/d001-demo",
+      "ecosystem": "npm",
+      "name": "d001-demo",
+      "aliases": ["d001-demo (npm)", "npm d001-demo", "pkg:npm/d001-demo"]
+    }
+  ],
+  "package_versions": [
+    {
+      "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "purl": "pkg:pypi/d001-demo@1.2",
+      "package_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "ecosystem": "pypi",
+      "version_text": "1.2",
+      "aliases": ["pkg:pypi/d001-demo@1.2", "d001-demo 1.2 (pypi)", "pypi d001-demo 1.2", "d001-demo==1.2"]
+    },
+    {
+      "entity_id": "d001:version:28b820061de7bdd619111d66fef17a31630ca02e107eb9c41b25e660fe3af59e",
+      "purl": "pkg:pypi/d001-demo@1.8",
+      "package_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "ecosystem": "pypi",
+      "version_text": "1.8",
+      "aliases": ["pkg:pypi/d001-demo@1.8", "d001-demo 1.8 (pypi)", "pypi d001-demo 1.8", "d001-demo==1.8"]
+    },
+    {
+      "entity_id": "d001:version:0ad147b7949c8b81291550fdc4307c59ae8aebac10b73812d54033a31482e58f",
+      "purl": "pkg:pypi/d001-demo@2",
+      "package_id": "d001:package:a38591060369b35d2deddef315eca7b5dfde57611bbffd81f9633381b0b868c4",
+      "ecosystem": "pypi",
+      "version_text": "2.0",
+      "aliases": ["pkg:pypi/d001-demo@2", "pkg:pypi/d001-demo@2.0", "d001-demo 2.0 (pypi)", "pypi d001-demo 2.0"]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "entity_id": "synthetic:d001:vulnerability",
+      "aliases": ["synthetic:d001:vulnerability", "d001 vulnerability", "modeled vulnerability", "synthetic vulnerability"]
+    }
+  ],
+  "business_assets": [
+    {
+      "entity_id": "synthetic:veritas:critical-payment-data",
+      "criticality": "critical",
+      "aliases": ["synthetic:veritas:critical-payment-data", "critical-payment-data", "critical payment data", "payment data asset"]
+    }
+  ],
+  "deployments": [
+    {
+      "entity_id": "synthetic:veritas:deployment-checkout",
+      "service_id": "synthetic:veritas:service-checkout",
+      "repository_id": "synthetic:d001:repo-direct",
+      "aliases": ["synthetic:veritas:deployment-checkout", "deployment-checkout", "checkout deployment", "checkout service", "checkout workload", "payment service", "payment workload"]
+    },
+    {
+      "entity_id": "synthetic:veritas:deployment-payments",
+      "service_id": "synthetic:veritas:service-payments",
+      "repository_id": "synthetic:d001:repo-direct",
+      "aliases": ["synthetic:veritas:deployment-payments", "deployment-payments", "payments deployment", "payments service", "payments workload", "payment service", "payment workload"]
+    },
+    {
+      "entity_id": "synthetic:veritas:deployment-processor",
+      "service_id": "synthetic:veritas:service-processor",
+      "repository_id": "synthetic:d001:repo-transitive",
+      "aliases": ["synthetic:veritas:deployment-processor", "deployment-processor", "processor deployment", "processor service", "internal processor", "processing workload", "payment service", "payment workload"]
+    }
+  ],
+  "configurations": [
+    "normal-payment-mode",
+    "offline-maintenance"
+  ],
+  "assessments": [
+    {
+      "entity_id": "synthetic:veritas:assessment-checkout",
+      "deployment_id": "synthetic:veritas:deployment-checkout",
+      "vulnerability_id": "synthetic:d001:vulnerability",
+      "release_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "business_asset_id": "synthetic:veritas:critical-payment-data",
+      "configuration": "normal-payment-mode",
+      "prerequisite": "known",
+      "aliases": ["synthetic:veritas:assessment-checkout", "assessment-checkout", "checkout exposure assessment", "checkout assessment"]
+    },
+    {
+      "entity_id": "synthetic:veritas:assessment-payments",
+      "deployment_id": "synthetic:veritas:deployment-payments",
+      "vulnerability_id": "synthetic:d001:vulnerability",
+      "release_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+      "business_asset_id": "synthetic:veritas:critical-payment-data",
+      "configuration": "normal-payment-mode",
+      "prerequisite": "known",
+      "aliases": ["synthetic:veritas:assessment-payments", "assessment-payments", "payments exposure assessment", "payments assessment"]
+    },
+    {
+      "entity_id": "synthetic:veritas:assessment-processor",
+      "deployment_id": "synthetic:veritas:deployment-processor",
+      "vulnerability_id": "synthetic:d001:vulnerability",
+      "release_id": "d001:version:28b820061de7bdd619111d66fef17a31630ca02e107eb9c41b25e660fe3af59e",
+      "business_asset_id": "synthetic:veritas:critical-payment-data",
+      "configuration": "normal-payment-mode",
+      "prerequisite": "known",
+      "asset_link_available_from_sequence": 4,
+      "aliases": ["synthetic:veritas:assessment-processor", "assessment-processor", "processor exposure assessment", "processor assessment"]
+    }
+  ],
+  "decisions": [
+    {
+      "entity_id": "synthetic:veritas:decision-checkout",
+      "assessment_id": "synthetic:veritas:assessment-checkout",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "made_at": "2026-02-10T12:00:00Z",
+      "review_by": "2026-03-01T12:00:00Z",
+      "policy": "veritas:scoped-decision:1",
+      "rule_set_id": "cybersecurity:veritas",
+      "rule_version": "1",
+      "assumptions": [
+        "synthetic:veritas:assumption-checkout-boundary",
+        "synthetic:veritas:assumption-checkout-monitor"
+      ],
+      "aliases": ["synthetic:veritas:decision-checkout", "decision-checkout", "checkout risk decision", "checkout decision", "checkout risk acceptance", "payment decision", "payment risk decision"]
+    },
+    {
+      "entity_id": "synthetic:veritas:decision-payments",
+      "assessment_id": "synthetic:veritas:assessment-payments",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "made_at": "2026-02-10T12:00:00Z",
+      "review_by": "2026-03-01T12:00:00Z",
+      "policy": "veritas:scoped-decision:1",
+      "rule_set_id": "cybersecurity:veritas",
+      "rule_version": "1",
+      "assumptions": [
+        "synthetic:veritas:assumption-payments-monitor"
+      ],
+      "aliases": ["synthetic:veritas:decision-payments", "decision-payments", "payments risk decision", "payments decision", "payments risk acceptance", "payment decision", "payment risk decision"]
+    },
+    {
+      "entity_id": "synthetic:veritas:decision-processor",
+      "assessment_id": "synthetic:veritas:assessment-processor",
+      "owner": "synthetic:bank:payment-risk-owner",
+      "made_at": "2026-02-10T12:00:00Z",
+      "review_by": "2026-03-01T12:00:00Z",
+      "policy": "veritas:scoped-decision:1",
+      "rule_set_id": "cybersecurity:veritas",
+      "rule_version": "1",
+      "assumptions": [
+        "synthetic:veritas:assumption-processor-boundary"
+      ],
+      "aliases": ["synthetic:veritas:decision-processor", "decision-processor", "processor risk decision", "processor decision", "processor risk acceptance", "payment decision", "payment risk decision"]
+    }
+  ],
+  "remediation_options": [
+    {
+      "entity_id": "synthetic:veritas:option-full-remediation",
+      "effect": "remove-modeled-finding",
+      "configuration": "normal-payment-mode",
+      "addresses": [
+        "synthetic:veritas:assessment-checkout",
+        "synthetic:veritas:assessment-processor"
+      ],
+      "aliases": ["synthetic:veritas:option-full-remediation", "option-full-remediation", "full remediation", "upgrade to 2.0", "full-remediation"]
+    },
+    {
+      "entity_id": "synthetic:veritas:option-restore-checkout",
+      "effect": "restore-control",
+      "configuration": "normal-payment-mode",
+      "addresses": ["synthetic:veritas:assessment-checkout"],
+      "aliases": ["synthetic:veritas:option-restore-checkout", "option-restore-checkout", "restore checkout control", "restore checkout", "restore-checkout"]
+    },
+    {
+      "entity_id": "synthetic:veritas:option-restore-processor",
+      "effect": "restore-control",
+      "configuration": "normal-payment-mode",
+      "addresses": ["synthetic:veritas:assessment-processor"],
+      "aliases": ["synthetic:veritas:option-restore-processor", "option-restore-processor", "restore processor control", "restore processor", "restore-processor"]
+    },
+    {
+      "entity_id": "synthetic:veritas:option-cheap-unverified",
+      "effect": "unverified",
+      "configuration": "normal-payment-mode",
+      "addresses": ["synthetic:veritas:assessment-checkout"],
+      "aliases": ["synthetic:veritas:option-cheap-unverified", "option-cheap-unverified", "cheap unverified", "cheap unverified option", "cheap-unverified"]
+    }
+  ],
+  "controls": [
+    "synthetic:veritas:control-checkout-boundary",
+    "synthetic:veritas:control-checkout-monitor",
+    "synthetic:veritas:control-checkout-standby",
+    "synthetic:veritas:control-payments-monitor",
+    "synthetic:veritas:control-processor-boundary"
+  ],
+  "conflicting_report_windows": [
+    {
+      "assessment_id": "synthetic:veritas:assessment-checkout",
+      "from_sequence": 9,
+      "configuration": "normal-payment-mode",
+      "statements": [
+        "synthetic:veritas:statement-normal (affected, source_family=a)",
+        "synthetic:veritas:statement-same-scope (not-affected, source_family=c)"
+      ],
+      "description": "Opposed same-scope supplier statements on checkout normal-payment-mode starting at sequence 9."
+    }
+  ]
+}

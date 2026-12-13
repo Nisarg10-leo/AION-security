@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
+  <title>VERITAS — Decision Assurance Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="mock_data.js"></script>
+  <script defer src="mock_api.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="AION VERITAS home">
+        <span class="brand-mark">V</span>
+        <span><strong>AION</strong><small>VERITAS</small></span>
+      </a>
+      <div class="workspace-label">SECURITY WORKSPACE</div>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">◈</span>Overview</a>
+        <a class="nav-link" href="#decision"><span class="nav-icon">◷</span>Decision assurance</a>
+        <a class="nav-link" href="#evidence"><span class="nav-icon">⌕</span>Evidence</a>
+        <a class="nav-link" href="#timeline"><span class="nav-icon">↻</span>Event replay</a>
+        <a class="nav-link" href="#mitigations"><span class="nav-icon">◇</span>Mitigations</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection"><span class="connection-dot"></span><span><strong>Offline prototype</strong><small>No Core connection</small></span></div>
+        <div class="sidebar-caption">Synthetic fixture · DEC-004</div>
+      </div>
+    </aside>
+
+    <main class="main" id="overview">
+      <header class="topbar">
+        <div>
+          <div class="breadcrumb">AION <span>/</span> VERITAS <span>/</span> DEC-004</div>
+          <h1>Decision assurance</h1>
+          <p class="subhead">Orders API · simulated financial institution</p>
+        </div>
+        <div class="top-actions">
+          <span class="mock-badge"><span></span> MOCK ENGINE RESPONSE</span>
+          <button class="button button-quiet" id="reset-button" type="button">↺ <span>Reset scenario</span></button>
+        </div>
+      </header>
+
+      <section class="notice" aria-label="Prototype status">
+        <span class="notice-icon">i</span>
+        <div><strong>Prototype data — not connected to AION Core.</strong>
+          <span>Replay switches between preconfigured fixture states. It does not calculate a real security decision.</span></div>
+      </section>
+
+      <section class="kpi-grid" aria-label="Scenario summary">
+        <article class="kpi-card"><div class="kpi-label">Vulnerability inventory</div><div class="kpi-value">UNCHANGED</div><div class="kpi-foot"><span class="tiny-dot blue"></span>1 finding in this fixture</div></article>
+        <article class="kpi-card"><div class="kpi-label">Risk decision</div><div class="kpi-value" id="kpi-decision">T1 SUPPORTED</div><div class="kpi-foot" id="kpi-decision-foot">No event replayed</div></article>
+        <article class="kpi-card"><div class="kpi-label">Affected service</div><div class="kpi-value">orders-api</div><div class="kpi-foot">Internet-facing · synthetic</div></article>
+        <article class="kpi-card"><div class="kpi-label">Business asset</div><div class="kpi-value">orders-db</div><div class="kpi-foot">Simulated critical asset</div></article>
+      </section>
+
+      <div class="content-grid">
+        <div class="column main-column">
+          <section class="panel decision-panel" id="decision">
+            <div class="panel-heading">
+              <div><div class="eyebrow">RISK ACCEPTANCE · DEC-004</div><h2>Payment operations exception</h2></div>
+              <span class="status-pill supported" id="decision-status">MITIGATED UNDER POLICY</span>
+            </div>
+            <div class="decision-summary" id="decision-summary">At T1, the fixture records the decision as mitigated under policy because its required WAF assumption is active.</div>
+            <div class="decision-meta">
+              <div><span class="meta-label">Finding</span><strong>CVE-2025-64459</strong><small>Django 5.2.7 · fixed in 5.2.8</small></div>
+              <div><span class="meta-label">Decision date</span><strong>01 Dec 2026</strong><small>Expiry · 31 Dec 2026</small></div>
+              <div><span class="meta-label">Required assumption</span><strong id="assumption-value">WAF rule is active</strong><small id="assumption-state">SUPPORTED IN T1 FIXTURE</small></div>
+            </div>
+            <div class="review-callout" id="review-callout" hidden>
+              <span class="callout-mark">!</span>
+              <div><strong>Review required in mock scenario</strong><p>The T2 event changes the WAF rule from active to inactive. This invalidates the recorded assumption; it does not establish that an attack occurred.</p></div>
+            </div>
+          </section>
+
+          <section class="panel replay-panel" id="timeline">
+            <div class="panel-heading">
+              <div><div class="eyebrow">TEMPORAL EVENT REPLAY</div><h2>What changed?</h2></div>
+              <span class="time-chip" id="current-time">CURRENT VIEW · T1</span>
+            </div>
+            <div class="timeline-track">
+              <div class="timeline-step active" id="step-t1"><span class="step-node">1</span><div><strong>T1 · Decision recorded</strong><small>01 Dec 2026, 09:00 UTC</small><p>WAF rule active; DEC-004 is marked mitigated under policy.</p></div></div>
+              <div class="timeline-step future" id="step-t2"><span class="step-node">2</span><div><strong>T2 · Control changed</strong><small>10 Dec 2026, 14:30 UTC</small><p>WAF SQL-injection rule disabled temporarily for debugging.</p></div></div>
+            </div>
+            <div class="replay-controls">
+              <div><span class="event-id">EVT-T2</span><span class="event-note" id="event-note">Replay the synthetic event to see its mock response.</span></div>
+              <button class="button button-primary" id="replay-button" type="button">Replay T2 event <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <section class="panel evidence-panel" id="evidence">
+            <div class="panel-heading"><div><div class="eyebrow">PROVENANCE</div><h2>Supporting evidence</h2></div><span class="muted-count">Fixture records</span></div>
+            <div class="evidence-list" id="evidence-list"></div>
+          </section>
+        </div>
+
+        <div class="column side-column">
+          <section class="panel state-panel">
+            <div class="panel-heading"><div><div class="eyebrow">CURRENT STATE</div><h2>Decision snapshot</h2></div><span class="snapshot-indicator" id="snapshot-indicator">T1</span></div>
+            <div class="state-row"><span>Control</span><strong id="control-state">ACTIVE</strong></div>
+            <div class="state-row"><span>Dependency manifest</span><strong>UNCHANGED</strong></div>
+            <div class="state-row"><span>Decision expiry</span><strong>31 Dec 2026</strong></div>
+            <div class="state-divider"></div>
+            <div class="state-note" id="state-note">The configured T1 assumption is present in the supplied synthetic fixture.</div>
+          </section>
+
+          <section class="panel history-panel">
+            <div class="panel-heading"><div><div class="eyebrow">DECISION HISTORY</div><h2>Audit trail</h2></div></div>
+            <div class="history-list" id="history-list"></div>
+            <p class="panel-footnote">The T1 record remains visible after replay; the mock does not overwrite history.</p>
+          </section>
+
+          <section class="panel mitigation-panel" id="mitigations">
+            <div class="panel-heading"><div><div class="eyebrow">D003 · COUNTERFACTUALS</div><h2>Mitigation options</h2></div><span class="waiting-chip">AWAITING API</span></div>
+            <div class="empty-state"><span class="empty-icon">◇</span><strong>No D003 options in this fixture</strong><p>This archive supplies decision and event inputs, not computed mitigation results. The real command center should render options returned by D003.</p></div>
+            <div class="illustrative-note">No costs or recommendations are invented in this prototype.</div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="footer"><span>AION · VERITAS</span><span>Offline P5 shell · synthetic scenario · no live reasoning</span><a href="README.md">Prototype notes</a></footer>
+    </main>
+  </div>
+</body>
+</html>

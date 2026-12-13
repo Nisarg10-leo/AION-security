@@ -1,0 +1,2258 @@
+{
+  "defensive_options": {
+    "synthetic:veritas:nexus-opt-checkout": {
+      "operations": [
+        {
+          "evidence": {
+            "content": "D001 SYNTHETIC | veritas-nexus-option-a | Synthetic payment institution. Report nexus-option-a for checkout control checkout-standby states effective, method scoped-functional-test.",
+            "kind": "observed",
+            "metadata": {
+              "synthetic": true
+            },
+            "record": {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-option-a",
+              "excerpt": "D001 SYNTHETIC | veritas-nexus-option-a | Synthetic payment institution. Report nexus-option-a for checkout control checkout-standby states effective, method scoped-functional-test.",
+              "locator": "synthetic:d001:fixture/veritas-nexus-option-a",
+              "schema_version": "1.0",
+              "source_fingerprint": {
+                "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+              },
+              "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-option-a"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "previous_id": null,
+          "reason": "Record attributed fixture bytes",
+          "source_times": {
+            "modified_at": "2026-02-10T12:00:00Z",
+            "published_at": "2026-02-10T12:00:00Z",
+            "retrieved_at": "2026-02-10T13:00:00Z"
+          },
+          "type": "evidence_recorded"
+        },
+        {
+          "entity": {
+            "additional_types": [],
+            "record": {
+              "entity_id": "synthetic:veritas:attestation-nexus-option-a",
+              "label": null,
+              "schema_version": "1.0",
+              "type_id": "https://aion.example/cybersecurity/ControlEffectivenessEvidence"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Register typed fixture entity",
+          "type": "entity_registered"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:2e3173454d99440fb2d30a737f3161a572c1eae3c4afe7bc3d3315440453d93f",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "synthetic:veritas:attestation-nexus-option-a"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/identifier",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:af17575ec399874537fcca3c7d12aa6cb0e7a7a36c383bb3e36e281b15232165",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assumption-checkout-boundary",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationAddressesAssumption",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:95488511b3549fef81355167c58d6f68815febda9185a98d677bf6a9181726ed",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assessment-checkout",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationForExposure",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:6661db306257d51e2a21cf669ec92e1f519b5349b8737c280c376471f0fd7bdb",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationRelease",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:088007e79911c3b85458256ce2c4261371328ab9eaa4c3e5685c2afad4f88f43",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:control-checkout-standby",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationControl",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:0bef96f4ef718731c08b52607ad96a54608a2686d1ad264173c97f796b7b3aed",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "normal-payment-mode"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationConfiguration",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:21eaa2370c57625962be21c93b254104387f9509f1fe88333aceb9345332e1f8",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "effective"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationVerdict",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:9606b485005dcfc6e60f9625ed928628040ef8f08aa59cc6bb76e1e84c0b2b54",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "scoped-functional-test"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationMethod",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:2b74fb9d6f6368ef521985c796a4f26d2e21d7164597dfa2e2b2646dc5ccd109",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "nexus-option-a"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationSourceFamily",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "e5e759fffe3d2ea15fae7ea0b7d0d80f49fab7e5a341aa46998a523a9240bef1",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        }
+      ],
+      "request_id": "synthetic:veritas:nexus-option-checkout",
+      "schema_version": "3.0"
+    },
+    "synthetic:veritas:nexus-opt-full-program": {
+      "operations": [
+        {
+          "evidence": {
+            "content": "D001 SYNTHETIC | veritas-nexus-option-full-a | Synthetic payment institution. Report nexus-option-full-a for checkout control checkout-standby states effective, method scoped-functional-test.",
+            "kind": "observed",
+            "metadata": {
+              "synthetic": true
+            },
+            "record": {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-option-full-a",
+              "excerpt": "D001 SYNTHETIC | veritas-nexus-option-full-a | Synthetic payment institution. Report nexus-option-full-a for checkout control checkout-standby states effective, method scoped-functional-test.",
+              "locator": "synthetic:d001:fixture/veritas-nexus-option-full-a",
+              "schema_version": "1.0",
+              "source_fingerprint": {
+                "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+              },
+              "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "previous_id": null,
+          "reason": "Record attributed fixture bytes",
+          "source_times": {
+            "modified_at": "2026-02-10T12:00:00Z",
+            "published_at": "2026-02-10T12:00:00Z",
+            "retrieved_at": "2026-02-10T13:00:00Z"
+          },
+          "type": "evidence_recorded"
+        },
+        {
+          "entity": {
+            "additional_types": [],
+            "record": {
+              "entity_id": "synthetic:veritas:attestation-nexus-option-full-a",
+              "label": null,
+              "schema_version": "1.0",
+              "type_id": "https://aion.example/cybersecurity/ControlEffectivenessEvidence"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Register typed fixture entity",
+          "type": "entity_registered"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:cda999fd83a977c4df10c636ef31d4cb88fb433847f62b1069f876e26268a120",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "synthetic:veritas:attestation-nexus-option-full-a"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/identifier",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:af2c473096b7a0fb2f333018931814d4177b64f47e51509b51ba6260a45a8407",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assumption-checkout-boundary",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationAddressesAssumption",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:4fb3dbae868570c27bca2766b80a94f714fc35d6215ade1be7acdbce6f518ef6",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assessment-checkout",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationForExposure",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:51a9c92cf0a47331c6037890ae89efd5df31fa129b6ad89eae11e61b25074169",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationRelease",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:2bb0c1e9179a69d9996a5d56f4b1fdcf8919500975510d5b1f609ed748434fdf",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:control-checkout-standby",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationControl",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:709c9a80856db79e74108a136e7285630999db7dd0d7e769867d60331e87b157",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "normal-payment-mode"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationConfiguration",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:e13909d37e4b4eabb87b25078ef8ffe077e13998a696aab60b3c2b181e097018",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "effective"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationVerdict",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:9093fba456dfe5a37ebc988775b33a70052ab8fcd9480855bb5621a23c99cf55",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "scoped-functional-test"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationMethod",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:96dfab170ba674e2a752e6f3e8a18f76a1da018b7e3b93bc873df8a04a6325d0",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-a"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "nexus-option-full-a"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationSourceFamily",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "721bbd638a98434e4ab58a4d800ead263f7d274cb5b3476b2eb6a41f0143cc9d",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-a"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-a",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-a",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-a",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "evidence": {
+            "content": "D001 SYNTHETIC | veritas-nexus-option-full-b | Synthetic payment institution. Report nexus-option-full-b for nexus-b control checkout-standby states effective, method scoped-functional-test.",
+            "kind": "observed",
+            "metadata": {
+              "synthetic": true
+            },
+            "record": {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-option-full-b",
+              "excerpt": "D001 SYNTHETIC | veritas-nexus-option-full-b | Synthetic payment institution. Report nexus-option-full-b for nexus-b control checkout-standby states effective, method scoped-functional-test.",
+              "locator": "synthetic:d001:fixture/veritas-nexus-option-full-b",
+              "schema_version": "1.0",
+              "source_fingerprint": {
+                "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+              },
+              "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "previous_id": null,
+          "reason": "Record attributed fixture bytes",
+          "source_times": {
+            "modified_at": "2026-02-10T12:00:00Z",
+            "published_at": "2026-02-10T12:00:00Z",
+            "retrieved_at": "2026-02-10T13:00:00Z"
+          },
+          "type": "evidence_recorded"
+        },
+        {
+          "entity": {
+            "additional_types": [],
+            "record": {
+              "entity_id": "synthetic:veritas:attestation-nexus-option-full-b",
+              "label": null,
+              "schema_version": "1.0",
+              "type_id": "https://aion.example/cybersecurity/ControlEffectivenessEvidence"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Register typed fixture entity",
+          "type": "entity_registered"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:16a225d834abbe3d3502a464092f8340f60bc59878bf0dbea48b2da49a658255",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "synthetic:veritas:attestation-nexus-option-full-b"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/identifier",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:fa63fb5e5e3b8bcb9e7d9f4ceabef19bd357efd12bda7ee96f7bd85b95abd5ab",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assumption-checkout-boundary",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationAddressesAssumption",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:15b959978c0a4ca7c5a3675e2a09c775b0832044f37f24e76a29835abafb5e93",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assessment-nexus-b",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationForExposure",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:c8572949f6a8c8332c6c85412e1f27933403d6be6a6b6c1ad49ca2856a655838",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationRelease",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:f3afef96d8307a0fbc85868c6a72260086064c3afb47c438748759e469a79b8c",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:control-checkout-standby",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationControl",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:36b0f6a6b7fb7388e0cbd59044a784eaa2ea2e294ea5d64993ccf4db5141f89f",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "normal-payment-mode"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationConfiguration",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:d45fb61e9f8774a21c7242edbaa23684e78de4115d785a2056821959d259c683",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "effective"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationVerdict",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:d0ce3dc51898e0fffe97d0283f1c22f19f9a46a0ac8408843adcf2d0c0b32b2b",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "scoped-functional-test"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationMethod",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:bf835160eff1231306c5a35f3fa9d0549f43142a8a244a43e37cd8d9639fd00a",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-full-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "nexus-option-full-b"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationSourceFamily",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "ecca09863db9327bdb832d2310849cefbaa9ecacd06d0b519b953fa0536d96e6",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-full-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-full-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-full-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-full-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        }
+      ],
+      "request_id": "synthetic:veritas:nexus-option-full",
+      "schema_version": "3.0"
+    },
+    "synthetic:veritas:nexus-opt-secondary": {
+      "operations": [
+        {
+          "evidence": {
+            "content": "D001 SYNTHETIC | veritas-nexus-option-b | Synthetic payment institution. Report nexus-option-b for nexus-b control checkout-standby states effective, method scoped-functional-test.",
+            "kind": "observed",
+            "metadata": {
+              "synthetic": true
+            },
+            "record": {
+              "evidence_id": "synthetic:d001:evidence-veritas-nexus-option-b",
+              "excerpt": "D001 SYNTHETIC | veritas-nexus-option-b | Synthetic payment institution. Report nexus-option-b for nexus-b control checkout-standby states effective, method scoped-functional-test.",
+              "locator": "synthetic:d001:fixture/veritas-nexus-option-b",
+              "schema_version": "1.0",
+              "source_fingerprint": {
+                "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+              },
+              "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+              "source_record_id": "synthetic:d001:record-veritas-nexus-option-b"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "previous_id": null,
+          "reason": "Record attributed fixture bytes",
+          "source_times": {
+            "modified_at": "2026-02-10T12:00:00Z",
+            "published_at": "2026-02-10T12:00:00Z",
+            "retrieved_at": "2026-02-10T13:00:00Z"
+          },
+          "type": "evidence_recorded"
+        },
+        {
+          "entity": {
+            "additional_types": [],
+            "record": {
+              "entity_id": "synthetic:veritas:attestation-nexus-option-b",
+              "label": null,
+              "schema_version": "1.0",
+              "type_id": "https://aion.example/cybersecurity/ControlEffectivenessEvidence"
+            }
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Register typed fixture entity",
+          "type": "entity_registered"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:2f778fbbe827d4f23a426020be35efb3590ffe98eabbb03ab2a49b86781ee372",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "synthetic:veritas:attestation-nexus-option-b"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/identifier",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:0379344dccf9350b13bd8051da2020202072d252287d88b991fa6d6d6d39a2ba",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assumption-checkout-boundary",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationAddressesAssumption",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:a192ea0aace202f11ae5427ee757b17c4d2a92ab93a6a2ac5d3569255b0fa392",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:assessment-nexus-b",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationForExposure",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:68473d170045b0bb5aad75fe783ba2c0934868077e5484bec32f4c67286941a3",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "d001:version:431886364c1c521e409060cabc1f4e95fb37245d169354d1ce199d2b089aace5",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationRelease",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:8d4bd1a23ed9352babc2969f459a8243c8e01c2f17f5c849ee7e906f514c849c",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "entity_id": "synthetic:veritas:control-checkout-standby",
+                  "kind": "entity"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationControl",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:40541e8edf1e658c569b347eedb67e36a1da5fc2ed3c22e76e1720cc8873fdc4",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "normal-payment-mode"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationConfiguration",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:e0193d94b05e5841be2fe2e4ab1a202f484b0bdd76939dab81746a8d91a9e318",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "effective"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationVerdict",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:6b838994ac2862ce5b0d4742025d6e1366e861d9d9837da4acfcc5a278876871",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "scoped-functional-test"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationMethod",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        },
+        {
+          "claim": {
+            "observation": {
+              "metadata": {},
+              "record": {
+                "claim_id": "d001:claim:985dbc3ff75d33203a35f78c0437ab9d071c80f56fd834396cd25fc37ad98fca",
+                "contradiction_ids": [],
+                "derivation_ids": [],
+                "epistemic_status": "reported",
+                "evidence_ids": [
+                  "synthetic:d001:evidence-veritas-nexus-option-b"
+                ],
+                "extraction_method": "synthetic-structured-observation",
+                "object": {
+                  "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                  "kind": "literal",
+                  "value": "nexus-option-b"
+                },
+                "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                "predicate_id": "https://aion.example/cybersecurity/attestationSourceFamily",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "181a4d6c8ce8986c23200cdd266d686f486152cba6b639e9e178234ab4b358cf",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-option-b"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-option-b",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-option-b",
+                "subject_id": "synthetic:veritas:attestation-nexus-option-b",
+                "transaction_time": {
+                  "recorded_at": "2026-02-10T00:00:00Z",
+                  "superseded_at": null
+                },
+                "valid_time": {
+                  "end": null,
+                  "kind": "known",
+                  "start": "2026-02-10T12:00:00Z"
+                }
+              }
+            },
+            "source_times": {
+              "modified_at": "2026-02-10T12:00:00Z",
+              "published_at": "2026-02-10T12:00:00Z",
+              "retrieved_at": "2026-02-10T13:00:00Z"
+            },
+            "validity": null
+          },
+          "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+          "reason": "Record attributed fixture claim",
+          "type": "claim_recorded"
+        }
+      ],
+      "request_id": "synthetic:veritas:nexus-option-secondary",
+      "schema_version": "3.0"
+    }
+  },
+  "proposed_changes": {
+    "synthetic:veritas:nexus-simulate-removing-shared-review": {
+      "combined_id": "synthetic:veritas:nexus-combined-main",
+      "transaction": {
+        "operations": [
+          {
+            "claim_id": "d001:claim:ef0598b07e9613c7f6381bf4c9c226a11b0200d707833e4741439ece4f9fa45e",
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Synthetic review withdrew the selected assertion.",
+            "type": "claim_retracted"
+          },
+          {
+            "claim_id": "d001:claim:eea24383c63959f07e2b8a4557addac0ac8f0e981838d950d100685e61e2140f",
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Synthetic review withdrew the selected assertion.",
+            "type": "claim_retracted"
+          }
+        ],
+        "request_id": "synthetic:veritas:nexus-hypothesis-omit",
+        "schema_version": "3.0"
+      }
+    },
+    "synthetic:veritas:nexus-simulate-review-trigger": {
+      "combined_id": "synthetic:veritas:nexus-combined-unapproved",
+      "transaction": {
+        "operations": [
+          {
+            "evidence": {
+              "content": "D001 SYNTHETIC | veritas-nexus-planned-change-review | Synthetic payment institution. Synthetic scoped assurance record planned-change-review explicitly reports confirmed.",
+              "kind": "observed",
+              "metadata": {
+                "synthetic": true
+              },
+              "record": {
+                "evidence_id": "synthetic:d001:evidence-veritas-nexus-planned-change-review",
+                "excerpt": "D001 SYNTHETIC | veritas-nexus-planned-change-review | Synthetic payment institution. Synthetic scoped assurance record planned-change-review explicitly reports confirmed.",
+                "locator": "synthetic:d001:fixture/veritas-nexus-planned-change-review",
+                "schema_version": "1.0",
+                "source_fingerprint": {
+                  "content_sha256": "89d16af489783c3db48bdc27f3834f5d06e128bf2a6885ebe0e34d73ebc730a8",
+                  "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-planned-change-review"
+                },
+                "source_id": "synthetic:d001:source-veritas-nexus-planned-change-review",
+                "source_record_id": "synthetic:d001:record-veritas-nexus-planned-change-review"
+              }
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "previous_id": null,
+            "reason": "Record attributed fixture bytes",
+            "source_times": {
+              "modified_at": "2026-02-15T11:00:00Z",
+              "published_at": "2026-02-15T11:00:00Z",
+              "retrieved_at": "2026-02-15T12:00:00Z"
+            },
+            "type": "evidence_recorded"
+          },
+          {
+            "entity": {
+              "additional_types": [],
+              "record": {
+                "entity_id": "synthetic:veritas:nexus-witness-planned-change-review",
+                "label": null,
+                "schema_version": "1.0",
+                "type_id": "https://aion.example/cybersecurity/CombinedExposureEvidence"
+              }
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Register typed fixture entity",
+            "type": "entity_registered"
+          },
+          {
+            "claim": {
+              "observation": {
+                "metadata": {},
+                "record": {
+                  "claim_id": "d001:claim:9319385fa97e07e5b3f0733d1dd076c55dd17981a206b898b7cf7374ea70bd95",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-nexus-planned-change-review"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "synthetic:veritas:nexus-witness-planned-change-review"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/identifier",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "89d16af489783c3db48bdc27f3834f5d06e128bf2a6885ebe0e34d73ebc730a8",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-planned-change-review"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-nexus-planned-change-review",
+                  "source_record_id": "synthetic:d001:record-veritas-nexus-planned-change-review",
+                  "subject_id": "synthetic:veritas:nexus-witness-planned-change-review",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-02-15T11:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-15T11:00:00Z",
+                "published_at": "2026-02-15T11:00:00Z",
+                "retrieved_at": "2026-02-15T12:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          {
+            "claim": {
+              "observation": {
+                "metadata": {},
+                "record": {
+                  "claim_id": "d001:claim:319957b61f6968d2d2edd6a6e6fe8b1810b1bae827ce11ca7665f1e9700473d3",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-nexus-planned-change-review"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "entity_id": "synthetic:veritas:nexus-planned-assurance-scope",
+                    "kind": "entity"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessForCondition",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "89d16af489783c3db48bdc27f3834f5d06e128bf2a6885ebe0e34d73ebc730a8",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-planned-change-review"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-nexus-planned-change-review",
+                  "source_record_id": "synthetic:d001:record-veritas-nexus-planned-change-review",
+                  "subject_id": "synthetic:veritas:nexus-witness-planned-change-review",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-02-15T11:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-15T11:00:00Z",
+                "published_at": "2026-02-15T11:00:00Z",
+                "retrieved_at": "2026-02-15T12:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          {
+            "claim": {
+              "observation": {
+                "metadata": {},
+                "record": {
+                  "claim_id": "d001:claim:eeb09484be51f4dcd97b4af1b15a831a2113f5a53ed88f50fb57cbcacf10aa53",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-nexus-planned-change-review"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "planned-change-review"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessFamily",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "89d16af489783c3db48bdc27f3834f5d06e128bf2a6885ebe0e34d73ebc730a8",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-planned-change-review"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-nexus-planned-change-review",
+                  "source_record_id": "synthetic:d001:record-veritas-nexus-planned-change-review",
+                  "subject_id": "synthetic:veritas:nexus-witness-planned-change-review",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-02-15T11:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-15T11:00:00Z",
+                "published_at": "2026-02-15T11:00:00Z",
+                "retrieved_at": "2026-02-15T12:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          },
+          {
+            "claim": {
+              "observation": {
+                "metadata": {},
+                "record": {
+                  "claim_id": "d001:claim:1ebe95c6b728dd69faf70f74398f501711bd586a02606af7ffc31884378a11df",
+                  "contradiction_ids": [],
+                  "derivation_ids": [],
+                  "epistemic_status": "reported",
+                  "evidence_ids": [
+                    "synthetic:d001:evidence-veritas-nexus-planned-change-review"
+                  ],
+                  "extraction_method": "synthetic-structured-observation",
+                  "object": {
+                    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+                    "kind": "literal",
+                    "value": "confirmed"
+                  },
+                  "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+                  "predicate_id": "https://aion.example/cybersecurity/witnessDisposition",
+                  "schema_version": "1.0",
+                  "source_fingerprint": {
+                    "content_sha256": "89d16af489783c3db48bdc27f3834f5d06e128bf2a6885ebe0e34d73ebc730a8",
+                    "snapshot_id": "synthetic:d001:snapshot-veritas-nexus-planned-change-review"
+                  },
+                  "source_id": "synthetic:d001:source-veritas-nexus-planned-change-review",
+                  "source_record_id": "synthetic:d001:record-veritas-nexus-planned-change-review",
+                  "subject_id": "synthetic:veritas:nexus-witness-planned-change-review",
+                  "transaction_time": {
+                    "recorded_at": "2026-02-10T00:00:00Z",
+                    "superseded_at": null
+                  },
+                  "valid_time": {
+                    "end": null,
+                    "kind": "known",
+                    "start": "2026-02-15T11:00:00Z"
+                  }
+                }
+              },
+              "source_times": {
+                "modified_at": "2026-02-15T11:00:00Z",
+                "published_at": "2026-02-15T11:00:00Z",
+                "retrieved_at": "2026-02-15T12:00:00Z"
+              },
+              "validity": null
+            },
+            "ontology_version": "https://aion.example/cybersecurity/nexus-v1",
+            "reason": "Record attributed fixture claim",
+            "type": "claim_recorded"
+          }
+        ],
+        "request_id": "synthetic:veritas:nexus-hypothesis-introduce",
+        "schema_version": "3.0"
+      }
+    }
+  },
+  "scope": "Only these release-owned synthetic defensive simulations are available through the demo API."
+}

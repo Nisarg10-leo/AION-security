@@ -1,0 +1,100 @@
+{
+  "admission_policy": "sentinel:review-policy:1",
+  "built_on": "72bdcbfcfc61e1ba62e59b06562754ec4b898a03",
+  "business_constraints": {
+    "actions": [
+      {
+        "estimated_cost_units": 110,
+        "estimated_downtime_minutes": 15,
+        "option_id": "synthetic:veritas:nexus-opt-checkout"
+      },
+      {
+        "estimated_cost_units": 140,
+        "estimated_downtime_minutes": 25,
+        "option_id": "synthetic:veritas:nexus-opt-secondary"
+      },
+      {
+        "estimated_cost_units": 900,
+        "estimated_downtime_minutes": 120,
+        "option_id": "synthetic:veritas:nexus-opt-full-program"
+      }
+    ],
+    "compatible_pairs": [
+      [
+        "synthetic:veritas:nexus-opt-checkout",
+        "synthetic:veritas:nexus-opt-secondary"
+      ]
+    ],
+    "downtime_model": "parallel",
+    "max_cost_units": 1000,
+    "max_downtime_minutes": 45,
+    "required_assessment_ids": [
+      "synthetic:veritas:nexus-combined-main",
+      "synthetic:veritas:assessment-checkout"
+    ]
+  },
+  "change_ids": [
+    "synthetic:veritas:nexus-simulate-removing-shared-review",
+    "synthetic:veritas:nexus-simulate-review-trigger"
+  ],
+  "commit_ids": {
+    "1": "synthetic:veritas:nexus-initial",
+    "2": "synthetic:veritas:nexus-institution",
+    "3": "synthetic:veritas:nexus-members",
+    "4": "synthetic:veritas:nexus-grounded",
+    "5": "synthetic:veritas:sentinel-record-independent-advisories",
+    "6": "synthetic:veritas:sentinel-admit-10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+    "7": "synthetic:veritas:sentinel-withdraw-d4b8c76e099ac7a8e68cbb9d7d399dfd00e46c02eb27c12fa85398cbebc60d3b",
+    "8": "synthetic:veritas:nexus-alternate",
+    "9": "synthetic:veritas:nexus-first-withdrawal",
+    "10": "synthetic:veritas:nexus-last-withdrawal",
+    "11": "synthetic:veritas:nexus-restore",
+    "12": "synthetic:veritas:nexus-contradiction",
+    "13": "synthetic:veritas:nexus-resolve-contradiction",
+    "14": "synthetic:veritas:nexus-standby",
+    "15": "synthetic:veritas:nexus-standby-withdrawn",
+    "16": "synthetic:veritas:nexus-real-control-withdrawn"
+  },
+  "cutoffs": {
+    "admitted": 6,
+    "alternate-condition": 8,
+    "contradiction": 12,
+    "first-withdrawal": 9,
+    "independent-findings": 3,
+    "initial": 1,
+    "institution": 2,
+    "last-withdrawal": 10,
+    "resolve-contradiction": 13,
+    "restore": 11,
+    "shared-control-withdrawn": 16,
+    "source-recorded": 5,
+    "source-withdrawn": 7,
+    "standby": 14,
+    "standby-withdrawn": 15,
+    "supported-condition": 4
+  },
+  "event_log_file_sha256": "491134cc2bc03b6304f9e70d4ffbd3d5036d2e039af2d74288f833aeab0ab8ca",
+  "live_model": false,
+  "ontology_fingerprint": "704a2b141fc4ceeb3ae6b83c311f54700e320ba0e1d8e032a81da9c2b9e74afc",
+  "option_ids": [
+    "synthetic:veritas:nexus-opt-checkout",
+    "synthetic:veritas:nexus-opt-full-program",
+    "synthetic:veritas:nexus-opt-secondary"
+  ],
+  "proposal_provider": "sentinel:fixture-provider:1",
+  "proposal_sha256": {
+    "S001": "433adc8ddb47bc97b966ce5e8bf6e7b0b44ec7ae4a931a82b32b61a50f3030b5",
+    "S002": "2b80e33d882c20d4d188ad07e7de80a20509479a8ab94b25ee484e9b47745dbd",
+    "S003": "f17526f75a6397bf40666c4e270786381e8788cb091b6244ec0fc031e258b0e8",
+    "S003-bytes": "5778b83a26cfbaceee15536583fdd24f528aaa1b81a06e17989bf7a9b4603e96",
+    "S004": "436ba4955727a111fb725e0ee84aac2ad21287719231f9f97ed510749ad92788",
+    "S005": "200710562d36639fb2a1e7f885c9230f97a236003a4e4645a8a112b7f822953e",
+    "S006": "a5a0c6009e267d607b5f34c7fc17ebcd4fe3df365f2c686dcaa633da7ed1f2c6"
+  },
+  "public_oracle_sha256": "238e92b915b7d12bd1d43e55352d3090257d7f27e6bc72176eeb392a309f7ec0",
+  "reviewed_interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+  "rule_fingerprint": "b4c1d079b30048523954042d361352a901279e3e971cd026accc2ce69bd29035",
+  "scenario": "sentinel-synthetic-checkout-v1",
+  "valid_at": "2026-02-15T12:00:00+00:00",
+  "validated_event_log_checksum": "bc20624e719274bd36f586c2e26a22dba275ad5a38fbbaaafe7ad1a8bb09c6ee"
+}

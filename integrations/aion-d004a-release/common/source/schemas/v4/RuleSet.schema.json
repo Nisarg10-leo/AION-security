@@ -1,0 +1,245 @@
+{
+  "$defs": {
+    "Atom": {
+      "additionalProperties": false,
+      "properties": {
+        "object": {
+          "discriminator": {
+            "mapping": {
+              "literal": "#/$defs/TypedLiteral",
+              "variable": "#/$defs/Variable"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Variable"
+            },
+            {
+              "$ref": "#/$defs/TypedLiteral"
+            }
+          ],
+          "title": "Object"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        },
+        "subject": {
+          "$ref": "#/$defs/Variable"
+        }
+      },
+      "required": [
+        "predicate_id",
+        "subject",
+        "object"
+      ],
+      "title": "Atom",
+      "type": "object"
+    },
+    "Rule": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "items": {
+            "$ref": "#/$defs/Atom"
+          },
+          "maxItems": 6,
+          "minItems": 1,
+          "title": "Body",
+          "type": "array"
+        },
+        "head": {
+          "$ref": "#/$defs/Atom"
+        },
+        "provenance": {
+          "minLength": 1,
+          "title": "Provenance",
+          "type": "string"
+        },
+        "rule_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "variables": {
+          "items": {
+            "$ref": "#/$defs/VariableType"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Variables",
+          "type": "array"
+        },
+        "version": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule_id",
+        "version",
+        "provenance",
+        "variables",
+        "body",
+        "head"
+      ],
+      "title": "Rule",
+      "type": "object"
+    },
+    "TypedLiteral": {
+      "additionalProperties": false,
+      "properties": {
+        "datatype": {
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#string",
+            "http://www.w3.org/2001/XMLSchema#boolean",
+            "http://www.w3.org/2001/XMLSchema#integer"
+          ],
+          "title": "Datatype",
+          "type": "string"
+        },
+        "kind": {
+          "const": "literal",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "datatype",
+        "value"
+      ],
+      "title": "TypedLiteral",
+      "type": "object"
+    },
+    "Variable": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "variable",
+          "title": "Kind",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "name"
+      ],
+      "title": "Variable",
+      "type": "object"
+    },
+    "VariableType": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Name",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "type_id"
+      ],
+      "title": "VariableType",
+      "type": "object"
+    }
+  },
+  "$id": "urn:aion:schema:v4:RuleSet",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "disabled_rule_ids": {
+      "default": [],
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "maxItems": 128,
+      "title": "Disabled Rule Ids",
+      "type": "array"
+    },
+    "domain_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Domain Id",
+      "type": "string"
+    },
+    "ontology_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Ontology Fingerprint",
+      "type": "string"
+    },
+    "ontology_version": {
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+      "title": "Ontology Version",
+      "type": "string"
+    },
+    "rule_set_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Rule Set Id",
+      "type": "string"
+    },
+    "rules": {
+      "items": {
+        "$ref": "#/$defs/Rule"
+      },
+      "maxItems": 128,
+      "title": "Rules",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "4.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "version": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "rule_set_id",
+    "version",
+    "domain_id",
+    "ontology_version",
+    "ontology_fingerprint",
+    "rules"
+  ],
+  "title": "RuleSet",
+  "type": "object"
+}

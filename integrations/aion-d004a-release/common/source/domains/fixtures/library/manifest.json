@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "adapter_id": "synthetic:library:fixture",
+  "adapter_version": "1.0.0",
+  "ontology_id": "https://example.test/aion/library/ontology",
+  "ontology_version": "https://example.test/aion/library/v1",
+  "format": "turtle",
+  "ontology_sha256": "b5d6d8b0a98383a0735a8d802c7c9b6e8576837d4c122a7062cfe6374031d5e7",
+  "synthetic": true
+}

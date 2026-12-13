@@ -1,0 +1,33 @@
+# Separate synthetic development reference. This vocabulary is never supplied to the generator.
+@prefix ref: <https://reference.example/aion/qualifier/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ref:ontology a owl:Ontology ; owl:versionIRI ref:v1 .
+ref:Participant a owl:Class .
+ref:QualifiedOccurrence a owl:Class .
+ref:ByEntity a owl:Class ; rdfs:subClassOf ref:QualifiedOccurrence .
+ref:ByInteger a owl:Class ; rdfs:subClassOf ref:QualifiedOccurrence .
+ref:ByBoolean a owl:Class ; rdfs:subClassOf ref:QualifiedOccurrence .
+ref:ByString a owl:Class ; rdfs:subClassOf ref:QualifiedOccurrence .
+
+ref:subject a owl:ObjectProperty ; rdfs:domain ref:QualifiedOccurrence ; rdfs:range ref:Participant .
+ref:object a owl:ObjectProperty ; rdfs:domain ref:QualifiedOccurrence ; rdfs:range ref:Participant .
+ref:entityQualifier a owl:ObjectProperty ; rdfs:domain ref:ByEntity ; rdfs:range ref:Participant .
+ref:integerQualifier a owl:DatatypeProperty ; rdfs:domain ref:ByInteger ; rdfs:range xsd:integer .
+ref:booleanQualifier a owl:DatatypeProperty ; rdfs:domain ref:ByBoolean ; rdfs:range xsd:boolean .
+ref:stringQualifier a owl:DatatypeProperty ; rdfs:domain ref:ByString ; rdfs:range xsd:string .
+
+ref:OccurrenceShape a sh:NodeShape ; sh:targetClass ref:QualifiedOccurrence ;
+    sh:property [ sh:path ref:subject ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ref:object ; sh:minCount 1 ; sh:maxCount 1 ] .
+ref:EntityShape a sh:NodeShape ; sh:targetClass ref:ByEntity ;
+    sh:property [ sh:path ref:entityQualifier ; sh:minCount 1 ; sh:maxCount 1 ] .
+ref:IntegerShape a sh:NodeShape ; sh:targetClass ref:ByInteger ;
+    sh:property [ sh:path ref:integerQualifier ; sh:minCount 1 ; sh:maxCount 1 ] .
+ref:BooleanShape a sh:NodeShape ; sh:targetClass ref:ByBoolean ;
+    sh:property [ sh:path ref:booleanQualifier ; sh:minCount 1 ; sh:maxCount 1 ] .
+ref:StringShape a sh:NodeShape ; sh:targetClass ref:ByString ;
+    sh:property [ sh:path ref:stringQualifier ; sh:minCount 1 ; sh:maxCount 1 ] .

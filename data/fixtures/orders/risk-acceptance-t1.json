@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "type": "RiskAcceptanceDecision",
+  "id": "DEC-004",
+  "time_label": "T1",
+  "decided_at": "2026-12-01T09:00:00Z",
+  "expires_at": "2026-12-31T23:59:59Z",
+  "status": "MITIGATED_UNDER_POLICY",
+  "service": "orders-api",
+  "asset": "orders-db",
+  "vulnerability": {"cve": "CVE-2025-64459", "cwe": "CWE-89", "package": "Django", "version": "5.2.7", "fixed_in": "5.2.8"},
+  "assumptions": [
+    {
+      "id": "ASM-004",
+      "statement": "cloudflare-waf-sqli-rule is active in front of orders-api",
+      "control": "cloudflare-waf-sqli-rule",
+      "service": "orders-api",
+      "required_status": "active"
+    }
+  ]
+}

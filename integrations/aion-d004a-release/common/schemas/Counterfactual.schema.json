@@ -1,0 +1,303 @@
+{
+  "$defs": {
+    "Alternative": {
+      "additionalProperties": false,
+      "properties": {
+        "addressed_assessments": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Addressed Assessments",
+          "type": "array"
+        },
+        "conditional_assumptions": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Conditional Assumptions",
+          "type": "array"
+        },
+        "cost_units": {
+          "maximum": 80000000000,
+          "minimum": 0,
+          "title": "Cost Units",
+          "type": "integer"
+        },
+        "downtime_minutes": {
+          "maximum": 80000000000,
+          "minimum": 0,
+          "title": "Downtime Minutes",
+          "type": "integer"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "options": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Options",
+          "type": "array"
+        },
+        "remaining_assessments": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Remaining Assessments",
+          "type": "array"
+        },
+        "uncertain_assessments": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Uncertain Assessments",
+          "type": "array"
+        },
+        "violations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Violations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "options",
+        "cost_units",
+        "downtime_minutes",
+        "addressed_assessments",
+        "remaining_assessments",
+        "uncertain_assessments",
+        "violations",
+        "conditional_assumptions",
+        "evidence"
+      ],
+      "title": "Alternative",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed At"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_revision": {
+          "minLength": 1,
+          "title": "Source Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_revision",
+        "observed_at"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "Exposure": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_supported": {
+          "title": "Applicability Supported",
+          "type": "boolean"
+        },
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "asset_relevance_supported": {
+          "title": "Asset Relevance Supported",
+          "type": "boolean"
+        },
+        "business_asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Business Asset Id",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "deployment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Deployment Id",
+          "type": "string"
+        },
+        "proof_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Proof Ids",
+          "type": "array"
+        },
+        "reasons": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "release_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Release Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "POTENTIAL_EXPOSURE",
+            "MITIGATED_UNDER_POLICY",
+            "INSUFFICIENT_EVIDENCE",
+            "CONFLICTING_EVIDENCE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "vulnerability_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Vulnerability Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "assessment_id",
+        "deployment_id",
+        "vulnerability_id",
+        "release_id",
+        "business_asset_id",
+        "status",
+        "applicability_supported",
+        "asset_relevance_supported",
+        "reasons",
+        "citations",
+        "proof_ids"
+      ],
+      "title": "Exposure",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "alternatives": {
+      "items": {
+        "$ref": "#/$defs/Alternative"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "initial_exposures": {
+      "items": {
+        "$ref": "#/$defs/Exposure"
+      },
+      "title": "Initial Exposures",
+      "type": "array"
+    },
+    "recommended": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Alternative"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "FEASIBLE",
+        "NO_FEASIBLE_OPTION"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "trusted_snapshot_preserved": {
+      "title": "Trusted Snapshot Preserved",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "status",
+    "initial_exposures",
+    "recommended",
+    "alternatives",
+    "trusted_snapshot_preserved"
+  ],
+  "title": "Counterfactual",
+  "type": "object"
+}

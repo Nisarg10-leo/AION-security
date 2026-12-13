@@ -1,0 +1,42 @@
+{
+  "query": {
+    "op": "compare_defensive_options",
+    "options": {
+      "actions": [
+        {
+          "estimated_cost_units": 110,
+          "estimated_downtime_minutes": 15,
+          "option_id": "synthetic:veritas:nexus-opt-checkout"
+        },
+        {
+          "estimated_cost_units": 140,
+          "estimated_downtime_minutes": 25,
+          "option_id": "synthetic:veritas:nexus-opt-secondary"
+        },
+        {
+          "estimated_cost_units": 900,
+          "estimated_downtime_minutes": 120,
+          "option_id": "synthetic:veritas:nexus-opt-full-program"
+        }
+      ],
+      "compatible_pairs": [
+        [
+          "synthetic:veritas:nexus-opt-checkout",
+          "synthetic:veritas:nexus-opt-secondary"
+        ]
+      ],
+      "downtime_model": "parallel",
+      "max_cost_units": 1000,
+      "max_downtime_minutes": 45,
+      "required_assessment_ids": [
+        "synthetic:veritas:nexus-combined-main",
+        "synthetic:veritas:assessment-checkout"
+      ]
+    },
+    "scope": {
+      "through_sequence": 16,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "sentinel.1"
+}

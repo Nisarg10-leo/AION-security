@@ -1,0 +1,574 @@
+{
+  "$defs": {
+    "ConditionReview": {
+      "additionalProperties": false,
+      "properties": {
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "condition_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Condition Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "CONFIRMED",
+            "REFUTED",
+            "CONFLICT",
+            "UNKNOWN"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "witness_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Witness Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "condition_id",
+        "status",
+        "witness_ids",
+        "citations"
+      ],
+      "title": "ConditionReview",
+      "type": "object"
+    },
+    "Context": {
+      "additionalProperties": false,
+      "properties": {
+        "ontology_fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Ontology Fingerprint",
+          "type": "string"
+        },
+        "ontology_version": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Ontology Version",
+          "type": "string"
+        },
+        "policy": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Policy",
+          "type": "string"
+        },
+        "rule_pin": {
+          "$ref": "#/$defs/RulePin"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "snapshot_fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Snapshot Fingerprint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scope",
+        "policy",
+        "ontology_version",
+        "ontology_fingerprint",
+        "rule_pin",
+        "snapshot_fingerprint"
+      ],
+      "title": "Context",
+      "type": "object"
+    },
+    "DecisionImpact": {
+      "additionalProperties": false,
+      "properties": {
+        "composition_requires_review": {
+          "title": "Composition Requires Review",
+          "type": "boolean"
+        },
+        "current_decision_status": {
+          "minLength": 1,
+          "title": "Current Decision Status",
+          "type": "string"
+        },
+        "decision_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Decision Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "decision_id",
+        "current_decision_status",
+        "composition_requires_review"
+      ],
+      "title": "DecisionImpact",
+      "type": "object"
+    },
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed At"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_revision": {
+          "minLength": 1,
+          "title": "Source Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_revision",
+        "observed_at"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    },
+    "Exposure": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_supported": {
+          "title": "Applicability Supported",
+          "type": "boolean"
+        },
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "asset_relevance_supported": {
+          "title": "Asset Relevance Supported",
+          "type": "boolean"
+        },
+        "business_asset_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Business Asset Id",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "deployment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Deployment Id",
+          "type": "string"
+        },
+        "proof_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Proof Ids",
+          "type": "array"
+        },
+        "reasons": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "release_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Release Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "POTENTIAL_EXPOSURE",
+            "MITIGATED_UNDER_POLICY",
+            "INSUFFICIENT_EVIDENCE",
+            "CONFLICTING_EVIDENCE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "vulnerability_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Vulnerability Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "assessment_id",
+        "deployment_id",
+        "vulnerability_id",
+        "release_id",
+        "business_asset_id",
+        "status",
+        "applicability_supported",
+        "asset_relevance_supported",
+        "reasons",
+        "citations",
+        "proof_ids"
+      ],
+      "title": "Exposure",
+      "type": "object"
+    },
+    "FindingProof": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_proof_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Applicability Proof Ids",
+          "type": "array"
+        },
+        "assessment_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "vulnerability_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Vulnerability Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "assessment_id",
+        "vulnerability_id",
+        "applicability_proof_ids",
+        "evidence"
+      ],
+      "title": "FindingProof",
+      "type": "object"
+    },
+    "JointProof": {
+      "additionalProperties": false,
+      "properties": {
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/EvidenceRef"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "condition_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Condition Id",
+          "type": "string"
+        },
+        "requirement_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "source_families": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Source Families",
+          "type": "array"
+        },
+        "witness_ids": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+            "type": "string"
+          },
+          "title": "Witness Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "requirement_id",
+        "condition_id",
+        "witness_ids",
+        "source_families",
+        "citations"
+      ],
+      "title": "JointProof",
+      "type": "object"
+    },
+    "RulePin": {
+      "additionalProperties": false,
+      "properties": {
+        "fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Fingerprint",
+          "type": "string"
+        },
+        "rule_set_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Rule Set Id",
+          "type": "string"
+        },
+        "version": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rule_set_id",
+        "version",
+        "fingerprint"
+      ],
+      "title": "RulePin",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "through_sequence": {
+          "maximum": 100000000,
+          "minimum": 1,
+          "title": "Through Sequence",
+          "type": "integer"
+        },
+        "valid_at": {
+          "format": "date-time",
+          "title": "Valid At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_at",
+        "through_sequence"
+      ],
+      "title": "Scope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "applicability_proofs": {
+      "maxItems": 2,
+      "minItems": 2,
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/FindingProof"
+        },
+        {
+          "$ref": "#/$defs/FindingProof"
+        }
+      ],
+      "title": "Applicability Proofs",
+      "type": "array"
+    },
+    "asset_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Asset Id",
+      "type": "string"
+    },
+    "combined_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Combined Id",
+      "type": "string"
+    },
+    "condition_reviews": {
+      "items": {
+        "$ref": "#/$defs/ConditionReview"
+      },
+      "title": "Condition Reviews",
+      "type": "array"
+    },
+    "configuration": {
+      "minLength": 1,
+      "title": "Configuration",
+      "type": "string"
+    },
+    "context": {
+      "$ref": "#/$defs/Context"
+    },
+    "dependent_decisions": {
+      "items": {
+        "$ref": "#/$defs/DecisionImpact"
+      },
+      "title": "Dependent Decisions",
+      "type": "array"
+    },
+    "deployment_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Deployment Id",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRef"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "findings": {
+      "maxItems": 2,
+      "minItems": 2,
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/Exposure"
+        },
+        {
+          "$ref": "#/$defs/Exposure"
+        }
+      ],
+      "title": "Findings",
+      "type": "array"
+    },
+    "joint_proofs": {
+      "items": {
+        "$ref": "#/$defs/JointProof"
+      },
+      "title": "Joint Proofs",
+      "type": "array"
+    },
+    "ledger_snapshot_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Ledger Snapshot Fingerprint",
+      "type": "string"
+    },
+    "proof_ids": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Proof Ids",
+      "type": "array"
+    },
+    "reason": {
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "nexus.1",
+      "default": "nexus.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE",
+        "MITIGATED_UNDER_POLICY",
+        "INSUFFICIENT_EVIDENCE",
+        "CONFLICTING_EVIDENCE",
+        "NOT_ESTABLISHED"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "combined_id",
+    "status",
+    "context",
+    "ledger_snapshot_fingerprint",
+    "deployment_id",
+    "asset_id",
+    "configuration",
+    "findings",
+    "applicability_proofs",
+    "condition_reviews",
+    "joint_proofs",
+    "proof_ids",
+    "evidence",
+    "dependent_decisions",
+    "reason"
+  ],
+  "title": "CombinedAssessment",
+  "type": "object"
+}

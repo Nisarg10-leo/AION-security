@@ -1,0 +1,28 @@
+{
+  "schemas": {
+    "status": "PASS",
+    "instances_validated": 357
+  },
+  "core": {
+    "status": "PASS",
+    "adapters": {
+      "d001_adapter": {
+        "cortex_outcome": "VALIDATED",
+        "facts_validated": true
+      },
+      "veritas_adapter": {
+        "cortex_outcome": "VALIDATED",
+        "facts_validated": true
+      }
+    },
+    "v3_transactions_committed": [
+      "01-initial-ingestion.json",
+      "02-evidence-correction.json",
+      "03-withdrawal-and-rejection.json",
+      "04-duplicate-delivery.json",
+      "05a-veritas-baseline.json",
+      "05b-same-scope-contradiction.json",
+      "06-unresolved-and-unsupported.json"
+    ]
+  }
+}

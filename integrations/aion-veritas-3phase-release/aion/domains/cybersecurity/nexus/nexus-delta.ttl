@@ -1,0 +1,53 @@
+@prefix d: <https://aion.example/cybersecurity/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# NEXUS additive local ontology.
+d:nexusEligibleMember a owl:ObjectProperty ; rdfs:domain d:ExposureAssessment ; rdfs:range d:BusinessAsset .
+d:CombinedExposureAssessment a owl:Class ; rdfs:subClassOf d:IdentifiedThing .
+d:combinedFirst a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:ExposureAssessment .
+d:combinedSecond a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:ExposureAssessment .
+d:combinedDeployment a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:Deployment .
+d:combinedAsset a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:BusinessAsset .
+d:combinedConfiguration a owl:DatatypeProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range xsd:string .
+d:combinedProtectiveControl a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:SecurityControl .
+d:combinedAffectsDecision a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:RiskAcceptanceDecision .
+d:combinedSupportedBy a owl:ObjectProperty ; rdfs:domain d:CombinedExposureAssessment ; rdfs:range d:JointExposureRequirement .
+d:NexusCombinedExposureAssessmentShape a sh:NodeShape ; sh:targetClass d:CombinedExposureAssessment ;
+  sh:property [ sh:path d:combinedFirst ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:combinedSecond ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:combinedDeployment ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:combinedAsset ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:combinedConfiguration ; sh:minCount 1 ; sh:maxCount 1 ] .
+d:JointExposureRequirement a owl:Class ; rdfs:subClassOf d:IdentifiedThing .
+d:jointForAssessment a owl:ObjectProperty ; rdfs:domain d:JointExposureRequirement ; rdfs:range d:CombinedExposureAssessment .
+d:jointFirst a owl:ObjectProperty ; rdfs:domain d:JointExposureRequirement ; rdfs:range d:ExposureAssessment .
+d:jointSecond a owl:ObjectProperty ; rdfs:domain d:JointExposureRequirement ; rdfs:range d:ExposureAssessment .
+d:jointCondition a owl:ObjectProperty ; rdfs:domain d:JointExposureRequirement ; rdfs:range d:ExposureCondition .
+d:jointHasWitness a owl:ObjectProperty ; rdfs:domain d:JointExposureRequirement ; rdfs:range d:CombinedExposureEvidence .
+d:NexusJointExposureRequirementShape a sh:NodeShape ; sh:targetClass d:JointExposureRequirement ;
+  sh:property [ sh:path d:jointForAssessment ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:jointFirst ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:jointSecond ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:jointCondition ; sh:minCount 1 ; sh:maxCount 1 ] .
+d:ExposureCondition a owl:Class ; rdfs:subClassOf d:IdentifiedThing .
+d:conditionDeployment a owl:ObjectProperty ; rdfs:domain d:ExposureCondition ; rdfs:range d:Deployment .
+d:conditionAsset a owl:ObjectProperty ; rdfs:domain d:ExposureCondition ; rdfs:range d:BusinessAsset .
+d:conditionConfiguration a owl:DatatypeProperty ; rdfs:domain d:ExposureCondition ; rdfs:range xsd:string .
+d:conditionKind a owl:DatatypeProperty ; rdfs:domain d:ExposureCondition ; rdfs:range xsd:string .
+d:conditionHasWitness a owl:ObjectProperty ; rdfs:domain d:ExposureCondition ; rdfs:range d:CombinedExposureEvidence .
+d:NexusExposureConditionShape a sh:NodeShape ; sh:targetClass d:ExposureCondition ;
+  sh:property [ sh:path d:conditionDeployment ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:conditionAsset ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:conditionConfiguration ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:conditionKind ; sh:minCount 1 ; sh:maxCount 1 ] .
+d:CombinedExposureEvidence a owl:Class ; rdfs:subClassOf d:IdentifiedThing .
+d:witnessForCondition a owl:ObjectProperty ; rdfs:domain d:CombinedExposureEvidence ; rdfs:range d:ExposureCondition .
+d:witnessFamily a owl:DatatypeProperty ; rdfs:domain d:CombinedExposureEvidence ; rdfs:range xsd:string .
+d:witnessDisposition a owl:DatatypeProperty ; rdfs:domain d:CombinedExposureEvidence ; rdfs:range xsd:string .
+d:NexusCombinedExposureEvidenceShape a sh:NodeShape ; sh:targetClass d:CombinedExposureEvidence ;
+  sh:property [ sh:path d:witnessForCondition ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:witnessFamily ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path d:witnessDisposition ; sh:maxCount 1 ] .

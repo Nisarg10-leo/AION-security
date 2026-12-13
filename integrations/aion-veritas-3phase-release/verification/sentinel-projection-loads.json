@@ -1,0 +1,72 @@
+[
+  {
+    "cutoff": "supported-condition",
+    "scope": "fd7a6f29f9d0155a19edde431989035ced87214e6df7be4c4667e9fa98e316d1",
+    "ledger": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+    "reasoning": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+    "wire_sha256": "cf6ce9f762e5b9aae5ef60b41d94ecd7ca450649184ac7d112b85965da6382d1",
+    "nodes": 87,
+    "edges": 144,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "admitted",
+    "scope": "1c864d4a529812f5913b3752ae361683b2be031d7efa5ac416900c5742ca4fe2",
+    "ledger": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+    "reasoning": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+    "wire_sha256": "580a0a23b7be4ad62a65443b3a29ab7b0313cf685afde700619edbeccf401a7c",
+    "nodes": 124,
+    "edges": 222,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "source-withdrawn",
+    "scope": "d31087836e07322a4478d0595735aad9ede9012f78ff5389615eae45a0d6c339",
+    "ledger": "c720f1898e5a1814fbe0e306d1a47ae74b6db724b00d90b359c2eca2fd86644a",
+    "reasoning": "c720f1898e5a1814fbe0e306d1a47ae74b6db724b00d90b359c2eca2fd86644a",
+    "wire_sha256": "3d26a69d5976194ca24662ca41614adde4d589695f24a67c5c8fdcc901fc9afa",
+    "nodes": 89,
+    "edges": 145,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "last-withdrawal",
+    "scope": "30fba809a8a60d322260fcefc90049864f1be84dc06674224b1459c02dd3b0ca",
+    "ledger": "43eaf6194e27e829bf20a7d95713c013f05146c6c6b03a9ec3f41dfe800c9469",
+    "reasoning": "43eaf6194e27e829bf20a7d95713c013f05146c6c6b03a9ec3f41dfe800c9469",
+    "wire_sha256": "ac5adabed2edbbbb838986b4ef28477a08fefb1b2ba38599fecf35114fde495f",
+    "nodes": 18,
+    "edges": 23,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "standby",
+    "scope": "c7fb44334a05a6a6b069d0d01bfdcf49191688c93553254a0014d83c8b9bd462",
+    "ledger": "0d0502250a9f3c9cfb185a4a0b335592c855c679bfaa9e9d8ce2e696cc37f0f7",
+    "reasoning": "0d0502250a9f3c9cfb185a4a0b335592c855c679bfaa9e9d8ce2e696cc37f0f7",
+    "wire_sha256": "5c90f7cad32b2c35a1fd9642a5cd767b46cf4ad6862732ee67bc1b54520d6fa4",
+    "nodes": 89,
+    "edges": 145,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "standby-withdrawn",
+    "scope": "b78f80c95a59d96439de4c63711c9b700f0bdfcfdbb8d6a87ac2632531ac39cf",
+    "ledger": "db2d83b6168dc37819f4db76ea2a75482308b8c95e5655b43cbc4321d4d2ad5b",
+    "reasoning": "db2d83b6168dc37819f4db76ea2a75482308b8c95e5655b43cbc4321d4d2ad5b",
+    "wire_sha256": "553c891c4ee2788057f527c2dc65c7874850eaa4cae1fdf6efa5625f3e2483e8",
+    "nodes": 89,
+    "edges": 145,
+    "foreign_edges": 0
+  },
+  {
+    "cutoff": "shared-control-withdrawn",
+    "scope": "c7cf7da78c58efd964eeb1293abd899db5255bce169eaa815825582e58dd97d5",
+    "ledger": "118fc15e4a3e61114b7f1e287f8e0eadd2c876f140ad15a720ec702f779d2bac",
+    "reasoning": "118fc15e4a3e61114b7f1e287f8e0eadd2c876f140ad15a720ec702f779d2bac",
+    "wire_sha256": "61685a76c931f10d4396cfd7cca79a8007fedad6471d119379211bd566af78b1",
+    "nodes": 89,
+    "edges": 145,
+    "foreign_edges": 0
+  }
+]

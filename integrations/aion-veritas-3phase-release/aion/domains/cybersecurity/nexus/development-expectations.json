@@ -1,0 +1,35 @@
+{
+  "scope": "Public synthetic engineering expectations. Independently authored by scenario, separate from the measured proofs.",
+  "main_at_cutoff": {
+    "3": "NOT_ESTABLISHED",
+    "4": "MITIGATED_UNDER_POLICY",
+    "5": "MITIGATED_UNDER_POLICY",
+    "6": "MITIGATED_UNDER_POLICY",
+    "7": "INSUFFICIENT_EVIDENCE",
+    "8": "MITIGATED_UNDER_POLICY",
+    "9": "CONFLICTING_EVIDENCE",
+    "10": "MITIGATED_UNDER_POLICY",
+    "11": "MITIGATED_UNDER_POLICY",
+    "12": "MITIGATED_UNDER_POLICY",
+    "13": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE"
+  },
+  "guard_at_cutoff": {
+    "4": "ACTIVE",
+    "7": "HELD_FOR_REVIEW",
+    "8": "ACTIVE",
+    "11": "RETIRED",
+    "12": "ACTIVE"
+  },
+  "new_hypothetical": {
+    "before": "INSUFFICIENT_EVIDENCE",
+    "after": "SUPPORTED_COMBINED_POTENTIAL_EXPOSURE",
+    "gate": "BLOCK_UNDER_MODELED_POLICY",
+    "has_dependent_decisions": false
+  },
+  "portfolio": {
+    "cost_units": 250,
+    "downtime_parallel_minutes": 25,
+    "downtime_serial_minutes": 40,
+    "without_approved_pair": "NO_FEASIBLE_OPTION"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "5.0",
+  "proposals": [
+    {
+      "operations": [],
+      "mappings": []
+    },
+    {
+      "operations": [
+        {
+          "op": "add_datatype_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        {
+          "op": "add_object_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "https://example.test/aion/library/Branch"
+        },
+        {
+          "op": "add_object_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "https://example.test/aion/library/ReferenceBook"
+        },
+        {
+          "op": "add_class",
+          "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+        }
+      ],
+      "mappings": [
+        {
+          "semantic_key": "qualified",
+          "representation": {
+            "kind": "qualified",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+          }
+        }
+      ]
+    },
+    {
+      "operations": [
+        {
+          "op": "add_constraint",
+          "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "op": "add_constraint",
+          "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "op": "add_constraint",
+          "class_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "op": "add_datatype_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        {
+          "op": "add_object_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "https://example.test/aion/library/Branch"
+        },
+        {
+          "op": "add_object_property",
+          "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+          "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+          "range": "https://example.test/aion/library/ReferenceBook"
+        },
+        {
+          "op": "add_class",
+          "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+        }
+      ],
+      "mappings": [
+        {
+          "semantic_key": "qualified",
+          "representation": {
+            "kind": "qualified",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3"
+          }
+        }
+      ]
+    }
+  ],
+  "incomplete": false,
+  "reason": null
+}

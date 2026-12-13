@@ -1,0 +1,47 @@
+{
+  "schema_version": "veritas.1",
+  "query": {
+    "op": "evaluate_defensive_options",
+    "scope": {
+      "valid_at": "2026-02-15T12:00:00Z",
+      "through_sequence": 4
+    },
+    "request": {
+      "actions": [
+        {
+          "option_id": "synthetic:veritas:option-full-remediation",
+          "estimated_cost_units": 900,
+          "estimated_downtime_minutes": 120
+        },
+        {
+          "option_id": "synthetic:veritas:option-restore-checkout",
+          "estimated_cost_units": 110,
+          "estimated_downtime_minutes": 15
+        },
+        {
+          "option_id": "synthetic:veritas:option-restore-processor",
+          "estimated_cost_units": 140,
+          "estimated_downtime_minutes": 25
+        },
+        {
+          "option_id": "synthetic:veritas:option-cheap-unverified",
+          "estimated_cost_units": 20,
+          "estimated_downtime_minutes": 5
+        }
+      ],
+      "required_assessment_ids": [
+        "synthetic:veritas:assessment-checkout",
+        "synthetic:veritas:assessment-processor"
+      ],
+      "max_cost_units": 1000,
+      "max_downtime_minutes": 150,
+      "downtime_model": "parallel",
+      "compatible_pairs": [
+        [
+          "synthetic:veritas:option-restore-checkout",
+          "synthetic:veritas:option-restore-processor"
+        ]
+      ]
+    }
+  }
+}

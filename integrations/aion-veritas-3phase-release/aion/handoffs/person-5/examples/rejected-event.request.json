@@ -1,0 +1,11 @@
+{
+  "accepted_request_id": "unapproved:fixture-event",
+  "analytical": null,
+  "change_id": null,
+  "op": "replay_event",
+  "schema_version": "dashboard.1",
+  "state": {
+    "scenario": "prevent",
+    "sequence": 2
+  }
+}

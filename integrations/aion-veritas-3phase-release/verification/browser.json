@@ -1,0 +1,14 @@
+{
+  "tested_url": "http://127.0.0.1:8765/",
+  "actual_browser_interactions": 8,
+  "live_prevent_status": "BLOCK_UNDER_MODELED_POLICY",
+  "live_portfolio": [
+    250,
+    25
+  ],
+  "live_analyst_status": "REVIEW_REQUIRED",
+  "graph": "SENTINEL and D004-B loaded",
+  "client_reset": true,
+  "offline_fallback": true,
+  "fallback_external_resources": 0
+}

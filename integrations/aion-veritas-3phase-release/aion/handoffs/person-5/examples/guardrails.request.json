@@ -1,0 +1,11 @@
+{
+  "accepted_request_id": null,
+  "analytical": null,
+  "change_id": null,
+  "op": "guardrails",
+  "schema_version": "dashboard.1",
+  "state": {
+    "scenario": "prevent",
+    "sequence": 5
+  }
+}

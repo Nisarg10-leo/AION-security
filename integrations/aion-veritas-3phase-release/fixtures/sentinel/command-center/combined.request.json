@@ -1,0 +1,10 @@
+{
+  "query": {
+    "op": "list_combined_assessments",
+    "scope": {
+      "through_sequence": 6,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "sentinel.1"
+}

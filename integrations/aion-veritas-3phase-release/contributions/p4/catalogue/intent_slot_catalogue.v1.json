@@ -1,0 +1,302 @@
+{
+  "catalogue_version": "person4-d004a.v1",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "authoritative_pins": {
+    "policy": "veritas:scoped-decision:1",
+    "ontology_version": "https://aion.example/cybersecurity/veritas-v1",
+    "ontology_fingerprint": "6d7bd6b3e8c68c20656d201d915f9bc97c8389ed8ed2ae5f08284a9217fb810e",
+    "rule_set_id": "cybersecurity:veritas",
+    "rule_version": "1",
+    "rule_pin_fingerprint": "800fd43c3fc4a46e5f036b332f7ef739e56abe907bada1a48e6859ec17b6dae2"
+  },
+  "intents": [
+    {
+      "intent_id": "assess_exposure",
+      "display_name": "Assess exposure",
+      "description": "Assess scoped vulnerability exposure for a deployment, finding, canonical release, business asset, and configuration at a definite valid time and ledger commit cutoff.",
+      "target_contract": "veritas.1",
+      "target_schema": "Request.schema.json#/$defs/AssessmentRequest",
+      "target_op": "assess_exposure",
+      "mandatory_slots": [
+        {
+          "name": "assessment_id_or_tuple",
+          "description": "Exact typed ExposureAssessment ID, or the complete 5-tuple (deployment, finding, release, asset, configuration) resolving uniquely to one assessment ID.",
+          "required_components": [
+            "deployment",
+            "finding",
+            "release",
+            "asset",
+            "configuration"
+          ],
+          "resolves_to_field": "query.assessment_id"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant with explicit UTC offset.",
+          "resolves_to_field": "query.scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Exact integer ledger commit cutoff (>= 1).",
+          "resolves_to_field": "query.scope.through_sequence"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Missing or unpinned valid_at or through_sequence",
+        "Partial 5-tuple without exact assessment_id",
+        "Ambiguous package ecosystem (e.g., PyPI vs npm), configuration, or service name",
+        "Conflicting user-supplied tuple attributes vs registered assessment"
+      ]
+    },
+    {
+      "intent_id": "assess_risk_decision",
+      "display_name": "Review risk decision",
+      "description": "Review a recorded risk acceptance decision under a pinned policy/rule version and explicit bitemporal scope.",
+      "target_contract": "veritas.1",
+      "target_schema": "Request.schema.json#/$defs/DecisionRequest",
+      "target_op": "assess_risk_decision",
+      "mandatory_slots": [
+        {
+          "name": "decision_id",
+          "description": "Stable canonical RiskAcceptanceDecision ID.",
+          "resolves_to_field": "query.decision_id"
+        },
+        {
+          "name": "policy_rule_version",
+          "description": "Pinned policy identifier and/or SYNAPSE rule set version.",
+          "resolves_to_field": "context_pin.policy_and_rule_version"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant with explicit UTC offset.",
+          "resolves_to_field": "query.scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Exact integer ledger commit cutoff (>= 1).",
+          "resolves_to_field": "query.scope.through_sequence"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Missing decision_id or ambiguous label-only decision reference",
+        "Missing or unpinned policy/rule version",
+        "Unsupported policy or rule version pin",
+        "Missing or unavailable valid_at or through_sequence"
+      ]
+    },
+    {
+      "intent_id": "explain_decision_change",
+      "display_name": "Explain decision change",
+      "description": "Compare a recorded risk decision across two historical ledger cutoffs at the same definite world-valid instant.",
+      "target_contract": "veritas.1",
+      "target_schema": "Request.schema.json#/$defs/ChangesRequest",
+      "target_op": "explain_decision_change",
+      "mandatory_slots": [
+        {
+          "name": "decision_id",
+          "description": "Stable canonical RiskAcceptanceDecision ID (required by ChangesRequest when op=explain_decision_change).",
+          "resolves_to_field": "query.decision_id"
+        },
+        {
+          "name": "before_sequence",
+          "description": "Earlier integer ledger commit cutoff (1 <= before_sequence <= through_sequence).",
+          "resolves_to_field": "query.before_sequence"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Later integer ledger commit cutoff (>= before_sequence).",
+          "resolves_to_field": "query.scope.through_sequence"
+        },
+        {
+          "name": "valid_at",
+          "description": "Single definite RFC 3339 world-valid instant shared across both cutoffs.",
+          "resolves_to_field": "query.scope.valid_at"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Missing decision_id (note: list_affected_decisions omits decision_id, explain_decision_change requires it)",
+        "Only one cutoff supplied instead of two historical cutoffs",
+        "Invalid cutoff ordering (before_sequence > through_sequence)",
+        "Two different world-valid instants supplied for a same-valid-time comparison"
+      ]
+    },
+    {
+      "intent_id": "explain_guardrail",
+      "display_name": "Explain a guardrail",
+      "description": "Look up a PREVENT guardrail version, its invariant, asset, evidence, expiry, and lifecycle state using an approved change ID, scope, and stable guardrail ID or immutable revision digest.",
+      "target_contract": "dashboard.1",
+      "target_schema": "DashboardRequest.schema.json",
+      "target_op": "guardrails",
+      "mandatory_slots": [
+        {
+          "name": "change_id",
+          "description": "Approved PREVENT catalog change ID.",
+          "resolves_to_field": "change_id"
+        },
+        {
+          "name": "guardrail_id_or_revision",
+          "description": "Stable guardrail_id (guardrail:<sha256>) or immutable revision_fingerprint (64-hex sha256).",
+          "resolves_to_field": "adapter_selector.guardrail_id_or_revision"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant for freshness/expiry evaluation.",
+          "resolves_to_field": "adapter_selector.scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "PREVENT replay sequence cutoff (2..4096 for dashboard facade, >= 1 for lifecycle).",
+          "resolves_to_field": "state.sequence"
+        }
+      ],
+      "optional_slots": [
+        "scenario"
+      ],
+      "contract_note": "DashboardRequest.schema.json natively carries schema_version='dashboard.1', op='guardrails', change_id, and state={scenario, sequence}. It does not define guardrail_id, revision_fingerprint, or valid_at fields. Person 4 emits the valid DashboardRequest plus a typed adapter_selector for PREVENT lifecycle filtering without inventing undocumented fields on DashboardRequest.",
+      "abstention_conditions": [
+        "Missing approved change_id or unapproved/out-of-catalog change",
+        "Missing both guardrail_id and revision_fingerprint",
+        "Conflicting change_id and guardrail_id/revision_fingerprint",
+        "Missing valid_at or through_sequence"
+      ]
+    },
+    {
+      "intent_id": "evaluate_proposed_change",
+      "display_name": "Evaluate proposed change",
+      "description": "Evaluate an explicit allowlisted proposed change from the approved PREVENT catalog under a definite bitemporal scope.",
+      "target_contract": "prevent.1",
+      "target_schema": "GateRequest.schema.json",
+      "target_op": "gate",
+      "mandatory_slots": [
+        {
+          "name": "change_id",
+          "description": "Exact approved catalog entry change_id from prevent.1 catalog.",
+          "resolves_to_field": "change_id"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant.",
+          "resolves_to_field": "scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Exact integer ledger commit cutoff (>= 1).",
+          "resolves_to_field": "scope.through_sequence"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Proposed change is outside the approved prevent.1 catalog (UNSUPPORTED)",
+        "Ambiguous change description matching multiple catalog entries",
+        "Missing or unpinned valid_at or through_sequence"
+      ]
+    },
+    {
+      "intent_id": "reconstruct_historical_assessment",
+      "display_name": "Reconstruct history",
+      "description": "Reconstruct a recorded risk decision and its assessment exactly as of a definite world-valid instant and historical ledger commit cutoff.",
+      "target_contract": "veritas.1",
+      "target_schema": "Request.schema.json#/$defs/DecisionRequest",
+      "target_op": "reconstruct_historical_assessment",
+      "mandatory_slots": [
+        {
+          "name": "decision_id",
+          "description": "Stable canonical RiskAcceptanceDecision ID.",
+          "resolves_to_field": "query.decision_id"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant.",
+          "resolves_to_field": "query.scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Exact historical integer ledger commit cutoff (>= 1).",
+          "resolves_to_field": "query.scope.through_sequence"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Missing decision_id or ambiguous service reference",
+        "Missing or unpinned world-valid time (valid_at)",
+        "Missing or unavailable historical ledger cutoff (through_sequence)"
+      ]
+    },
+    {
+      "intent_id": "evaluate_defensive_options",
+      "display_name": "Compare mitigations",
+      "description": "Compare bounded in-memory defensive options against distinct required exposure assessments under explicit cost, downtime, downtime-model, and compatibility constraints.",
+      "target_contract": "veritas.1",
+      "target_schema": "Request.schema.json#/$defs/OptionsRequest",
+      "target_op": "evaluate_defensive_options",
+      "mandatory_slots": [
+        {
+          "name": "required_assessment_ids",
+          "description": "1 to 16 distinct canonical ExposureAssessment IDs representing distinct modeled scopes.",
+          "resolves_to_field": "query.request.required_assessment_ids"
+        },
+        {
+          "name": "actions",
+          "description": "1 to 8 distinct RemediationOption entries with option_id, estimated_cost_units, and estimated_downtime_minutes.",
+          "resolves_to_field": "query.request.actions"
+        },
+        {
+          "name": "max_cost_units",
+          "description": "Non-negative integer maximum cost bound with explicit cost units (mandatory even for single option).",
+          "resolves_to_field": "query.request.max_cost_units"
+        },
+        {
+          "name": "max_downtime_minutes",
+          "description": "Non-negative integer maximum downtime bound normalized to minutes (mandatory even for single option).",
+          "resolves_to_field": "query.request.max_downtime_minutes"
+        },
+        {
+          "name": "downtime_model",
+          "description": "Scheduling model for combining option downtimes: 'serial' or 'parallel'.",
+          "resolves_to_field": "query.request.downtime_model"
+        },
+        {
+          "name": "compatible_pairs",
+          "description": "Explicitly declared compatible option pairs when combining/comparing 2+ options.",
+          "resolves_to_field": "query.request.compatible_pairs"
+        },
+        {
+          "name": "valid_at",
+          "description": "Definite RFC 3339 world-valid instant.",
+          "resolves_to_field": "query.scope.valid_at"
+        },
+        {
+          "name": "through_sequence",
+          "description": "Exact integer ledger commit cutoff (>= 1).",
+          "resolves_to_field": "query.scope.through_sequence"
+        }
+      ],
+      "optional_slots": [],
+      "abstention_conditions": [
+        "Missing cost limit, downtime limit, or missing units",
+        "Missing downtime_model (serial vs parallel)",
+        "Missing per-option cost or downtime estimate",
+        "Multiple candidate options requested together without compatibility declaration",
+        "Duplicate assessment scopes or unknown option/assessment IDs",
+        "Conflicting evidence on required assessments if flagged in scope context"
+      ]
+    }
+  ],
+  "auxiliary_contract_operations": [
+    {
+      "op": "list_affected_decisions",
+      "target_contract": "veritas.1",
+      "note": "Supported in Request.schema.json (ChangesRequest with decision_id=null) for portfolio-wide change listing across two cutoffs; distinct from explain_decision_change which requires a single decision_id."
+    }
+  ],
+  "edge_case_categories": [
+    "ambiguous_identity",
+    "missing_prerequisite",
+    "unsupported_proposed_change",
+    "conflicting_reports",
+    "missing_business_constraints"
+  ]
+}

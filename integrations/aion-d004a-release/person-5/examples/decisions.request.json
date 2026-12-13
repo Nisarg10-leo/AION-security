@@ -1,0 +1,11 @@
+{
+  "accepted_request_id": null,
+  "analytical": null,
+  "change_id": null,
+  "op": "decisions",
+  "schema_version": "dashboard.1",
+  "state": {
+    "scenario": "veritas",
+    "sequence": 3
+  }
+}

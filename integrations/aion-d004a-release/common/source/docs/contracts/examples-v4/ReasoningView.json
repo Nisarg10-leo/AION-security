@@ -1,0 +1,633 @@
+{
+  "schema_version": "4.0",
+  "state": "COMPLETE",
+  "context": {
+    "domain_id": "library",
+    "ontology_version": "https://example.test/aion/library/synapse-v1",
+    "ontology_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+    "snapshot_fingerprint": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+    "through_sequence": 1,
+    "query": {
+      "schema_version": "3.0",
+      "known_at": null,
+      "through_sequence": 1,
+      "valid_at": "2026-01-10T00:00:00Z",
+      "unknown_mode": "exclude",
+      "ontology_version": "https://example.test/aion/library/synapse-v1"
+    },
+    "rule_pin": {
+      "rule_set_id": "library:reasoning",
+      "version": "1",
+      "fingerprint": "1d1ffd98fafa6156efa10d5e6fedc87f9f4f64d1647d771e4f406cfcf1605b49"
+    },
+    "trust": "accepted_and_reported",
+    "reconstruction": "pinned_rule_set"
+  },
+  "bases": [
+    {
+      "premise_id": "base:01d2feeecfed25ef74e77ab756cc12e189b69662e41c96b66cd63533a745dffa",
+      "claim_id": "library:backup-assertion",
+      "admission_event_id": "evt:53c25a62ee39f2bc7d8ae72a1c885ef54d9eba3371b09d710369dd453866f3f9",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/backup",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "reported",
+      "applicability": "definite",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:library:evidence-2",
+          "source_id": "synthetic:library:notebook-b",
+          "source_record_id": "entry-2",
+          "revision": "snapshot:fixture-snapshot-2"
+        }
+      ]
+    },
+    {
+      "premise_id": "base:226f0289aa4c24bca0b51c3d31c6a6d493c6b49d533e9af8605e57e7f6b3bc67",
+      "claim_id": "synthetic:library:claim-b",
+      "admission_event_id": "evt:60b3fba34134ba7a279d2c4ab056fd0e4cab24f6d264c5394cb627d499d17f30",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-b"
+        }
+      },
+      "status": "reported",
+      "applicability": "definite",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:library:evidence-2",
+          "source_id": "synthetic:library:notebook-b",
+          "source_record_id": "entry-2",
+          "revision": "snapshot:fixture-snapshot-2"
+        }
+      ]
+    },
+    {
+      "premise_id": "base:a06f3a96d35f0f04c37cb9e49d03c47f9fd429524c605162d5f0fd4315a61b74",
+      "claim_id": "library:isolated-assertion",
+      "admission_event_id": "evt:5e54b1415e2c5148e871b857c1e3c051c3c7c07f6df04d36ee0e2f0c3227b9cc",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/isolatedInput",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "reported",
+      "applicability": "definite",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:library:evidence-2",
+          "source_id": "synthetic:library:notebook-b",
+          "source_record_id": "entry-2",
+          "revision": "snapshot:fixture-snapshot-2"
+        }
+      ]
+    },
+    {
+      "premise_id": "base:b5033ff3b5ff6442fe92f2714101fe61f1ebfc106e6f7cc0454ebbee27be324d",
+      "claim_id": "synthetic:library:claim-literal",
+      "admission_event_id": "evt:46b2f24ffa92478c025fdcd008e87ad62d30402ee1b748b38b364ded63c93328",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/pageCount",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "128"
+        }
+      },
+      "status": "reported",
+      "applicability": "definite",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:library:evidence-1",
+          "source_id": "synthetic:library:notebook-a",
+          "source_record_id": "entry-1",
+          "revision": "snapshot:fixture-snapshot-1"
+        }
+      ]
+    },
+    {
+      "premise_id": "base:e9088add3ba1e1ab04ad1b2536c674b4fd3cef2b53e0d8ffa280441920dc659b",
+      "claim_id": "synthetic:library:claim-a",
+      "admission_event_id": "evt:93bcd47c47947c6a4992eb4e59548c73a65aa3386de63d8b95743166556a52e5",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "reported",
+      "applicability": "definite",
+      "evidence": [
+        {
+          "evidence_id": "synthetic:library:evidence-1",
+          "source_id": "synthetic:library:notebook-a",
+          "source_record_id": "entry-1",
+          "revision": "snapshot:fixture-snapshot-1"
+        },
+        {
+          "evidence_id": "synthetic:library:evidence-2",
+          "source_id": "synthetic:library:notebook-b",
+          "source_record_id": "entry-2",
+          "revision": "snapshot:fixture-snapshot-2"
+        }
+      ]
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusion_id": "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/decision",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "SUPPORTED",
+      "justification_ids": [
+        "why:1f7a667f5e4746e3e960b051e3e706b52d4ecd86537ecf48aef90071a3cda2f7",
+        "why:373e209119a3fddbfc43326775de2f5871114ebed50cb5302851aeaa68b39e59",
+        "why:8486ce6b8a5ea8d5c780d1eff281fba804c53d5d64975715d33cbd28e76f56eb"
+      ],
+      "qualification": "policy_qualified"
+    },
+    {
+      "conclusion_id": "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/followup",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "SUPPORTED",
+      "justification_ids": [
+        "why:2b9f33f3ab82168ccd2c63fb4e845b1d9fabebe547f9475e4939cefa14277c09",
+        "why:d45cb8f1dc78c81e0f0db18851dcd956af4f2c54efbd36967ac34069e5638f79"
+      ],
+      "qualification": "policy_qualified"
+    },
+    {
+      "conclusion_id": "fact:636cfc84b578a6e2eee2b941c19222e98a0905633477e027622f2e01bdd4c943",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/decision",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-b"
+        }
+      },
+      "status": "SUPPORTED",
+      "justification_ids": [
+        "why:492b07655a056998ee6ada645c2c1eb7aa5e83d74fc8ffc7a22ae4ffa2280738",
+        "why:861d290724ad689b6b3fda7dd990ecd1401e5c81591725b43d9aff15da49b341"
+      ],
+      "qualification": "policy_qualified"
+    },
+    {
+      "conclusion_id": "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/followup",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-b"
+        }
+      },
+      "status": "SUPPORTED",
+      "justification_ids": [
+        "why:daaec3e35f291009e298fcd530e3c27e7c352778524a5758a9202cf1d14f0ecb",
+        "why:ea994ddc306ca390699d6f80262eb2c2a4aa3de2ad8f6a7d94547be51cc7aac1"
+      ],
+      "qualification": "policy_qualified"
+    },
+    {
+      "conclusion_id": "fact:bda96879cc3733df0b677d528e34dba52174d2aa64224a0561a87786703f2e6a",
+      "fact": {
+        "predicate_id": "https://example.test/aion/library/isolatedOutput",
+        "subject_id": "synthetic:library:item",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        }
+      },
+      "status": "SUPPORTED",
+      "justification_ids": [
+        "why:29c2b742f313c41fae9a1af1404c680c12c53dd1db881ff89a02d36aa8dade5b"
+      ],
+      "qualification": "policy_qualified"
+    }
+  ],
+  "derivations": [
+    {
+      "derivation_id": "why:1f7a667f5e4746e3e960b051e3e706b52d4ecd86537ecf48aef90071a3cda2f7",
+      "conclusion_id": "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5",
+      "rule_id": "backup-path",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:01d2feeecfed25ef74e77ab756cc12e189b69662e41c96b66cd63533a745dffa"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        }
+      ],
+      "direct_evidence_ids": [
+        "synthetic:library:evidence-2"
+      ],
+      "cyclic_premise_ids": [],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:29c2b742f313c41fae9a1af1404c680c12c53dd1db881ff89a02d36aa8dade5b",
+      "conclusion_id": "fact:bda96879cc3733df0b677d528e34dba52174d2aa64224a0561a87786703f2e6a",
+      "rule_id": "isolated",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:a06f3a96d35f0f04c37cb9e49d03c47f9fd429524c605162d5f0fd4315a61b74"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        }
+      ],
+      "direct_evidence_ids": [
+        "synthetic:library:evidence-2"
+      ],
+      "cyclic_premise_ids": [],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:2b9f33f3ab82168ccd2c63fb4e845b1d9fabebe547f9475e4939cefa14277c09",
+      "conclusion_id": "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73",
+      "rule_id": "self",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73"
+      ],
+      "grounding": "recursive_or_nonminimal",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:373e209119a3fddbfc43326775de2f5871114ebed50cb5302851aeaa68b39e59",
+      "conclusion_id": "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5",
+      "rule_id": "cycle",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73"
+      ],
+      "grounding": "recursive_or_nonminimal",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:492b07655a056998ee6ada645c2c1eb7aa5e83d74fc8ffc7a22ae4ffa2280738",
+      "conclusion_id": "fact:636cfc84b578a6e2eee2b941c19222e98a0905633477e027622f2e01bdd4c943",
+      "rule_id": "cycle",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-b"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5"
+      ],
+      "grounding": "recursive_or_nonminimal",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:8486ce6b8a5ea8d5c780d1eff281fba804c53d5d64975715d33cbd28e76f56eb",
+      "conclusion_id": "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5",
+      "rule_id": "primary",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:e9088add3ba1e1ab04ad1b2536c674b4fd3cef2b53e0d8ffa280441920dc659b"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:b5033ff3b5ff6442fe92f2714101fe61f1ebfc106e6f7cc0454ebbee27be324d"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        },
+        {
+          "name": "z",
+          "value": {
+            "kind": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "128"
+          }
+        }
+      ],
+      "direct_evidence_ids": [
+        "synthetic:library:evidence-1",
+        "synthetic:library:evidence-2"
+      ],
+      "cyclic_premise_ids": [],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:861d290724ad689b6b3fda7dd990ecd1401e5c81591725b43d9aff15da49b341",
+      "conclusion_id": "fact:636cfc84b578a6e2eee2b941c19222e98a0905633477e027622f2e01bdd4c943",
+      "rule_id": "primary",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "base",
+          "reference_id": "base:226f0289aa4c24bca0b51c3d31c6a6d493c6b49d533e9af8605e57e7f6b3bc67"
+        },
+        {
+          "kind": "base",
+          "reference_id": "base:b5033ff3b5ff6442fe92f2714101fe61f1ebfc106e6f7cc0454ebbee27be324d"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-b"
+          }
+        },
+        {
+          "name": "z",
+          "value": {
+            "kind": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "128"
+          }
+        }
+      ],
+      "direct_evidence_ids": [
+        "synthetic:library:evidence-1",
+        "synthetic:library:evidence-2"
+      ],
+      "cyclic_premise_ids": [],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:d45cb8f1dc78c81e0f0db18851dcd956af4f2c54efbd36967ac34069e5638f79",
+      "conclusion_id": "fact:584d0152ba4da02e891ed8a14df8a919294a4cfdfb78e3d3ee702f4d1627fb73",
+      "rule_id": "cascade",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-a"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:337ddf84727dec917e11bb6dbcbe4e31e5f5ea853997731c9f3effca3d5deec5"
+      ],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:daaec3e35f291009e298fcd530e3c27e7c352778524a5758a9202cf1d14f0ecb",
+      "conclusion_id": "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5",
+      "rule_id": "cascade",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:636cfc84b578a6e2eee2b941c19222e98a0905633477e027622f2e01bdd4c943"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-b"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:636cfc84b578a6e2eee2b941c19222e98a0905633477e027622f2e01bdd4c943"
+      ],
+      "grounding": "rank_decreasing",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    },
+    {
+      "derivation_id": "why:ea994ddc306ca390699d6f80262eb2c2a4aa3de2ad8f6a7d94547be51cc7aac1",
+      "conclusion_id": "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5",
+      "rule_id": "self",
+      "rule_version": "1",
+      "rule_provenance": "synthetic controlled rule; fixture policy",
+      "premises": [
+        {
+          "kind": "conclusion",
+          "reference_id": "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "x",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:item"
+          }
+        },
+        {
+          "name": "y",
+          "value": {
+            "kind": "entity",
+            "entity_id": "synthetic:library:site-b"
+          }
+        }
+      ],
+      "direct_evidence_ids": [],
+      "cyclic_premise_ids": [
+        "fact:9572e12e626ae4f301f629301b5db5bf15ed4ef91241c2aed8ab35cc06cf0ce5"
+      ],
+      "grounding": "recursive_or_nonminimal",
+      "qualification": "policy_qualified",
+      "status": "SUPPORTED"
+    }
+  ],
+  "invalidated": [],
+  "affected_conclusion_ids": [],
+  "evaluated_components": 0,
+  "reused_components": 0,
+  "limitations": [
+    "Logical support under the pinned rule set; external truth and source independence are unassessed.",
+    "Rule approval history is not modeled; results are reconstructions under the explicit pin."
+  ]
+}

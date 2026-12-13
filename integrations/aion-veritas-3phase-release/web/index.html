@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070706">
+  <meta name="description" content="AION VERITAS traces cybersecurity findings, SBOM/CBOM dependencies, heuristic signals, and ontology-verified evidence graphs.">
+  <link rel="icon" href="/aion-mark.svg" type="image/svg+xml">
+  <title>AION VERITAS · Cyber Defense &amp; Provenance Engine</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="cyber-backdrop" aria-hidden="true">
+    <div class="cyber-grid"></div>
+    <div class="cyber-scanline"></div>
+  </div>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <section id="public-home" class="public-home">
+    <header class="public-header">
+      <a class="brand" href="#top" aria-label="AION home">
+        <span class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <ellipse class="mark-orbit mark-orbit-a" cx="20" cy="20" rx="14" ry="6.5"/>
+            <ellipse class="mark-orbit mark-orbit-b" cx="20" cy="20" rx="7.5" ry="14"/>
+            <path class="mark-axis" d="M20 4v6m0 20v6M4 20h6m20 0h6"/>
+            <path class="mark-diamond" d="m20 13.5 6.5 6.5-6.5 6.5-6.5-6.5z"/>
+            <circle class="mark-satellite" cx="31.5" cy="8.5" r="1.8"/>
+          </svg>
+        </span>
+        <span><strong>AION // VERITAS</strong><small>CYBER KNOWLEDGE &amp; PROVENANCE</small></span>
+      </a>
+      <nav class="public-nav" aria-label="Project information">
+        <a href="#system">Architecture</a>
+        <a href="#method">Pipeline</a>
+        <span class="telemetry-pill"><span class="pulse-dot"></span><span>CORE READY</span></span>
+        <button class="text-button" type="button" data-open-auth="login">Sign in <span aria-hidden="true">↗</span></button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <div class="hero-meta">
+            <span class="pulse-dot"></span>
+            <span>ONTOLOGY-GOVERNED SECURITY REASONING</span>
+            <span class="meta-rule"></span>
+            <span>ZERO-CLONE SANDBOX</span>
+          </div>
+          <p class="hero-kicker">Source-pinned evidence. Deterministic OSV intel. Traceable defense.</p>
+          <h1 id="hero-title">Security intel<br><em>with provenance.</em></h1>
+          <p class="hero-copy">Scan public GitHub repositories without rate-limit friction, correlate SBOM/CBOM dependencies against live OSV feeds, audit heuristic code risks, and persist an ontology-verified Neo4j knowledge graph.</p>
+          <div class="hero-actions">
+            <button class="liquid-button" type="button" data-open-auth="register">Launch command center <span aria-hidden="true">↗</span></button>
+            <button class="cyber-ghost-button" type="button" data-open-auth="login">Sign in</button>
+            <a class="underlined-link" href="#system">Inspect architecture <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <div class="pipeline-strip" aria-label="Verification pipeline stages">
+            <div class="strip-step"><span class="strip-code">01</span><span>GIT ARCHIVE</span></div>
+            <span class="strip-arrow" aria-hidden="true">→</span>
+            <div class="strip-step"><span class="strip-code">02</span><span>SBOM + OSV</span></div>
+            <span class="strip-arrow" aria-hidden="true">→</span>
+            <div class="strip-step"><span class="strip-code">03</span><span>AST SIGNALS</span></div>
+            <span class="strip-arrow" aria-hidden="true">→</span>
+            <div class="strip-step"><span class="strip-code">04</span><span>NEO4J GRAPH</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual hud-frame" aria-hidden="true">
+          <span class="hud-corner tl"></span>
+          <span class="hud-corner tr"></span>
+          <span class="hud-corner bl"></span>
+          <span class="hud-corner br"></span>
+          <div class="hud-top-bar">
+            <span>AION-SENSOR // RADAR-01</span>
+            <span class="hud-live"><span class="pulse-dot"></span>ACTIVE TELEMETRY</span>
+          </div>
+          <svg viewBox="0 0 640 540" role="presentation">
+            <defs>
+              <radialGradient id="core-glow">
+                <stop offset="0" stop-color="#c4a35a" stop-opacity=".28"/>
+                <stop offset=".55" stop-color="#8a6f35" stop-opacity=".1"/>
+                <stop offset="1" stop-color="#070706" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c4a35a" stop-opacity=".24"/>
+                <stop offset="1" stop-color="#c4a35a" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="path-glow">
+                <stop stop-color="#a88844" stop-opacity="0"/>
+                <stop offset=".5" stop-color="#d4b978" stop-opacity=".88"/>
+                <stop offset="1" stop-color="#9a7d3e" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <circle class="core-aura" cx="320" cy="270" r="190" fill="url(#core-glow)"/>
+            <circle class="radar-ring radar-ring-outer" cx="320" cy="270" r="220"/>
+            <circle class="radar-ring radar-ring-mid" cx="320" cy="270" r="158"/>
+            <circle class="radar-ring radar-ring-inner" cx="320" cy="270" r="96"/>
+            <g class="radar-sweep-group">
+              <path class="radar-sweep" d="M320 270 L320 50 A220 220 0 0 1 510 160 Z" fill="url(#sweep-grad)"/>
+              <line class="radar-beam" x1="320" y1="270" x2="320" y2="50"/>
+            </g>
+            <ellipse class="orbit orbit-a" cx="320" cy="270" rx="260" ry="122"/>
+            <ellipse class="orbit orbit-b" cx="320" cy="270" rx="190" ry="225"/>
+            <path class="data-path path-a" d="M96 154 C195 190 250 230 320 270"/>
+            <path class="data-path path-b" d="M545 148 C450 185 390 225 320 270"/>
+            <path class="data-path path-c" d="M108 395 C195 360 255 315 320 270"/>
+            <path class="data-path path-a" d="M532 392 C445 352 385 310 320 270"/>
+            <path class="data-path path-b" d="M320 62 L320 270"/>
+            <path class="data-path path-c" d="M320 478 L320 270"/>
+            <polygon class="core-shield" points="320,222 362,246 362,294 320,318 278,294 278,246"/>
+            <circle class="core-ring" cx="320" cy="270" r="64"/>
+            <circle class="node node-core" cx="320" cy="270" r="6"/>
+            <circle class="node node-one" cx="96" cy="154" r="5"/>
+            <circle class="node node-two" cx="545" cy="148" r="5"/>
+            <circle class="node node-three" cx="108" cy="395" r="5"/>
+            <circle class="node node-four" cx="532" cy="392" r="5"/>
+            <circle class="node node-five" cx="320" cy="62" r="5"/>
+            <circle class="node node-six" cx="320" cy="478" r="5"/>
+            <text class="graph-label" x="320" y="258">AION CORE</text>
+            <text class="graph-label label-b" x="320" y="294">ONTOLOGY</text>
+            <text class="graph-node-tag" x="96" y="136">GIT ARCHIVE</text>
+            <text class="graph-node-tag" x="545" y="130">OSV BATCH</text>
+            <text class="graph-node-tag" x="108" y="422">SBOM / CBOM</text>
+            <text class="graph-node-tag" x="532" y="418">NEO4J GRAPH</text>
+            <text class="graph-node-tag" x="320" y="42">SOURCE SIGNALS</text>
+            <text class="graph-node-tag" x="320" y="504">LOCAL LLM BRIEF</text>
+          </svg>
+          <span class="visual-coordinate coordinate-a">COMMIT PINNED // SHA-256</span>
+          <span class="visual-coordinate coordinate-b">SHACL VALIDATED // LIVE</span>
+        </div>
+      </section>
+
+      <section id="system" class="editorial-section">
+        <div class="section-index"><span>01</span><span>DEFENSE ARCHITECTURE</span></div>
+        <div class="section-body">
+          <h2>Built for verifiable security engineering.</h2>
+          <p>Every scan binds findings to an immutable Git commit, content digest, OSV advisory revision, and SHACL-checked Neo4j graph — never black-box guesses.</p>
+          <div class="capability-grid">
+            <article class="cyber-prop-card">
+              <div class="prop-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 3 27 8v8c0 7-4.7 11.8-11 13-6.3-1.2-11-6-11-13V8z"/><path d="m11.5 16 3 3 6-6"/></svg>
+              </div>
+              <h3>Rate-Limit-Free Ingest</h3>
+              <p>Resolves repository HEAD directly over Git read protocol and streams commit-pinned ZIP snapshots without exhausting GitHub REST limits.</p>
+            </article>
+            <article class="cyber-prop-card">
+              <div class="prop-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="5"/><path d="M16 2v6m0 16v6M2 16h6m16 0h6"/></svg>
+              </div>
+              <h3>Multi-Manifest &amp; OSV Batch</h3>
+              <p>Parses requirements, pyproject, uv.lock, poetry.lock, Pipfile.lock, package.json, package-lock, yarn, pnpm, SPDX, and CycloneDX SBOM/CBOM.</p>
+            </article>
+            <article class="cyber-prop-card">
+              <div class="prop-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M5 9h22M5 16h15M5 23h22"/><circle cx="24" cy="16" r="3"/></svg>
+              </div>
+              <h3>Heuristic Source Signals</h3>
+              <p>Prioritizes core source files for private key markers, leaked tokens, insecure TLS, shell boundaries, XSS sinks, SQL interpolation, and weak crypto.</p>
+            </article>
+            <article class="cyber-prop-card">
+              <div class="prop-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><circle cx="8" cy="9" r="3"/><circle cx="24" cy="9" r="3"/><circle cx="16" cy="24" r="3"/><path d="M10.5 11 14.5 21.5M21.5 11 17.5 21.5M11 9h10"/></svg>
+              </div>
+              <h3>Neo4j Provenance Graph</h3>
+              <p>Stores RDF/ontology-validated relationships linking repositories, manifests, dependencies, advisories, source files, and cryptographic assets.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="method" class="editorial-section method-section">
+        <div class="section-index"><span>02</span><span>SCAN PIPELINE</span></div>
+        <div class="section-body">
+          <h2>From public URL to full security telemetry.</h2>
+          <div class="method-grid">
+            <ol class="method-list">
+              <li><span>01</span><div><strong>Resolve immutable commit</strong><p>Pins the default branch via read-only Git protocol and reads a bounded commit ZIP archive in memory without executing code.</p></div></li>
+              <li><span>02</span><div><strong>Parse manifests &amp; lockfiles</strong><p>Extracts direct and transitive dependencies, SHA-256 digests, Git blob IDs, and sanitized CycloneDX CBOM inventories.</p></div></li>
+              <li><span>03</span><div><strong>Batch-query OSV intelligence</strong><p>Matches exact PyPI and npm releases against OSV in batch and attaches fixed-version candidates and authoritative links.</p></div></li>
+              <li><span>04</span><div><strong>Audit source &amp; persist graph</strong><p>Reviews prioritized source files with explainable heuristics, writes the ontology-checked Neo4j graph, and renders review-only LLM guidance.</p></div></li>
+            </ol>
+            <aside class="terminal-prop" aria-label="Sample scan telemetry preview">
+              <div class="terminal-bar"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span><span class="terminal-title">aion-scanner // telemetry</span></div>
+              <pre class="terminal-code">$ aion assess https://github.com/owner/app
+[01] HEAD resolved   → commit 9f4c2a1b8e07 (main)
+[02] Archive ingest  → 1.8 MB verified · 0 API calls
+[03] Manifest parse  → package-lock.json · 142 deps
+[04] OSV querybatch  → 3 Affected · 2 fixes found
+[05] Source signals  → 80 files · 4 review leads
+[06] Neo4j ontology  → 418 nodes · 612 edges OK</pre>
+            </aside>
+          </div>
+          <div class="scope-note"><span aria-hidden="true">ℹ</span><p>CBOM assets are inventoried using allowlisted safe fields only; raw key material and secrets are never persisted to Neo4j or sent to external APIs or models.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="public-footer">
+      <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><ellipse class="mark-orbit mark-orbit-a" cx="20" cy="20" rx="14" ry="6.5"/><ellipse class="mark-orbit mark-orbit-b" cx="20" cy="20" rx="7.5" ry="14"/><path class="mark-diamond" d="m20 13.5 6.5 6.5-6.5 6.5-6.5-6.5z"/></svg></span><strong>AION // VERITAS</strong></a>
+      <span>Evidence remains attached to every security decision.</span>
+      <button class="text-button" type="button" data-open-auth="login">Enter workspace <span aria-hidden="true">↗</span></button>
+    </footer>
+  </section>
+
+  <section id="auth-screen" class="auth-screen" hidden>
+    <div class="auth-topline">
+      <a class="brand" href="#top" data-return-home>
+        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><ellipse class="mark-orbit mark-orbit-a" cx="20" cy="20" rx="14" ry="6.5"/><ellipse class="mark-orbit mark-orbit-b" cx="20" cy="20" rx="7.5" ry="14"/><path class="mark-diamond" d="m20 13.5 6.5 6.5-6.5 6.5-6.5-6.5z"/></svg></span>
+        <span><strong>AION // VERITAS</strong><small>LOCAL COMMAND CENTER</small></span>
+      </a>
+      <button class="text-button" type="button" data-return-home>← Project home</button>
+    </div>
+    <main class="auth-layout">
+      <section class="auth-intro">
+        <p class="eyebrow">ENCRYPTED LOCAL VAULT</p>
+        <h1 id="auth-title">Welcome back.</h1>
+        <p id="auth-intro-copy">Sign in to launch repository scans, inspect vulnerability graphs, and review decision assurance.</p>
+        <div class="auth-note"><span aria-hidden="true">🛡</span><p>Your account, salted scrypt credentials, and scan history stay inside the local AION SQLite &amp; Neo4j runtime.</p></div>
+      </section>
+      <section class="auth-form-region" aria-label="Account access">
+        <div class="auth-tabs" role="tablist" aria-label="Account access">
+          <button class="auth-tab active" id="tab-login" role="tab" aria-selected="true" type="button" data-auth-mode="login">Sign in</button>
+          <button class="auth-tab" id="tab-register" role="tab" aria-selected="false" type="button" data-auth-mode="register">Create account</button>
+        </div>
+        <form id="auth-form" autocomplete="on">
+          <label id="name-field" hidden>Display name<input name="display_name" autocomplete="name" maxlength="80" placeholder="Security Analyst"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="320" required placeholder="analyst@local.aion"></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" minlength="12" maxlength="256" required placeholder="••••••••••••"><span class="field-hint" id="password-hint">Use your AION local account password.</span></label>
+          <button class="liquid-button auth-submit" id="auth-submit" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="auth-message" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-privacy">AION stores salted scrypt password hashes only. No credentials or tokens leave localhost.</p>
+      </section>
+    </main>
+  </section>
+
+  <div class="layout" id="workspace" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#repository">
+        <span class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <ellipse class="mark-orbit mark-orbit-a" cx="20" cy="20" rx="14" ry="6.5"/>
+            <ellipse class="mark-orbit mark-orbit-b" cx="20" cy="20" rx="7.5" ry="14"/>
+            <path class="mark-axis" d="M20 4v6m0 20v6M4 20h6m20 0h6"/>
+            <path class="mark-diamond" d="m20 13.5 6.5 6.5-6.5 6.5-6.5-6.5z"/>
+            <circle class="mark-satellite" cx="31.5" cy="8.5" r="1.7"/>
+          </svg>
+        </span>
+        <span><strong>AION // OPS</strong><small>CYBER COMMAND CENTER</small></span>
+      </a>
+      <p class="workspace-label">SECURITY WORKSPACE</p>
+      <nav class="nav" id="nav" aria-label="Workspace pages">
+        <a class="nav-link" href="#repository"><span class="nav-symbol" aria-hidden="true">◎</span>Repository scanner</a>
+        <a class="nav-link" href="#analysis"><span class="nav-symbol" aria-hidden="true">◈</span>Scan output</a>
+        <a class="nav-link" href="#history"><span class="nav-symbol" aria-hidden="true">↺</span>Scan history</a>
+        <a class="nav-link" href="#graph"><span class="nav-symbol" aria-hidden="true">◇</span>Knowledge graph</a>
+        <a class="nav-link" href="#scenario"><span class="nav-symbol" aria-hidden="true">◫</span>Scenario workbench</a>
+        <a class="nav-link" href="#prevent"><span class="nav-symbol" aria-hidden="true">⛨</span>Change assurance</a>
+        <a class="nav-link" href="#portfolio"><span class="nav-symbol" aria-hidden="true">⌁</span>Defensive options</a>
+        <a class="nav-link" href="#admission"><span class="nav-symbol" aria-hidden="true">＋</span>Evidence admission</a>
+        <a class="nav-link" href="#analyst"><span class="nav-symbol" aria-hidden="true">⌕</span>Analyst query</a>
+        <a class="nav-link" href="#engineering"><span class="nav-symbol" aria-hidden="true">≡</span>Engineering ledger</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="profile-link" href="#profile"><span class="avatar-mark" id="avatar-mark">A</span><span><strong id="sidebar-name">Account</strong><small id="sidebar-email"></small></span><span class="profile-arrow" aria-hidden="true">↗</span></a>
+        <div class="connection">
+          <span class="connection-dot"></span>
+          <span><strong id="connect">Connecting to Core</strong><small id="graph-connect">Neo4j ready on demand</small></span>
+        </div>
+        <div class="sidebar-footer-links">
+          <a class="offline-link" href="/offline">Offline demo <span aria-hidden="true">↗</span></a>
+          <button class="sign-out-link" id="sign-out" type="button">Sign out <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <div class="breadcrumb" id="scenario">AION // LOCAL WORKSPACE</div>
+          <h1 id="title">Project</h1>
+          <p class="subhead" id="context"></p>
+        </div>
+        <div class="top-actions" id="scenario-controls">
+          <label for="cutoff">Accepted snapshot<select id="cutoff"></select></label>
+          <button class="liquid-button button-compact" type="button" id="reset">Reset scenario</button>
+        </div>
+        <div class="topbar-telemetry" id="workspace-telemetry" aria-hidden="true">
+          <span class="telemetry-chip"><span class="pulse-dot"></span>ARCHIVE ENGINE</span>
+          <span class="telemetry-chip">OSV LIVE</span>
+          <span class="telemetry-chip" id="llm-pill">LLM CHECKING</span>
+        </div>
+      </header>
+      <div id="status" role="status" aria-live="polite"></div>
+      <section id="content" aria-label="Selected workspace page"></section>
+    </main>
+  </div>
+</body>
+</html>

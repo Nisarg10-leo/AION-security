@@ -1,0 +1,67 @@
+{
+  "inventory": [
+    {
+      "asset": "document-index",
+      "packages": [
+        {
+          "package": "pillow",
+          "versions": [
+            "9.5.0"
+          ]
+        }
+      ],
+      "service": "admin-preview"
+    },
+    {
+      "asset": "document-index",
+      "packages": [
+        {
+          "package": "pillow",
+          "versions": [
+            "9.5.0"
+          ]
+        },
+        {
+          "package": "requests",
+          "versions": [
+            "2.30.0"
+          ]
+        }
+      ],
+      "service": "app-inventory"
+    },
+    {
+      "asset": "employee-records",
+      "packages": [
+        {
+          "package": "requests",
+          "versions": [
+            "2.30.0"
+          ]
+        }
+      ],
+      "service": "isolated-hr-portal"
+    },
+    {
+      "asset": "",
+      "packages": [],
+      "service": "review-ingress"
+    }
+  ],
+  "matches": [
+    {
+      "advisory": "CVE-2023-44271",
+      "package": "pillow",
+      "version": "9.5.0"
+    },
+    {
+      "advisory": "CVE-2023-32681",
+      "package": "requests",
+      "version": "2.30.0"
+    }
+  ],
+  "scenario": "veritas-inventory-demo",
+  "scope": "558f5221822e0b827b91c172107237e5f45783902053bda09e7ff2685cd9e91d",
+  "snapshot": "b1a4a18f80d9138c7cd91979d2480cd7e44409e5f8c59b1bdbc93bb02fd85174",
+  "state": "LIVE_NEO4J"
+}

@@ -1,0 +1,227 @@
+{
+  "archive_root_paths": {
+    "request_schema": "demo/command-center/Request.schema.json",
+    "response_schema": "demo/command-center/Response.schema.json",
+    "scenario": "demo/scenario-manifest.json",
+    "source_working_directory": "aion"
+  },
+  "cases": [
+    {
+      "id": "block",
+      "ledger_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+      "operation": "evaluate_proposed_change",
+      "recorded_response": "demo/command-center/block.response.json",
+      "request": "demo/command-center/block.request.json",
+      "request_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "6c2ce32a41a9a31128032e71d1150a52a65908516963b1a8587609de810f0b6f",
+      "response_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "d0f1d122d48faa47b9a44ae38a6eac15545663a383814c79a1b0caca9822ae8a"
+    },
+    {
+      "id": "combined",
+      "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+      "operation": "list_combined_assessments",
+      "recorded_response": "demo/command-center/combined.response.json",
+      "request": "demo/command-center/combined.request.json",
+      "request_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "0d601e77172c78d50185f9f6d1eddbf959f7c92075df878a63ca99090f1ab908",
+      "response_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "c3392a0a46154c182c6e499e53f50213a6ac2e7151a6674476bfdfe40b903d82"
+    },
+    {
+      "id": "findings",
+      "ledger_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+      "operation": "list_vulnerability_findings",
+      "recorded_response": "demo/command-center/findings.response.json",
+      "request": "demo/command-center/findings.request.json",
+      "request_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "bee51bacb958c4ff7812bc1906ce28de096d1fd20ced13aff8264ca45f34d106",
+      "response_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "360a216da066f31be283ebb348bbb7d5c3091237bcfa2c3d013e8c93b98af592"
+    },
+    {
+      "id": "guardrail-history",
+      "ledger_snapshot_fingerprint": "118fc15e4a3e61114b7f1e287f8e0eadd2c876f140ad15a720ec702f779d2bac",
+      "operation": "list_preventive_guardrails",
+      "recorded_response": "demo/command-center/guardrail-history.response.json",
+      "request": "demo/command-center/guardrail-history.request.json",
+      "request_scope": {
+        "through_sequence": 16,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "b309c94fc5b3908e89e3d783ca5ad8bd1dd39484986691598eb71329045a2976",
+      "response_scope": {
+        "through_sequence": 16,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "8adba284553ba59faa284ddace4e6e5dfa03e6659b4e866f27fd03cd5792f674"
+    },
+    {
+      "id": "historical-decision",
+      "ledger_snapshot_fingerprint": "06050bab525155ac510ca2b15513c8f9c9c701ec10047046dab753ffc2c59ef1",
+      "operation": "reconstruct_historical_decision",
+      "recorded_response": "demo/command-center/historical-decision.response.json",
+      "request": "demo/command-center/historical-decision.request.json",
+      "request_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "827756eb7def5c7019213e2201677d771547290c178aed43d7823e9e52795ecc",
+      "response_scope": {
+        "through_sequence": 4,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "62efacb4f8123f0b5460581f04e26d9f9a22de7d788535c3b0e384038c6ee3f8"
+    },
+    {
+      "id": "insufficient",
+      "ledger_snapshot_fingerprint": "43eaf6194e27e829bf20a7d95713c013f05146c6c6b03a9ec3f41dfe800c9469",
+      "operation": "evaluate_proposed_change",
+      "recorded_response": "demo/command-center/insufficient.response.json",
+      "request": "demo/command-center/insufficient.request.json",
+      "request_scope": {
+        "through_sequence": 10,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "d1da136cf345b907c7c2144e73ca3eba424271d7e45fd7b8676323d3226040de",
+      "response_scope": {
+        "through_sequence": 10,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "5e3dce2167b1d3233a1e7bf0891262d46179399523b816258f05bde37785785e"
+    },
+    {
+      "id": "options",
+      "ledger_snapshot_fingerprint": "118fc15e4a3e61114b7f1e287f8e0eadd2c876f140ad15a720ec702f779d2bac",
+      "operation": "compare_defensive_options",
+      "recorded_response": "demo/command-center/options.response.json",
+      "request": "demo/command-center/options.request.json",
+      "request_scope": {
+        "through_sequence": 16,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "1ec3c6c707377b851fefebc35fed7d431ee8f9b66ec6aff4ad0b4611ca5c913a",
+      "response_scope": {
+        "through_sequence": 16,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "0f122b26452e64c92413496d36d9e366df929be7d37422220a7a498237ba2cf0"
+    },
+    {
+      "id": "pass",
+      "ledger_snapshot_fingerprint": "0d0502250a9f3c9cfb185a4a0b335592c855c679bfaa9e9d8ce2e696cc37f0f7",
+      "operation": "evaluate_proposed_change",
+      "recorded_response": "demo/command-center/pass.response.json",
+      "request": "demo/command-center/pass.request.json",
+      "request_scope": {
+        "through_sequence": 14,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "a9188e2ce05bd9add66d5c986d07f32ba7574ddca2afa13e0b1012a8c21b8754",
+      "response_scope": {
+        "through_sequence": 14,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "0c2f43f27e1c5a530c2d11efbda1a6d65d89bb4ff75ea08906099cd805c98351"
+    },
+    {
+      "id": "proof",
+      "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+      "operation": "inspect_supporting_proofs",
+      "recorded_response": "demo/command-center/proof.response.json",
+      "request": "demo/command-center/proof.request.json",
+      "request_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "356a9d46d5e03076be593a9e80de77d0112c0620dd7f43f5f621422d6e0d1e55",
+      "response_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "1b66b1bd3528364348382c6c49a19e822455e27c660f9c31cb659a18a21b3d4e"
+    },
+    {
+      "id": "quarantine",
+      "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+      "operation": "inspect_quarantine",
+      "recorded_response": "demo/command-center/quarantine.response.json",
+      "request": "demo/command-center/quarantine.request.json",
+      "request_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "590e520e1ca521703cd089db104a3dde28bb404149090dc34de004169fcc27e8",
+      "response_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "490d23942162b0e3eb8a26f783097a329112e225b7168a576f408443a5eba8bb"
+    },
+    {
+      "id": "replay",
+      "ledger_snapshot_fingerprint": "fe5d605926cdec601d0c7dd7c6cdd7ccffc4b43ece8cefb82192565b1d3180bd",
+      "operation": "replay_evidence_event",
+      "recorded_response": "demo/command-center/replay.response.json",
+      "request": "demo/command-center/replay.request.json",
+      "request_scope": {
+        "through_sequence": 5,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "49dd7c55219a1bae22aefe5aec320d12cf02f6a77c590c3cbedb866ab7719352",
+      "response_scope": {
+        "through_sequence": 6,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "c9f1f9579f92e878e6c21c889ab0c342f0552da06b5730462dedd3098bb19aa6"
+    },
+    {
+      "id": "review",
+      "ledger_snapshot_fingerprint": "a33509bb69e1528953acde42bb680821bce8a37f88375d01ae47896035417890",
+      "operation": "evaluate_proposed_change",
+      "recorded_response": "demo/command-center/review.response.json",
+      "request": "demo/command-center/review.request.json",
+      "request_scope": {
+        "through_sequence": 12,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "request_sha256": "481660d734e061ac8b86d31510356ba1805ab06ebc5376b909358b40e37af9d8",
+      "response_scope": {
+        "through_sequence": 12,
+        "valid_at": "2026-02-15T12:00:00Z"
+      },
+      "response_sha256": "a1c865977683f2b07b0c104eba09b0304edd189d9ac382ff6e7c809720a8f512"
+    }
+  ],
+  "contract_version": "sentinel.1",
+  "engine_commit": "ad9f36ead7b3c015eaebc865a8ac4b081e86124b",
+  "entry_point_from_aion": "python -m aion.domains.sentinel request <request.json>",
+  "request_limit_bytes": 65536,
+  "response_notes": {
+    "ledger_snapshot_path": "ledger_snapshot_fingerprint",
+    "normal_process_exit": 0,
+    "policy_verdict_path": "gate.status",
+    "service_error_path": "error",
+    "typed_service_error_process_exit": 2,
+    "valid_time_and_sequence_path": "context.scope"
+  },
+  "transport": "local process, one request JSON file, one response on stdout"
+}

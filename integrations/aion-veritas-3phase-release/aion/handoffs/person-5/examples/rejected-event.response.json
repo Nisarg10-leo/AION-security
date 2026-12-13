@@ -1,0 +1,21 @@
+{
+  "accepted_commit": null,
+  "analytical": null,
+  "context": null,
+  "decision_changes": [],
+  "decisions": [],
+  "error": "EVENT_MISMATCH",
+  "gate": null,
+  "gates": [],
+  "graph": null,
+  "guardrail_history": [],
+  "guards": [],
+  "message": "the request must name the next accepted fixture transaction",
+  "next_accepted_request_id": "synthetic:veritas:unrelated",
+  "schema_version": "dashboard.1",
+  "source_commit": "7770016508d4de483c6ea40b2d86f8d4d9bd1c46",
+  "state": {
+    "scenario": "prevent",
+    "sequence": 2
+  }
+}

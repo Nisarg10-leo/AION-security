@@ -1,0 +1,32 @@
+{
+  "schema_version": "prevent.1",
+  "catalog_id": "synthetic:prevent:approved-v1",
+  "changes": [
+    {
+      "change_id": "synthetic:prevent:remove-checkout-primary",
+      "engineering_change": "Omit the modeled primary checkout boundary control from the approved checkout configuration.",
+      "kind": "omit_control",
+      "decision_ids": ["synthetic:veritas:decision-checkout"],
+      "control_id": "synthetic:veritas:control-checkout-boundary"
+    },
+    {
+      "change_id": "synthetic:prevent:remove-payments-monitor",
+      "engineering_change": "Omit the modeled payments monitoring control from the approved payments configuration.",
+      "kind": "omit_control",
+      "decision_ids": ["synthetic:veritas:decision-payments"],
+      "control_id": "synthetic:veritas:control-payments-monitor"
+    },
+    {
+      "change_id": "synthetic:prevent:new-checkout-profile",
+      "engineering_change": "Use a checkout configuration for which the catalog has no verified policy mapping.",
+      "kind": "unknown_configuration",
+      "decision_ids": ["synthetic:veritas:decision-checkout"]
+    },
+    {
+      "change_id": "synthetic:prevent:report-label",
+      "engineering_change": "Rename the label of a synthetic reporting-only component outside the approved payment decision scope.",
+      "kind": "no_modeled_effect",
+      "decision_ids": []
+    }
+  ]
+}

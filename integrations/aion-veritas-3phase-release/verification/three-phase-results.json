@@ -1,0 +1,153 @@
+{
+  "checks": {
+    "active_review_control_holds": "PASS",
+    "cheap_unverified_rejected": "PASS",
+    "guardrail_retired_and_reactivated": "PASS",
+    "initial_three_decisions_supported": "PASS",
+    "isolated_service_rejected": "PASS",
+    "ivanti_co_remediation_review": "PASS",
+    "opt_d_30_minutes": "PASS",
+    "prevent_blocks_control_loss": "PASS",
+    "recognized_proposal_still_quarantined": "PASS",
+    "shacl_inventory_and_bounded_matches": "PASS",
+    "snapshot_reference_contains_four_advisories": "PASS",
+    "trusted_projection_parity": "PASS",
+    "two_minute_budget_infeasible": "PASS",
+    "unknown_advisory_rejected": "PASS",
+    "zero_new_advisories_and_expected_review_flips": "PASS"
+  },
+  "entrypoint": "http://127.0.0.1:8000",
+  "graph_status": "LIVE_NEO4J",
+  "measured_calls_per_operation": 3,
+  "measurement": "Single local fixture. HTTP includes transfer and JSON parsing. Core elapsed excludes client transfer.",
+  "measurements": {
+    "control_test": {
+      "http_ms_median": 3546.102,
+      "http_ms_samples": [
+        3849.008,
+        3546.102,
+        3520.689
+      ],
+      "observed_runtime_ms_median": 3522.282,
+      "observed_runtime_ms_samples": [
+        3827.263,
+        3522.282,
+        3498.027
+      ]
+    },
+    "guardrails": {
+      "http_ms_median": 8869.909,
+      "http_ms_samples": [
+        8869.909,
+        9657.133,
+        8702.329
+      ],
+      "observed_runtime_ms_median": 8866.785,
+      "observed_runtime_ms_samples": [
+        8866.785,
+        9652.959,
+        8699.042
+      ]
+    },
+    "initial": {
+      "http_ms_median": 328.266,
+      "http_ms_samples": [
+        323.173,
+        328.266,
+        334.632
+      ],
+      "observed_runtime_ms_median": null,
+      "observed_runtime_ms_samples": []
+    },
+    "inventory": {
+      "http_ms_median": 23.318,
+      "http_ms_samples": [
+        27.593,
+        23.318,
+        23.015
+      ],
+      "observed_runtime_ms_median": null,
+      "observed_runtime_ms_samples": []
+    },
+    "options_2": {
+      "http_ms_median": 29.868,
+      "http_ms_samples": [
+        30.677,
+        28.755,
+        29.868
+      ],
+      "observed_runtime_ms_median": 21.28,
+      "observed_runtime_ms_samples": [
+        22.315,
+        19.17,
+        21.28
+      ]
+    },
+    "options_30": {
+      "http_ms_median": 32.209,
+      "http_ms_samples": [
+        29.429,
+        32.209,
+        34.462
+      ],
+      "observed_runtime_ms_median": 22.676,
+      "observed_runtime_ms_samples": [
+        18.763,
+        22.676,
+        24.158
+      ]
+    },
+    "patch_review": {
+      "http_ms_median": 1.766,
+      "http_ms_samples": [
+        1.425,
+        1.947,
+        1.766
+      ],
+      "observed_runtime_ms_median": 0.014,
+      "observed_runtime_ms_samples": [
+        0.012,
+        0.019,
+        0.014
+      ]
+    },
+    "quarantine": {
+      "http_ms_median": 23.732,
+      "http_ms_samples": [
+        16.502,
+        23.732,
+        85.651
+      ],
+      "observed_runtime_ms_median": null,
+      "observed_runtime_ms_samples": []
+    }
+  },
+  "outcome": {
+    "change_verdict": "BLOCK_UNDER_MODELED_POLICY",
+    "option_2": "NO_FEASIBLE_OPTION",
+    "option_30": {
+      "core_option_ids": [
+        "synthetic:veritas:option-full-remediation"
+      ],
+      "cost_units": 220,
+      "downtime_minutes": 30,
+      "options": [
+        "OPT-D"
+      ]
+    },
+    "t1": [
+      "SUPPORTED_UNDER_POLICY",
+      "SUPPORTED_UNDER_POLICY",
+      "SUPPORTED_UNDER_POLICY"
+    ],
+    "t2": [
+      "REVIEW_REQUIRED",
+      "REVIEW_REQUIRED",
+      "SUPPORTED_UNDER_POLICY"
+    ],
+    "zero_new_advisories": 0
+  },
+  "phase1_source_snapshot": "b1a4a18f80d9138c7cd91979d2480cd7e44409e5f8c59b1bdbc93bb02fd85174",
+  "provider_observed": "offline",
+  "warmup_calls_per_operation": 1
+}

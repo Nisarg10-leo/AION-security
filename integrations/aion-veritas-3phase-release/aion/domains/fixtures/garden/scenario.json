@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "evidence": [
+    {
+      "schema_version": "1.0",
+      "evidence_id": "synthetic:garden:evidence-1",
+      "source_id": "synthetic:garden:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "locator": "line-1",
+      "excerpt": "Invented garden notebook entry 1 for GENESIS tests."
+    },
+    {
+      "schema_version": "1.0",
+      "evidence_id": "synthetic:garden:evidence-2",
+      "source_id": "synthetic:garden:notebook-b",
+      "source_record_id": "entry-2",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-2"
+      },
+      "locator": "line-2",
+      "excerpt": "Invented garden notebook entry 2 for GENESIS tests."
+    }
+  ],
+  "entities": [
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:garden:item",
+      "type_id": "https://example.test/aion/garden/SeedLot",
+      "label": "Fixture SeedLot"
+    },
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:garden:site-a",
+      "type_id": "https://example.test/aion/garden/Plot",
+      "label": "Fixture site A"
+    },
+    {
+      "schema_version": "1.0",
+      "entity_id": "synthetic:garden:site-b",
+      "type_id": "https://example.test/aion/garden/Plot",
+      "label": "Fixture site B"
+    }
+  ],
+  "claims": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:garden:claim-a",
+      "subject_id": "synthetic:garden:item",
+      "predicate_id": "https://example.test/aion/garden/sownIn",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:garden:site-a"
+      },
+      "source_id": "synthetic:garden:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "evidence_ids": [
+        "synthetic:garden:evidence-1",
+        "synthetic:garden:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/garden/v1"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:garden:claim-b",
+      "subject_id": "synthetic:garden:item",
+      "predicate_id": "https://example.test/aion/garden/sownIn",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:garden:site-b"
+      },
+      "source_id": "synthetic:garden:notebook-b",
+      "source_record_id": "entry-2",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-2"
+      },
+      "evidence_ids": [
+        "synthetic:garden:evidence-2"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/garden/v1",
+      "contradiction_ids": [
+        "synthetic:garden:claim-a"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "synthetic:garden:claim-literal",
+      "subject_id": "synthetic:garden:item",
+      "predicate_id": "https://example.test/aion/garden/labelledOrganic",
+      "object": {
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+        "value": "false"
+      },
+      "source_id": "synthetic:garden:notebook-a",
+      "source_record_id": "entry-1",
+      "source_fingerprint": {
+        "snapshot_id": "fixture-snapshot-1"
+      },
+      "evidence_ids": [
+        "synthetic:garden:evidence-1"
+      ],
+      "extraction_method": "synthetic.manual",
+      "epistemic_status": "reported",
+      "valid_time": {
+        "kind": "unknown"
+      },
+      "transaction_time": {
+        "recorded_at": "2026-01-06T12:00:00Z"
+      },
+      "ontology_version": "https://example.test/aion/garden/v1"
+    }
+  ],
+  "invalid_claim": {
+    "schema_version": "1.0",
+    "claim_id": "synthetic:garden:claim-invalid",
+    "subject_id": "synthetic:garden:item",
+    "predicate_id": "https://example.test/aion/garden/sownIn",
+    "object": {
+      "kind": "entity",
+      "entity_id": "synthetic:garden:item"
+    },
+    "source_id": "synthetic:garden:notebook-a",
+    "source_record_id": "entry-1",
+    "source_fingerprint": {
+      "snapshot_id": "fixture-snapshot-1"
+    },
+    "evidence_ids": [
+      "synthetic:garden:evidence-1"
+    ],
+    "extraction_method": "synthetic.manual",
+    "epistemic_status": "reported",
+    "valid_time": {
+      "kind": "unknown"
+    },
+    "transaction_time": {
+      "recorded_at": "2026-01-06T12:00:00Z"
+    },
+    "ontology_version": "https://example.test/aion/garden/v1"
+  },
+  "gap_claim": {
+    "schema_version": "1.0",
+    "claim_id": "synthetic:garden:claim-gap",
+    "subject_id": "synthetic:garden:item",
+    "predicate_id": "https://example.test/aion/garden/testedIn",
+    "object": {
+      "kind": "entity",
+      "entity_id": "synthetic:garden:site-a"
+    },
+    "source_id": "synthetic:garden:notebook-a",
+    "source_record_id": "entry-1",
+    "source_fingerprint": {
+      "snapshot_id": "fixture-snapshot-1"
+    },
+    "evidence_ids": [
+      "synthetic:garden:evidence-1"
+    ],
+    "extraction_method": "synthetic.manual",
+    "epistemic_status": "reported",
+    "valid_time": {
+      "kind": "unknown"
+    },
+    "transaction_time": {
+      "recorded_at": "2026-01-06T12:00:00Z"
+    },
+    "ontology_version": "https://example.test/aion/garden/v1"
+  },
+  "proposal": {
+    "schema_version": "1.0",
+    "mutation_id": "synthetic:garden:extension",
+    "base_version": "https://example.test/aion/garden/v1",
+    "proposed_version": "https://example.test/aion/garden/v2",
+    "operations": [
+      {
+        "op": "add_entity_type",
+        "entity_type": {
+          "type_id": "https://example.test/aion/garden/Greenhouse"
+        }
+      },
+      {
+        "op": "add_predicate",
+        "predicate": {
+          "kind": "object",
+          "predicate_id": "https://example.test/aion/garden/testedIn",
+          "domain": "https://example.test/aion/garden/SeedLot",
+          "range": "https://example.test/aion/garden/Plot"
+        }
+      }
+    ],
+    "supporting_evidence_ids": [
+      "synthetic:garden:evidence-1"
+    ],
+    "gap_explanation": "The synthetic source describes testedIn, absent from fixture v1.",
+    "affected_concepts": [
+      "https://example.test/aion/garden/Greenhouse",
+      "https://example.test/aion/garden/testedIn"
+    ],
+    "validation_status": "pending",
+    "approval_status": "pending"
+  }
+}

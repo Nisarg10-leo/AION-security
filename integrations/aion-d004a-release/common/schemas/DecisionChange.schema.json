@@ -1,0 +1,189 @@
+{
+  "$defs": {
+    "EvidenceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "observed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Observed At"
+        },
+        "source_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_record_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Source Record Id",
+          "type": "string"
+        },
+        "source_revision": {
+          "minLength": 1,
+          "title": "Source Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "evidence_id",
+        "source_id",
+        "source_record_id",
+        "source_revision",
+        "observed_at"
+      ],
+      "title": "EvidenceRef",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "affected_business_assets": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Affected Business Assets",
+      "type": "array"
+    },
+    "changed_evidence": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Changed Evidence",
+      "type": "array"
+    },
+    "current_citations": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRef"
+      },
+      "title": "Current Citations",
+      "type": "array"
+    },
+    "current_state": {
+      "enum": [
+        "SUPPORTED_UNDER_POLICY",
+        "REVIEW_REQUIRED",
+        "INSUFFICIENT_EVIDENCE",
+        "CONFLICTING_EVIDENCE",
+        "EXPIRED",
+        "OUT_OF_SCOPE"
+      ],
+      "title": "Current State",
+      "type": "string"
+    },
+    "decision_id": {
+      "maxLength": 200,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+      "title": "Decision Id",
+      "type": "string"
+    },
+    "event_ids": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Event Ids",
+      "type": "array"
+    },
+    "invalidated_assumptions": {
+      "items": {
+        "maxLength": 200,
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+        "type": "string"
+      },
+      "title": "Invalidated Assumptions",
+      "type": "array"
+    },
+    "previous_citations": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRef"
+      },
+      "title": "Previous Citations",
+      "type": "array"
+    },
+    "previous_state": {
+      "enum": [
+        "SUPPORTED_UNDER_POLICY",
+        "REVIEW_REQUIRED",
+        "INSUFFICIENT_EVIDENCE",
+        "CONFLICTING_EVIDENCE",
+        "EXPIRED",
+        "OUT_OF_SCOPE"
+      ],
+      "title": "Previous State",
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Reasons",
+      "type": "array"
+    },
+    "remaining_source_families": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Remaining Source Families",
+      "type": "array"
+    },
+    "review_action": {
+      "minLength": 1,
+      "title": "Review Action",
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_ids",
+    "decision_id",
+    "previous_state",
+    "current_state",
+    "changed_evidence",
+    "invalidated_assumptions",
+    "remaining_source_families",
+    "affected_business_assets",
+    "review_action",
+    "reasons",
+    "previous_citations",
+    "current_citations"
+  ],
+  "title": "DecisionChange",
+  "type": "object"
+}

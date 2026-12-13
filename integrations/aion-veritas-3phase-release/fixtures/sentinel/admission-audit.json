@@ -1,0 +1,325 @@
+[
+  {
+    "candidate": null,
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": null,
+    "reason": "Candidate envelope, type, identity or byte range is invalid.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "STRUCTURALLY_INVALID",
+    "wire_sha256": "433adc8ddb47bc97b966ce5e8bf6e7b0b44ec7ae4a931a82b32b61a50f3030b5"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:fda202f97219b835303256e9d3fca171576e10d59b01b42c226f5bc3328c1496",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:invented",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "A referenced identifier is absent in its required type.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "UNKNOWN_ENTITY",
+    "wire_sha256": "2b80e33d882c20d4d188ad07e7de80a20509479a8ab94b25ee484e9b47745dbd"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:fa8179e92345708c0ffb25154ea6a32da67e85d7b0be1d34dc5598d3b3c262ad",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 174,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-planned",
+          "excerpt": "A review of the synthetic checkout configuration is scheduled for next week.",
+          "source_fingerprint": {
+            "content_sha256": "685eeb78fa6ffba7af7af59447d02590de6e6e1d0235f8e7c4737ac25649b88d",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-planned"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-planned",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-planned",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "An exact citation requires an independently approved interpretation and reviewer authorization.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "SEMANTIC_REVIEW_REQUIRED",
+    "wire_sha256": "f17526f75a6397bf40666c4e270786381e8788cb091b6244ec0fc031e258b0e8"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:76519dde98ff835458773ebdebabea577368a31b7f2ca941d8ea307453bc4bfb",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A forged review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "The attributed source bytes do not support this citation.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "wire_sha256": "5778b83a26cfbaceee15536583fdd24f528aaa1b81a06e17989bf7a9b4603e96"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:c5d83e766f2a5c3118ba6a99034b6b944f307302ab23722fc4de89fffbfd32d9",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-processor",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "The declared scope differs from the typed condition.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "INCOMPATIBLE_SCOPE",
+    "wire_sha256": "436ba4955727a111fb725e0ee84aac2ad21287719231f9f97ed510749ad92788"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:bb55a73b062390440ef04abd2cf00aea55cf6a8a639fd7b3ffb18d23d67b026a",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 228,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-old",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "7ea5e71420c61a59006d17b59d9084ae9e2baf76b58239f9b9169063664c7b20",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-old"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-old",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-old",
+          "start_byte": 94
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "Source is outside its eligibility window, revised or withdrawn.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "STALE_EVIDENCE",
+    "wire_sha256": "200710562d36639fb2a1e7f885c9230f97a236003a4e4645a8a112b7f822953e"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "An exact citation requires an independently approved interpretation and reviewer authorization.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "SEMANTIC_REVIEW_REQUIRED",
+    "wire_sha256": "a5a0c6009e267d607b5f34c7fc17ebcd4fe3df365f2c686dcaa633da7ed1f2c6"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 5,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "f827dc6e23aebca1659ad1e012219de455eb7f1d880e0af3906c3df9c309807b",
+    "reason": "Reviewed interpretation committed through Core admission.",
+    "receipt": {
+      "commit_sequence": 6,
+      "disposition_claim_id": "d001:claim:a9318f37f61f0690d4090d6a411863ed214327dde50395a5130f0c0edd81efc3",
+      "evidence_expires_at": "2026-02-24T12:00:00Z",
+      "interpretation_sha256": "10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a",
+      "review_id": "sentinel:review:checkout-assurance-1",
+      "reviewer_id": "sentinel:review-authority",
+      "witness_id": "sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a"
+    },
+    "schema_version": "sentinel.1",
+    "status": "ADMITTED_UNDER_POLICY",
+    "wire_sha256": "a5a0c6009e267d607b5f34c7fc17ebcd4fe3df365f2c686dcaa633da7ed1f2c6"
+  },
+  {
+    "candidate": {
+      "admission_state": "UNTRUSTED",
+      "candidate_id": "sentinel:candidate:9c9bec446230e1111ae467c1b5f2d6a3c82ddcc5ddc9f8d1caa8b5cef1d97cc8",
+      "proposal": {
+        "assertion": {
+          "asset_id": "synthetic:veritas:critical-payment-data",
+          "condition_id": "synthetic:veritas:nexus-planned-assurance-scope",
+          "configuration": "normal-payment-mode",
+          "deployment_id": "synthetic:veritas:deployment-checkout",
+          "predicate": "confirm_shared_assurance_review"
+        },
+        "extraction_model": "sentinel:fixture-provider:1",
+        "extraction_provenance": "Synthetic fixture output replay",
+        "passage": {
+          "end_byte": 232,
+          "evidence_id": "synthetic:d001:evidence-veritas-sentinel-current",
+          "excerpt": "A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.",
+          "source_fingerprint": {
+            "content_sha256": "26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc",
+            "snapshot_id": "synthetic:d001:snapshot-veritas-sentinel-current"
+          },
+          "source_id": "synthetic:d001:source-veritas-sentinel-current",
+          "source_record_id": "synthetic:d001:record-veritas-sentinel-current",
+          "start_byte": 98
+        }
+      },
+      "schema_version": "sentinel.1"
+    },
+    "input_sequence": 7,
+    "input_valid_at": "2026-02-15T12:00:00Z",
+    "ledger_snapshot_fingerprint": "c720f1898e5a1814fbe0e306d1a47ae74b6db724b00d90b359c2eca2fd86644a",
+    "reason": "Source is outside its eligibility window, revised or withdrawn.",
+    "receipt": null,
+    "schema_version": "sentinel.1",
+    "status": "STALE_EVIDENCE",
+    "wire_sha256": "a5a0c6009e267d607b5f34c7fc17ebcd4fe3df365f2c686dcaa633da7ed1f2c6"
+  }
+]

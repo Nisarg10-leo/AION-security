@@ -1,0 +1,1360 @@
+{
+  "examples": {
+    "garden": {
+      "base_sha256": "36aec84ffea6d160bdb00e0866cb1f446512a90cb22ab8eaca64772a612f4d07",
+      "base_version": "https://example.test/aion/garden/synapse-v1",
+      "candidate_pin": {
+        "fingerprint": "571140f6d69c7355808edd1e60b01868c828446be979f7f4a50e72f03505cbe9",
+        "rule_set_id": "garden:reasoning",
+        "version": "1"
+      },
+      "new_representations": [
+        "obs-alias",
+        "obs-category",
+        "obs-qualified",
+        "obs-relation"
+      ],
+      "observed_gap_states": [
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "NO_GAP",
+        "MAPPING_ERROR",
+        "SUSPECTED_SCHEMA_GAP",
+        "MAPPING_ERROR",
+        "MISSING_INFORMATION",
+        "UNSUPPORTED_ASSERTION",
+        "MISSING_INFORMATION"
+      ],
+      "proposal": {
+        "mappings": [
+          {
+            "representation": {
+              "kind": "binary",
+              "predicate_id": "https://example.test/aion/garden/plasticity/relation/54ed990d1384ae00c2637d56be0ff6dcdd5ee8088c290038a6b9e9cdfe4c4357"
+            },
+            "semantic_key": "relation"
+          },
+          {
+            "representation": {
+              "kind": "category",
+              "type_id": "https://example.test/aion/garden/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+            },
+            "semantic_key": "category"
+          },
+          {
+            "representation": {
+              "kind": "qualified",
+              "object_role": "https://example.test/aion/garden/plasticity/object/39afd4fb2556a7743cacb839f9ec732f2dcfe946ed6e5136564aaad06d8fb707",
+              "qualifier_role": "https://example.test/aion/garden/plasticity/qualifier/835debb802e9bf77fc48259d1271c23c478b60202e262ab5f3bdf27fe0b6771a",
+              "subject_role": "https://example.test/aion/garden/plasticity/subject/b7c5f9e023f9a5dc53eaaa3a7016043e18a0b25759b89d71fef4359419be2483",
+              "type_id": "https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9"
+            },
+            "semantic_key": "qualified"
+          }
+        ],
+        "operations": [
+          {
+            "domain": "https://example.test/aion/garden/SeedLot",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/garden/plasticity/relation/54ed990d1384ae00c2637d56be0ff6dcdd5ee8088c290038a6b9e9cdfe4c4357",
+            "range": "https://example.test/aion/garden/Plot"
+          },
+          {
+            "domain": "https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9",
+            "op": "add_datatype_property",
+            "predicate_id": "https://example.test/aion/garden/plasticity/qualifier/835debb802e9bf77fc48259d1271c23c478b60202e262ab5f3bdf27fe0b6771a",
+            "range": "http://www.w3.org/2001/XMLSchema#boolean"
+          },
+          {
+            "domain": "https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/garden/plasticity/object/39afd4fb2556a7743cacb839f9ec732f2dcfe946ed6e5136564aaad06d8fb707",
+            "range": "https://example.test/aion/garden/Plot"
+          },
+          {
+            "domain": "https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/garden/plasticity/subject/b7c5f9e023f9a5dc53eaaa3a7016043e18a0b25759b89d71fef4359419be2483",
+            "range": "https://example.test/aion/garden/TrialSeedLot"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/garden/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9"
+          }
+        ]
+      },
+      "recommended": "candidate:090600c909b798bdd97cdf3af26cb870e11c27f016f655922049a219bfff21fa",
+      "semantic_diff": [
+        "class https://example.test/aion/garden/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307",
+        "class https://example.test/aion/garden/plasticity/qualified/d0e252149b7d41775cece9c97f6387accf162562c4888b28e5345220675357f9",
+        "predicate https://example.test/aion/garden/plasticity/object/39afd4fb2556a7743cacb839f9ec732f2dcfe946ed6e5136564aaad06d8fb707",
+        "predicate https://example.test/aion/garden/plasticity/qualifier/835debb802e9bf77fc48259d1271c23c478b60202e262ab5f3bdf27fe0b6771a",
+        "predicate https://example.test/aion/garden/plasticity/relation/54ed990d1384ae00c2637d56be0ff6dcdd5ee8088c290038a6b9e9cdfe4c4357",
+        "predicate https://example.test/aion/garden/plasticity/subject/b7c5f9e023f9a5dc53eaaa3a7016043e18a0b25759b89d71fef4359419be2483"
+      ],
+      "source_observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:garden:evidence-1",
+          "synthetic:garden:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "observation_id": "obs-qualified",
+        "original_description": "synthetic structured source observation",
+        "original_term": null,
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "requirement": {
+          "kind": "qualified",
+          "object": {
+            "entity_id": "synthetic:garden:site-a",
+            "kind": "entity"
+          },
+          "qualifier": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+            "kind": "literal",
+            "value": "false"
+          },
+          "subject_id": "synthetic:garden:item"
+        },
+        "semantic_key": "qualified",
+        "source_fingerprint": {
+          "content_sha256": "8f4acd2bfba6a1297c960ff06ed679e44fac8dd69a876f72c18ee6ce65470d3d",
+          "snapshot_id": "fixture-snapshot-1"
+        },
+        "source_id": "synthetic:garden:notebook-a",
+        "source_record_id": "entry-1",
+        "source_times": {
+          "modified_at": "2026-01-15T00:00:00Z",
+          "published_at": "2026-01-12T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "valid_time": {
+          "end": "2026-02-01T00:00:00Z",
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      }
+    },
+    "library": {
+      "base_sha256": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "base_version": "https://example.test/aion/library/synapse-v1",
+      "candidate_pin": {
+        "fingerprint": "bcbb31e8ff29ddbf1fdda58221073df0a0616db4db9df94a01bf737678035c57",
+        "rule_set_id": "library:reasoning",
+        "version": "1"
+      },
+      "new_representations": [
+        "obs-alias",
+        "obs-category",
+        "obs-qualified",
+        "obs-relation"
+      ],
+      "observed_gap_states": [
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "NO_GAP",
+        "MAPPING_ERROR",
+        "SUSPECTED_SCHEMA_GAP",
+        "MAPPING_ERROR",
+        "MISSING_INFORMATION",
+        "UNSUPPORTED_ASSERTION",
+        "MISSING_INFORMATION"
+      ],
+      "proposal": {
+        "mappings": [
+          {
+            "representation": {
+              "kind": "binary",
+              "predicate_id": "https://example.test/aion/library/plasticity/relation/19c1791335e9380c51df2a6a84805b8b9528d0fa17df94e19e93ae4999962c31"
+            },
+            "semantic_key": "relation"
+          },
+          {
+            "representation": {
+              "kind": "category",
+              "type_id": "https://example.test/aion/library/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+            },
+            "semantic_key": "category"
+          },
+          {
+            "representation": {
+              "kind": "qualified",
+              "object_role": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+              "qualifier_role": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+              "subject_role": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+              "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+            },
+            "semantic_key": "qualified"
+          }
+        ],
+        "operations": [
+          {
+            "domain": "https://example.test/aion/library/Book",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/relation/19c1791335e9380c51df2a6a84805b8b9528d0fa17df94e19e93ae4999962c31",
+            "range": "https://example.test/aion/library/Branch"
+          },
+          {
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "op": "add_datatype_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+            "range": "http://www.w3.org/2001/XMLSchema#integer"
+          },
+          {
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+            "range": "https://example.test/aion/library/Branch"
+          },
+          {
+            "domain": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+            "op": "add_object_property",
+            "predicate_id": "https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403",
+            "range": "https://example.test/aion/library/ReferenceBook"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/library/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25"
+          }
+        ]
+      },
+      "recommended": "candidate:1912523909950f3f3b2d26b413ee144f1092f44da3092e627da2649125d7941c",
+      "semantic_diff": [
+        "class https://example.test/aion/library/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307",
+        "class https://example.test/aion/library/plasticity/qualified/86818c7c9cb6dfbf04903cef5352a0c52d0a113da569fb46f13a833acef89f25",
+        "predicate https://example.test/aion/library/plasticity/object/0bd8707d41d6ab13de0d8e4cc5c60689a37955ea211ea5c61828d79dee5a2909",
+        "predicate https://example.test/aion/library/plasticity/qualifier/2024a08b5a5345090ddbbc03a64cb5bece2311f4ad9de2e34222f29bdb2ac9c3",
+        "predicate https://example.test/aion/library/plasticity/relation/19c1791335e9380c51df2a6a84805b8b9528d0fa17df94e19e93ae4999962c31",
+        "predicate https://example.test/aion/library/plasticity/subject/e26d5194ab16883994d70e0d6ed9677a9f72c18bf6ca80d0d807da53c5279403"
+      ],
+      "source_observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:library:evidence-1",
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "observation_id": "obs-qualified",
+        "original_description": "synthetic structured source observation",
+        "original_term": null,
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "requirement": {
+          "kind": "qualified",
+          "object": {
+            "entity_id": "synthetic:library:site-a",
+            "kind": "entity"
+          },
+          "qualifier": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "128"
+          },
+          "subject_id": "synthetic:library:item"
+        },
+        "semantic_key": "qualified",
+        "source_fingerprint": {
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211",
+          "snapshot_id": "fixture-snapshot-1"
+        },
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_times": {
+          "modified_at": "2026-01-15T00:00:00Z",
+          "published_at": "2026-01-12T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "valid_time": {
+          "end": "2026-02-01T00:00:00Z",
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      }
+    },
+    "translated": {
+      "base_sha256": "b5007e339f82d3275d0b8fbddbefb8530adafb981efd9a164d93464901968dba",
+      "base_version": "https://synthetic.example/translated/synapse-v1",
+      "candidate_pin": {
+        "fingerprint": "0994bf313355b51c6b1c30f11cc9afe6d0cd28e4e3028a1063fa8a3cf8fc322b",
+        "rule_set_id": "translated:reasoning",
+        "version": "1"
+      },
+      "new_representations": [
+        "obs-alias",
+        "obs-category",
+        "obs-qualified",
+        "obs-relation"
+      ],
+      "observed_gap_states": [
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "SUPPORTED_SCHEMA_GAP",
+        "NO_GAP",
+        "MAPPING_ERROR",
+        "SUSPECTED_SCHEMA_GAP",
+        "MAPPING_ERROR",
+        "MISSING_INFORMATION",
+        "UNSUPPORTED_ASSERTION",
+        "MISSING_INFORMATION"
+      ],
+      "proposal": {
+        "mappings": [
+          {
+            "representation": {
+              "kind": "binary",
+              "predicate_id": "https://synthetic.example/translated/plasticity/relation/66ecb7a975be5412338cb81f224d371a190b8c34d00cf01ad47c3334381a923c"
+            },
+            "semantic_key": "relation"
+          },
+          {
+            "representation": {
+              "kind": "category",
+              "type_id": "https://synthetic.example/translated/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+            },
+            "semantic_key": "category"
+          },
+          {
+            "representation": {
+              "kind": "qualified",
+              "object_role": "https://synthetic.example/translated/plasticity/object/741cf73db768fa7176f18bc7d9dd34c1c769d52261f568a5f8033f574b514b91",
+              "qualifier_role": "https://synthetic.example/translated/plasticity/qualifier/3ed27a51349a81bdd19911a855718a00ad8149dfb03c44676457fd7cb78e0b51",
+              "subject_role": "https://synthetic.example/translated/plasticity/subject/0e0c8fee89d4279e84ab99cc80c74046325f5986533bb793ac179b4eda73cb98",
+              "type_id": "https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0"
+            },
+            "semantic_key": "qualified"
+          }
+        ],
+        "operations": [
+          {
+            "domain": "https://synthetic.example/translated/ReferenceBook",
+            "op": "add_object_property",
+            "predicate_id": "https://synthetic.example/translated/plasticity/relation/66ecb7a975be5412338cb81f224d371a190b8c34d00cf01ad47c3334381a923c",
+            "range": "https://synthetic.example/translated/Branch"
+          },
+          {
+            "domain": "https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0",
+            "op": "add_object_property",
+            "predicate_id": "https://synthetic.example/translated/plasticity/object/741cf73db768fa7176f18bc7d9dd34c1c769d52261f568a5f8033f574b514b91",
+            "range": "https://synthetic.example/translated/Branch"
+          },
+          {
+            "domain": "https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0",
+            "op": "add_object_property",
+            "predicate_id": "https://synthetic.example/translated/plasticity/qualifier/3ed27a51349a81bdd19911a855718a00ad8149dfb03c44676457fd7cb78e0b51",
+            "range": "https://synthetic.example/translated/Branch"
+          },
+          {
+            "domain": "https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0",
+            "op": "add_object_property",
+            "predicate_id": "https://synthetic.example/translated/plasticity/subject/0e0c8fee89d4279e84ab99cc80c74046325f5986533bb793ac179b4eda73cb98",
+            "range": "https://synthetic.example/translated/ReferenceBook"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://synthetic.example/translated/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307"
+          },
+          {
+            "op": "add_class",
+            "type_id": "https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0"
+          }
+        ]
+      },
+      "recommended": "candidate:c454153b4c84140981f6f37a2aef593fe26484712e05070da8b9d33dc0b9ca14",
+      "semantic_diff": [
+        "class https://synthetic.example/translated/plasticity/class/7cf782e4d60adb1d5127a1caea2af815cdf9bbb93877365e4064a7bb1f131307",
+        "class https://synthetic.example/translated/plasticity/qualified/d9b89be014b6b6f8b4e6a13eeed0341ef1af79f4dd31201477b4256432d8f8f0",
+        "predicate https://synthetic.example/translated/plasticity/object/741cf73db768fa7176f18bc7d9dd34c1c769d52261f568a5f8033f574b514b91",
+        "predicate https://synthetic.example/translated/plasticity/qualifier/3ed27a51349a81bdd19911a855718a00ad8149dfb03c44676457fd7cb78e0b51",
+        "predicate https://synthetic.example/translated/plasticity/relation/66ecb7a975be5412338cb81f224d371a190b8c34d00cf01ad47c3334381a923c",
+        "predicate https://synthetic.example/translated/plasticity/subject/0e0c8fee89d4279e84ab99cc80c74046325f5986533bb793ac179b4eda73cb98"
+      ],
+      "source_observation": {
+        "epistemic_status": "reported",
+        "evidence_ids": [
+          "synthetic:translated:evidence-1",
+          "synthetic:translated:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "observation_id": "obs-qualified",
+        "original_description": "synthetic structured source observation",
+        "original_term": null,
+        "recorded_at": "2026-01-06T12:00:00Z",
+        "requirement": {
+          "kind": "qualified",
+          "object": {
+            "entity_id": "synthetic:translated:site-a",
+            "kind": "entity"
+          },
+          "qualifier": {
+            "entity_id": "synthetic:translated:site-b",
+            "kind": "entity"
+          },
+          "subject_id": "synthetic:translated:item"
+        },
+        "semantic_key": "qualified",
+        "source_fingerprint": {
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211",
+          "snapshot_id": "fixture-snapshot-1"
+        },
+        "source_id": "synthetic:translated:notebook-a",
+        "source_record_id": "entry-1",
+        "source_times": {
+          "modified_at": "2026-01-15T00:00:00Z",
+          "published_at": "2026-01-12T00:00:00Z",
+          "retrieved_at": "2026-01-21T00:00:00Z"
+        },
+        "valid_time": {
+          "end": "2026-02-01T00:00:00Z",
+          "kind": "known",
+          "start": "2026-01-01T00:00:00Z"
+        },
+        "validity": null
+      }
+    }
+  },
+  "independent_reference_sha256": "46469c17d40088474bb0993a17d5116f2c0f7b7f1d3167578f2dfb924268782b",
+  "inputs": {
+    "garden": {
+      "files": {
+        "cortex-manifest.json": "b6e9cc3bb932aba94ee5a6e6ca07f89635408327d15e5775fdd074e0e4873200",
+        "ontology.ttl": "ba5ee002611aedbd52eb9c2219223fa52b918f14d78812c1f5ffb47cc7085f07",
+        "records.json": "cb5d28ea734a9c30c2dec8b289af1a20eab7459417c9b0529a894f76b32be072"
+      },
+      "observations": "d800a7c6621fb6e6fb24344969c31f0fb03f22b4a8cb7b0635d5d394374a98c4",
+      "ontology": "36aec84ffea6d160bdb00e0866cb1f446512a90cb22ab8eaca64772a612f4d07",
+      "rules": "a3860b36e2d9dc6e691a0875ad2d355a9f8c2b05757b3bb9688217266fb33c34",
+      "temporal_log": "1604bbd38888c0bca831e213e97bf6673e1533c81d2856fd3768d5962da0f9ec"
+    },
+    "library": {
+      "files": {
+        "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+        "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+        "records.json": "5699bc3e41bf51249505c3297def42f14b30e6e427b0ab25105c2d19f9dcfe3e"
+      },
+      "observations": "372992caaa87bbd70f386e05c0edbc9e8332c3c584c6dc39fa91e04244ebb0b0",
+      "ontology": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+      "rules": "1d1ffd98fafa6156efa10d5e6fedc87f9f4f64d1647d771e4f406cfcf1605b49",
+      "temporal_log": "3d9725a1d2d0bd4d17fbea55c699194a2a33c5eac219248df5d2e9ae367a665e"
+    },
+    "translated": {
+      "files": {
+        "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+        "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+        "records.json": "5699bc3e41bf51249505c3297def42f14b30e6e427b0ab25105c2d19f9dcfe3e"
+      },
+      "observations": "dd75ee951499b742ae9901309132319ec056f351ad8d6bbeb09f989d8c77abb1",
+      "ontology": "b5007e339f82d3275d0b8fbddbefb8530adafb981efd9a164d93464901968dba",
+      "rules": "7515b1f0bd644143f69e425acac3c48d1946dfe4b7a5f8bbadf52417fd49ebef",
+      "temporal_log": "9c05a1c4c09aab98bcc1cad16bd549a506a66b5ba407078e791a039f17213ecd"
+    }
+  },
+  "limitations": [
+    "Reviewed synthetic intents and development questions; no held-out or downstream model evaluation.",
+    "P003, P006\u2013P008 and P010\u2013P012 include inspection of previously evaluated candidates; joint evaluation time is reported separately."
+  ],
+  "metrics": {
+    "garden": {
+      "classes": 2,
+      "development_competency": {
+        "after": 2,
+        "before": 0,
+        "denominator": 2
+      },
+      "false_mutation_rate": {
+        "denominator": 7,
+        "numerator": 0
+      },
+      "gap_precision": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "gap_recall": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "generated_extensions": 17,
+      "isolated": true,
+      "joint_seconds": 0.316275,
+      "preservation": {
+        "assertions_preserved": 5,
+        "conclusions_preserved": 5,
+        "lost": 0,
+        "negatives_preserved": 1,
+        "proofs_preserved": true,
+        "unexpected": 0,
+        "unsupported_preserved": 1
+      },
+      "preservation_denominators": {
+        "admitted_assertions": 5,
+        "negative_assertions": 1,
+        "supported_conclusions": 5,
+        "unsupported_conclusions": 1
+      },
+      "properties": 4,
+      "provenance_checks": 3,
+      "provenance_denominator": 3,
+      "qualified_search_and_evaluation_seconds": 0.052663,
+      "representation_coverage": {
+        "after": 4,
+        "before": 1,
+        "denominator": 10
+      }
+    },
+    "library": {
+      "classes": 2,
+      "development_competency": {
+        "after": 2,
+        "before": 0,
+        "denominator": 2
+      },
+      "false_mutation_rate": {
+        "denominator": 7,
+        "numerator": 0
+      },
+      "gap_precision": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "gap_recall": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "generated_extensions": 17,
+      "isolated": true,
+      "joint_seconds": 0.300434,
+      "preservation": {
+        "assertions_preserved": 5,
+        "conclusions_preserved": 5,
+        "lost": 0,
+        "negatives_preserved": 1,
+        "proofs_preserved": true,
+        "unexpected": 0,
+        "unsupported_preserved": 1
+      },
+      "preservation_denominators": {
+        "admitted_assertions": 5,
+        "negative_assertions": 1,
+        "supported_conclusions": 5,
+        "unsupported_conclusions": 1
+      },
+      "properties": 4,
+      "provenance_checks": 3,
+      "provenance_denominator": 3,
+      "qualified_search_and_evaluation_seconds": 0.048568,
+      "representation_coverage": {
+        "after": 4,
+        "before": 1,
+        "denominator": 10
+      }
+    },
+    "translated": {
+      "classes": 2,
+      "development_competency": {
+        "after": 2,
+        "before": 0,
+        "denominator": 2
+      },
+      "false_mutation_rate": {
+        "denominator": 7,
+        "numerator": 0
+      },
+      "gap_precision": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "gap_recall": {
+        "denominator": 3,
+        "numerator": 3
+      },
+      "generated_extensions": 17,
+      "isolated": true,
+      "joint_seconds": 0.301676,
+      "preservation": {
+        "assertions_preserved": 5,
+        "conclusions_preserved": 5,
+        "lost": 0,
+        "negatives_preserved": 1,
+        "proofs_preserved": true,
+        "unexpected": 0,
+        "unsupported_preserved": 1
+      },
+      "preservation_denominators": {
+        "admitted_assertions": 5,
+        "negative_assertions": 1,
+        "supported_conclusions": 5,
+        "unsupported_conclusions": 1
+      },
+      "properties": 4,
+      "provenance_checks": 3,
+      "provenance_denominator": 3,
+      "qualified_search_and_evaluation_seconds": 0.049331,
+      "representation_coverage": {
+        "after": 4,
+        "before": 1,
+        "denominator": 10
+      }
+    }
+  },
+  "results": {
+    "garden": {
+      "P001": {
+        "elapsed_seconds": 0.067144,
+        "expected": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "observed": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P002": {
+        "elapsed_seconds": 0.084781,
+        "expected": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "observed": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "status": "PASS"
+      },
+      "P003": {
+        "elapsed_seconds": 6.8e-05,
+        "expected": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "observed": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "status": "PASS"
+      },
+      "P004": {
+        "elapsed_seconds": 0.019857,
+        "expected": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "observed": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P005": {
+        "elapsed_seconds": 0.019256,
+        "expected": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "observed": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P006": {
+        "elapsed_seconds": 6e-06,
+        "expected": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "observed": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "status": "PASS"
+      },
+      "P007": {
+        "elapsed_seconds": 1.1e-05,
+        "expected": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "observed": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "status": "PASS"
+      },
+      "P008": {
+        "elapsed_seconds": 2e-06,
+        "expected": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "observed": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "status": "PASS"
+      },
+      "P009": {
+        "elapsed_seconds": 0.023399,
+        "expected": {
+          "blocked": true,
+          "no_change": true
+        },
+        "observed": {
+          "blocked": true,
+          "no_change": true
+        },
+        "status": "PASS"
+      },
+      "P010": {
+        "elapsed_seconds": 0.001353,
+        "expected": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "observed": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "status": "PASS"
+      },
+      "P011": {
+        "elapsed_seconds": 8e-06,
+        "expected": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "observed": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "status": "PASS"
+      },
+      "P012": {
+        "elapsed_seconds": 4e-06,
+        "expected": {
+          "composed_operators": 6,
+          "translated_namespace_used": false,
+          "unseen_questions": 2
+        },
+        "observed": {
+          "composed_operators": 6,
+          "translated_namespace_used": false,
+          "unseen_questions": 2
+        },
+        "status": "PASS"
+      },
+      "P013": {
+        "reason": "optional sequential branch pinning reserved for HOMEOSTASIS",
+        "status": "DEFERRED"
+      },
+      "P014": {
+        "elapsed_seconds": 0.035964,
+        "expected": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "observed": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "status": "PASS"
+      }
+    },
+    "library": {
+      "P001": {
+        "elapsed_seconds": 0.059687,
+        "expected": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "observed": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P002": {
+        "elapsed_seconds": 0.08717,
+        "expected": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "observed": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "status": "PASS"
+      },
+      "P003": {
+        "elapsed_seconds": 7.1e-05,
+        "expected": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "observed": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "status": "PASS"
+      },
+      "P004": {
+        "elapsed_seconds": 0.020183,
+        "expected": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "observed": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P005": {
+        "elapsed_seconds": 0.021276,
+        "expected": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "observed": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P006": {
+        "elapsed_seconds": 8e-06,
+        "expected": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "observed": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "status": "PASS"
+      },
+      "P007": {
+        "elapsed_seconds": 1e-05,
+        "expected": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "observed": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "status": "PASS"
+      },
+      "P008": {
+        "elapsed_seconds": 3e-06,
+        "expected": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "observed": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "status": "PASS"
+      },
+      "P009": {
+        "elapsed_seconds": 0.021116,
+        "expected": {
+          "blocked": true,
+          "no_change": true
+        },
+        "observed": {
+          "blocked": true,
+          "no_change": true
+        },
+        "status": "PASS"
+      },
+      "P010": {
+        "elapsed_seconds": 0.001394,
+        "expected": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "observed": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "status": "PASS"
+      },
+      "P011": {
+        "elapsed_seconds": 1e-05,
+        "expected": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "observed": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "status": "PASS"
+      },
+      "P012": {
+        "elapsed_seconds": 4e-06,
+        "expected": {
+          "composed_operators": 6,
+          "translated_namespace_used": false,
+          "unseen_questions": 2
+        },
+        "observed": {
+          "composed_operators": 6,
+          "translated_namespace_used": false,
+          "unseen_questions": 2
+        },
+        "status": "PASS"
+      },
+      "P013": {
+        "reason": "optional sequential branch pinning reserved for HOMEOSTASIS",
+        "status": "DEFERRED"
+      },
+      "P014": {
+        "elapsed_seconds": 0.034745,
+        "expected": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "observed": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "status": "PASS"
+      }
+    },
+    "translated": {
+      "P001": {
+        "elapsed_seconds": 0.062191,
+        "expected": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "observed": {
+          "category_coverage": 1,
+          "class_operations": [
+            "add_class"
+          ],
+          "gap": "SUPPORTED_SCHEMA_GAP",
+          "subclass_operations": [
+            "add_subclass"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P002": {
+        "elapsed_seconds": 0.080344,
+        "expected": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "observed": {
+          "datatype_operator": [
+            "add_datatype_property"
+          ],
+          "object_operator": [
+            "add_object_property"
+          ],
+          "one_object_observation": true
+        },
+        "status": "PASS"
+      },
+      "P003": {
+        "elapsed_seconds": 4.9e-05,
+        "expected": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "observed": {
+          "classes": 1,
+          "independent_reference": true,
+          "missing_qualifier_rejected": true,
+          "properties": 3,
+          "source_preserved": true,
+          "three_role_claims": true
+        },
+        "status": "PASS"
+      },
+      "P004": {
+        "elapsed_seconds": 0.022763,
+        "expected": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "observed": {
+          "already_covered": 1,
+          "no_change": true,
+          "states": [
+            "NO_GAP",
+            "MAPPING_ERROR",
+            "SUSPECTED_SCHEMA_GAP"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P005": {
+        "elapsed_seconds": 0.018909,
+        "expected": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "observed": {
+          "extension_count": 0,
+          "malformed_rejected": true,
+          "no_change": true,
+          "states": [
+            "MAPPING_ERROR",
+            "MISSING_INFORMATION",
+            "UNSUPPORTED_ASSERTION",
+            "MISSING_INFORMATION"
+          ]
+        },
+        "status": "PASS"
+      },
+      "P006": {
+        "elapsed_seconds": 6e-06,
+        "expected": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "observed": {
+          "all_preserve_the_observation": true,
+          "choices": 2,
+          "structural_sizes": [
+            4,
+            7
+          ]
+        },
+        "status": "PASS"
+      },
+      "P007": {
+        "elapsed_seconds": 8e-06,
+        "expected": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "observed": {
+          "after": 4,
+          "after_questions": 2,
+          "before": 1,
+          "before_questions": 0
+        },
+        "status": "PASS"
+      },
+      "P008": {
+        "elapsed_seconds": 1e-06,
+        "expected": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "observed": {
+          "assertions_preserved": 5,
+          "conclusions_preserved": 5,
+          "lost": 0,
+          "negatives_preserved": 1,
+          "proofs_preserved": true,
+          "unexpected": 0,
+          "unsupported_preserved": 1
+        },
+        "status": "PASS"
+      },
+      "P009": {
+        "elapsed_seconds": 0.024416,
+        "expected": {
+          "blocked": true,
+          "no_change": true
+        },
+        "observed": {
+          "blocked": true,
+          "no_change": true
+        },
+        "status": "PASS"
+      },
+      "P010": {
+        "elapsed_seconds": 0.001381,
+        "expected": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "observed": {
+          "event_bytes_preserved": true,
+          "isolated": true,
+          "original_pin_preserved": true
+        },
+        "status": "PASS"
+      },
+      "P011": {
+        "elapsed_seconds": 7e-06,
+        "expected": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "observed": {
+          "chosen_operations": 4,
+          "equal_coverage": true,
+          "larger_operations": 7
+        },
+        "status": "PASS"
+      },
+      "P012": {
+        "elapsed_seconds": 3e-06,
+        "expected": {
+          "composed_operators": 6,
+          "translated_namespace_used": true,
+          "unseen_questions": 2
+        },
+        "observed": {
+          "composed_operators": 6,
+          "translated_namespace_used": true,
+          "unseen_questions": 2
+        },
+        "status": "PASS"
+      },
+      "P013": {
+        "reason": "optional sequential branch pinning reserved for HOMEOSTASIS",
+        "status": "DEFERRED"
+      },
+      "P014": {
+        "elapsed_seconds": 0.048141,
+        "expected": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "observed": {
+          "reasoning_incomplete": true,
+          "reasoning_recommendation": "NO_CHANGE",
+          "search_incomplete": true,
+          "search_recommendation": "NO_CHANGE"
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  "versions": {
+    "pydantic": "2.14.4",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  }
+}

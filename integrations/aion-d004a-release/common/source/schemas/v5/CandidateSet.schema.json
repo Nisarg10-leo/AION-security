@@ -1,0 +1,379 @@
+{
+  "$defs": {
+    "AddClass": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "add_class",
+          "title": "Op",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "type_id"
+      ],
+      "title": "AddClass",
+      "type": "object"
+    },
+    "AddConstraint": {
+      "additionalProperties": false,
+      "properties": {
+        "class_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Class Id",
+          "type": "string"
+        },
+        "maximum": {
+          "maximum": 256,
+          "minimum": 0,
+          "title": "Maximum",
+          "type": "integer"
+        },
+        "minimum": {
+          "maximum": 256,
+          "minimum": 0,
+          "title": "Minimum",
+          "type": "integer"
+        },
+        "op": {
+          "const": "add_constraint",
+          "title": "Op",
+          "type": "string"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "class_id",
+        "predicate_id",
+        "minimum",
+        "maximum"
+      ],
+      "title": "AddConstraint",
+      "type": "object"
+    },
+    "AddDatatypeProperty": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Domain",
+          "type": "string"
+        },
+        "op": {
+          "const": "add_datatype_property",
+          "title": "Op",
+          "type": "string"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        },
+        "range": {
+          "enum": [
+            "http://www.w3.org/2001/XMLSchema#string",
+            "http://www.w3.org/2001/XMLSchema#boolean",
+            "http://www.w3.org/2001/XMLSchema#integer"
+          ],
+          "title": "Range",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "predicate_id",
+        "domain",
+        "range"
+      ],
+      "title": "AddDatatypeProperty",
+      "type": "object"
+    },
+    "AddObjectProperty": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Domain",
+          "type": "string"
+        },
+        "op": {
+          "const": "add_object_property",
+          "title": "Op",
+          "type": "string"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        },
+        "range": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Range",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "predicate_id",
+        "domain",
+        "range"
+      ],
+      "title": "AddObjectProperty",
+      "type": "object"
+    },
+    "AddSubclass": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "add_subclass",
+          "title": "Op",
+          "type": "string"
+        },
+        "parent": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Parent",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "type_id",
+        "parent"
+      ],
+      "title": "AddSubclass",
+      "type": "object"
+    },
+    "ClassMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "category",
+          "title": "Kind",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "type_id"
+      ],
+      "title": "ClassMapping",
+      "type": "object"
+    },
+    "PredicateMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "binary",
+          "title": "Kind",
+          "type": "string"
+        },
+        "predicate_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Predicate Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "predicate_id"
+      ],
+      "title": "PredicateMapping",
+      "type": "object"
+    },
+    "Proposal": {
+      "additionalProperties": false,
+      "properties": {
+        "mappings": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/SemanticMapping"
+          },
+          "maxItems": 32,
+          "title": "Mappings",
+          "type": "array"
+        },
+        "operations": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "add_class": "#/$defs/AddClass",
+                "add_constraint": "#/$defs/AddConstraint",
+                "add_datatype_property": "#/$defs/AddDatatypeProperty",
+                "add_object_property": "#/$defs/AddObjectProperty",
+                "add_subclass": "#/$defs/AddSubclass"
+              },
+              "propertyName": "op"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/AddClass"
+              },
+              {
+                "$ref": "#/$defs/AddSubclass"
+              },
+              {
+                "$ref": "#/$defs/AddObjectProperty"
+              },
+              {
+                "$ref": "#/$defs/AddDatatypeProperty"
+              },
+              {
+                "$ref": "#/$defs/AddConstraint"
+              }
+            ]
+          },
+          "maxItems": 32,
+          "title": "Operations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "operations"
+      ],
+      "title": "Proposal",
+      "type": "object"
+    },
+    "QualifiedMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "qualified",
+          "title": "Kind",
+          "type": "string"
+        },
+        "object_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Object Role",
+          "type": "string"
+        },
+        "qualifier_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Qualifier Role",
+          "type": "string"
+        },
+        "subject_role": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Subject Role",
+          "type": "string"
+        },
+        "type_id": {
+          "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[A-Za-z0-9._~:/?#@!$&'()*+,;=%-]+$",
+          "title": "Type Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "type_id",
+        "subject_role",
+        "object_role",
+        "qualifier_role"
+      ],
+      "title": "QualifiedMapping",
+      "type": "object"
+    },
+    "SemanticMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "representation": {
+          "discriminator": {
+            "mapping": {
+              "binary": "#/$defs/PredicateMapping",
+              "category": "#/$defs/ClassMapping",
+              "qualified": "#/$defs/QualifiedMapping"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/ClassMapping"
+            },
+            {
+              "$ref": "#/$defs/PredicateMapping"
+            },
+            {
+              "$ref": "#/$defs/QualifiedMapping"
+            }
+          ],
+          "title": "Representation"
+        },
+        "semantic_key": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$",
+          "title": "Semantic Key",
+          "type": "string"
+        }
+      },
+      "required": [
+        "semantic_key",
+        "representation"
+      ],
+      "title": "SemanticMapping",
+      "type": "object"
+    }
+  },
+  "$id": "urn:aion:schema:v5:CandidateSet",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "incomplete": {
+      "default": false,
+      "title": "Incomplete",
+      "type": "boolean"
+    },
+    "proposals": {
+      "items": {
+        "$ref": "#/$defs/Proposal"
+      },
+      "maxItems": 64,
+      "title": "Proposals",
+      "type": "array"
+    },
+    "reason": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reason"
+    },
+    "schema_version": {
+      "const": "5.0",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "proposals"
+  ],
+  "title": "CandidateSet",
+  "type": "object"
+}

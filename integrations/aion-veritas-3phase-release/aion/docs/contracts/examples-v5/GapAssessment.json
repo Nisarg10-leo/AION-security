@@ -1,0 +1,66 @@
+{
+  "schema_version": "5.0",
+  "gap_id": "gap:316fce321267bf47ee8715032d34e0e847e54bd6cc6f68210c95203c6c68613f",
+  "base_version": "https://example.test/aion/library/synapse-v1",
+  "base_fingerprint": "66701b0550b49f9e05fc58faea76d2b2c3e5f7d7d802227108be782513fc44c9",
+  "snapshot_fingerprint": "dc68f7aa469da1add1740ddc14c0cf9588fa1d9a4ccfc1f00ba94f7f8b6f8517",
+  "observation": {
+    "observation_id": "obs-qualified",
+    "semantic_key": "qualified",
+    "requirement": {
+      "kind": "qualified",
+      "subject_id": "synthetic:library:item",
+      "object": {
+        "kind": "entity",
+        "entity_id": "synthetic:library:site-a"
+      },
+      "qualifier": {
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "128"
+      }
+    },
+    "original_term": null,
+    "original_description": "synthetic structured source observation",
+    "source_id": "synthetic:library:notebook-a",
+    "source_record_id": "entry-1",
+    "source_fingerprint": {
+      "snapshot_id": "fixture-snapshot-1",
+      "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+    },
+    "source_times": {
+      "published_at": "2026-01-12T00:00:00Z",
+      "modified_at": "2026-01-15T00:00:00Z",
+      "retrieved_at": "2026-01-21T00:00:00Z"
+    },
+    "recorded_at": "2026-01-06T12:00:00Z",
+    "valid_time": {
+      "kind": "known",
+      "start": "2026-01-01T00:00:00Z",
+      "end": "2026-02-01T00:00:00Z"
+    },
+    "validity": null,
+    "evidence_ids": [
+      "synthetic:library:evidence-1",
+      "synthetic:library:evidence-2"
+    ],
+    "extraction_method": "synthetic.manual",
+    "epistemic_status": "reported"
+  },
+  "mappings": [],
+  "failed_requirements": [
+    "reviewed typed requirement lacks a matching representation"
+  ],
+  "competency_questions": [
+    "dev-other-qualified"
+  ],
+  "alternatives": [
+    "an unregistered equivalent could exist outside the declared fragment"
+  ],
+  "affected_ids": [
+    "synthetic:library:item",
+    "synthetic:library:site-a"
+  ],
+  "state": "SUPPORTED_SCHEMA_GAP",
+  "next_action": "generate isolated candidates"
+}

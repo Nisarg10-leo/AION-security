@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "task_id": "synthetic:library:task-1",
+  "ontology_version": "https://example.test/aion/library/v1",
+  "outcome": "answered",
+  "answer": "The synthetic notebooks give different branch reports.",
+  "claim_ids": [
+    "synthetic:library:claim-a",
+    "synthetic:library:claim-b"
+  ],
+  "evidence_ids": [
+    "synthetic:library:evidence-1",
+    "synthetic:library:evidence-2"
+  ]
+}

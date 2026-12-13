@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "type": "InfrastructureControlChanged",
+  "id": "EVT-T2",
+  "time_label": "T2",
+  "occurred_at": "2026-12-10T14:30:00Z",
+  "actor": "synthetic-engineer",
+  "service": "orders-api",
+  "control": "cloudflare-waf-sqli-rule",
+  "previous_status": "active",
+  "new_status": "inactive",
+  "temporary": true,
+  "reason": "Debugging a checkout timeout"
+}

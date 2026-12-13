@@ -1,0 +1,539 @@
+{
+  "$defs": {
+    "assess_exposure_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "assess_exposure"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "assess_exposure_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "object"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "context",
+                "exposure"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "assess_risk_decision_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "assess_risk_decision"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "assess_risk_decision_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "object"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "context",
+                "decision"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evaluate_defensive_options_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "evaluate_defensive_options"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "evaluate_defensive_options_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "object"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "context",
+                "counterfactual"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "explain_decision_change_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "explain_decision_change"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "explain_decision_change_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "previous_context": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "context",
+                "previous_context"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "list_affected_decisions_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "list_affected_decisions"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "list_affected_decisions_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "previous_context": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "context",
+                "previous_context"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reconstruct_historical_assessment_request": {
+      "allOf": [
+        {
+          "$ref": "Request.schema.json"
+        },
+        {
+          "properties": {
+            "query": {
+              "properties": {
+                "op": {
+                  "const": "reconstruct_historical_assessment"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reconstruct_historical_assessment_response": {
+      "allOf": [
+        {
+          "$ref": "Response.schema.json"
+        },
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "null"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "null"
+                },
+                "error": {
+                  "type": "string"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "message": {
+                  "type": "string"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "error",
+                "message"
+              ]
+            },
+            {
+              "properties": {
+                "changes": {
+                  "maxItems": 0
+                },
+                "context": {
+                  "type": "object"
+                },
+                "counterfactual": {
+                  "type": "null"
+                },
+                "decision": {
+                  "type": "object"
+                },
+                "error": {
+                  "type": "null"
+                },
+                "exposure": {
+                  "type": "null"
+                },
+                "previous_context": {
+                  "type": "null"
+                }
+              },
+              "required": [
+                "context",
+                "decision"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

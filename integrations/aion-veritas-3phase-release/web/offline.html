@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AION SENTINEL · Offline release walkthrough</title>
+<style>
+:root{font:17px/1.6 system-ui,sans-serif;color:#142638;background:#f2f5f7}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#12314b;color:#fff;padding:2.2rem max(1.3rem,calc((100% - 980px)/2)) 2.5rem}
+header p{max-width:680px;margin:.45rem 0 0;color:#dbeaf8}
+h1{font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.04em;line-height:1.05;margin:.6rem 0}
+h2{font-size:1.35rem;margin:.1rem 0 .65rem;line-height:1.3}
+main,footer{width:min(980px,calc(100% - 2.2rem));margin:auto}
+nav{display:flex;gap:.7rem 1.3rem;flex-wrap:wrap;padding:1.1rem 0 .7rem}
+a{color:#134e79;text-underline-offset:3px}
+button{background:#dceef8;border:1px solid #87afc7;border-radius:.45rem;color:#13283b;font:inherit;padding:.3rem .7rem;cursor:pointer}
+:focus-visible{outline:3px solid #dc7800;outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin:.3rem 0 1.2rem}
+.stat,section{background:#fff;border:1px solid #cbd8e1;border-radius:.75rem;padding:1rem 1.15rem}
+.stat strong{display:block;font-size:1.65rem;color:#093e5b}
+section{margin:1rem 0;scroll-margin-top:1rem}
+.table-wrap{overflow:auto}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:.56rem .7rem;border-bottom:1px solid #d7e2e9}
+th{background:#eef4f8}
+td:nth-child(2),code{overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:650;color:#134e79;margin-top:.8rem}
+pre{background:#eef4f8;padding:.8rem;white-space:pre-wrap;overflow-wrap:anywhere}
+footer{margin:1.7rem auto;font-size:.92rem;color:#3e576c}
+@media (prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media print{header{background:#fff;color:#142638;padding:.6rem}header p{color:#142638}nav,button{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header id="start">
+  <p>Recorded offline walkthrough · engine <code>ad9f36e</code></p>
+  <h1>AION SENTINEL</h1>
+  <p>Follow a reviewed security assertion through admission, a scoped proof, a preventive decision and a simulated defensive response.</p>
+</header>
+<main>
+  <nav aria-label="Walkthrough">
+    <a href="#review">Admission and proof</a>
+    <a href="#policy">Guardrail history</a>
+    <a href="#portfolio">Defensive portfolio</a>
+    <button type="button" id="reset">Reset presentation</button>
+  </nav>
+  <div class="stats" aria-label="Frozen run results">
+    <div class="stat"><strong>12/12</strong>Semantic checks passed</div>
+    <div class="stat"><strong>250</strong>Synthetic cost units</div>
+    <div class="stat"><strong>25 min</strong>Modeled parallel downtime</div>
+  </div>
+  <section id="review">
+    <h2>Admission and proof</h2>
+    <p>The fixture candidate received <code>ADMITTED_UNDER_POLICY</code> after explicit review <code>sentinel:review:checkout-assurance-1</code>. The table follows the second scoped composition before admission, after approval and after withdrawal.</p>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Cutoff</th><th scope="col">Combined status</th><th scope="col">Proof IDs</th></tr></thead>
+    <tbody><tr><td>5</td><td>INSUFFICIENT_EVIDENCE</td><td>0</td></tr><tr><td>6</td><td>SUPPORTED_COMBINED_POTENTIAL_EXPOSURE</td><td>13</td></tr><tr><td>7</td><td>INSUFFICIENT_EVIDENCE</td><td>0</td></tr></tbody></table></div>
+    <details id="evidence"><summary>Source passage, receipt and proof IDs</summary><pre>{
+  &quot;check_results&quot;: {
+    &quot;S001&quot;: true,
+    &quot;S002&quot;: true,
+    &quot;S003&quot;: true,
+    &quot;S004&quot;: true,
+    &quot;S005&quot;: true,
+    &quot;S006&quot;: true,
+    &quot;S007&quot;: true,
+    &quot;S008&quot;: true,
+    &quot;S009&quot;: true,
+    &quot;S010&quot;: true,
+    &quot;S011&quot;: true,
+    &quot;S012&quot;: true
+  },
+  &quot;review&quot;: {
+    &quot;commit_sequence&quot;: 6,
+    &quot;disposition_claim_id&quot;: &quot;d001:claim:a9318f37f61f0690d4090d6a411863ed214327dde50395a5130f0c0edd81efc3&quot;,
+    &quot;evidence_expires_at&quot;: &quot;2026-02-24T12:00:00Z&quot;,
+    &quot;interpretation_sha256&quot;: &quot;10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a&quot;,
+    &quot;review_id&quot;: &quot;sentinel:review:checkout-assurance-1&quot;,
+    &quot;reviewer_id&quot;: &quot;sentinel:review-authority&quot;,
+    &quot;witness_id&quot;: &quot;sentinel:witness:10bf0bbd8c8c4c60c9a505dbc23cf2f08e32f3a412b1ab5cc15f687cd4262e3a&quot;
+  },
+  &quot;scoped_proof_ids&quot;: [
+    &quot;why:066117ad3eb7ce6355c8c5c069450d00b723df332515e52b710a1debee979f40&quot;,
+    &quot;why:12024f5c592f67fa5213e59fe03872c53fc794dca05386e2f6241087d88e828d&quot;,
+    &quot;why:2097feafe3658b3654f125c0091e71a66b871eaff5f9e3cdd43aba81fdd3013c&quot;,
+    &quot;why:219255237d37bb9ccf98e02b316f0e74bfad5acd8cc79bf30d4c1cd0706c0e5a&quot;,
+    &quot;why:2b7a83c480efda69db7f95c6d73d4919fbd6aa893afcb58a2c54ea59727ba53e&quot;,
+    &quot;why:2ce96985ce492816e7db0d9cbdc035e28d54df5a0277d1ffb0fb8fc6d3a8e8f7&quot;,
+    &quot;why:2dc008009942704d160991042193812af3db3f5b69a5b23c85567e68bbfb7341&quot;,
+    &quot;why:43afc372d957cb0057050973052971e6dfac567c4a64cc0d6eb5a81aadb93f34&quot;,
+    &quot;why:9a4926083223c042c874674e766450523a6f1d5aafaa641c034b5925e1424380&quot;,
+    &quot;why:a09751d9e0bf9befbe68831e4404887e330517689fa4042bf992b918d27fbaaf&quot;,
+    &quot;why:ce81bd5aa3e4418b2af4848c422bb7f1b1c982fcd1ec18c58389a5f182dcc2df&quot;,
+    &quot;why:df3b26b9a2ea689e021bac58d6f2bb670c0335cf24203c5d11e26ffe9122f201&quot;,
+    &quot;why:dfb1b730b38c5dd6b1c873e482e71a2ab79b9b4ee2cd582c7d842acc7bbbbd8e&quot;
+  ],
+  &quot;source&quot;: {
+    &quot;end_byte&quot;: 232,
+    &quot;evidence_id&quot;: &quot;synthetic:d001:evidence-veritas-sentinel-current&quot;,
+    &quot;excerpt&quot;: &quot;A signed review records that the shared assurance condition is applicable in the synthetic checkout deployment in normal-payment-mode.&quot;,
+    &quot;source_fingerprint&quot;: {
+      &quot;content_sha256&quot;: &quot;26dbc1417b6fa8237b32ab87a86012f7fe1ca04c4c03eee9dd6ea62507732ccc&quot;,
+      &quot;snapshot_id&quot;: &quot;synthetic:d001:snapshot-veritas-sentinel-current&quot;
+    },
+    &quot;source_id&quot;: &quot;synthetic:d001:source-veritas-sentinel-current&quot;,
+    &quot;source_record_id&quot;: &quot;synthetic:d001:record-veritas-sentinel-current&quot;,
+    &quot;start_byte&quot;: 98
+  }
+}</pre></details>
+    <p>Proposal inputs are prerecorded fixtures. Live LLM inference is unmeasured.</p>
+  </section>
+  <section id="policy">
+    <h2>One guardrail through four cutoffs</h2>
+    <p>Removing shared protection first triggers a block. The guardrail is held when proof is insufficient, retired when verified standby protection supports the change, and reactivated after withdrawal.</p>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Cutoff</th><th scope="col">Change verdict</th><th scope="col">Guardrail</th></tr></thead>
+    <tbody><tr><td>4</td><td>BLOCK_UNDER_MODELED_POLICY</td><td>ACTIVE</td></tr><tr><td>10</td><td>INSUFFICIENT_EVIDENCE</td><td>HELD_FOR_REVIEW</td></tr><tr><td>14</td><td>PASS_UNDER_MODELED_POLICY</td><td>RETIRED</td></tr><tr><td>15</td><td>BLOCK_UNDER_MODELED_POLICY</td><td>ACTIVE</td></tr></tbody></table></div>
+  </section>
+  <section id="portfolio">
+    <h2>Defensive portfolio</h2>
+    <p>At cutoff 16 the engine recommended the following two options within modeled cost and downtime limits.</p>
+    <ul><li><code>synthetic:veritas:nexus-opt-checkout</code></li><li><code>synthetic:veritas:nexus-opt-secondary</code></li></ul>
+    <p>A fresh replay reconstructed both the earlier combined assessment and the unrelated risk decision exactly.</p>
+  </section>
+</main>
+<footer>
+  <div>World-valid time <code>2026-02-15T12:00:00+00:00</code></div>
+  <div>Recorded event log SHA-256 <code>491134cc2bc03b6304f9e70d4ffbd3d5036d2e039af2d74288f833aeab0ab8ca</code></div>
+</footer>
+<script>
+document.getElementById("reset").addEventListener("click", () => {
+  for (const disclosure of document.querySelectorAll("details")) disclosure.open = false;
+  window.location.hash = "start";
+  document.getElementById("start").scrollIntoView({behavior: "instant"});
+});
+</script>
+</body>
+</html>

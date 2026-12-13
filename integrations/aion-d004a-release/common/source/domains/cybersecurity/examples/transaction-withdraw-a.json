@@ -1,0 +1,1 @@
+{"operations":[{"claim_id":"d001:claim:9349ef88dcc3ea265a11673adb5fa54636f11bbc1a63119fc303df59df3051f5","ontology_version":"https://aion.example/cybersecurity/v1","reason":"Source A withdrew its eligible range","type":"claim_retracted"}],"request_id":"synthetic:d001:withdraw-a","schema_version":"3.0"}

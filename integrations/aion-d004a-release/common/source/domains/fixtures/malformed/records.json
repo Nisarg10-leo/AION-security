@@ -1,0 +1,181 @@
+{
+  "schema_version": "2.0",
+  "ontology_version": "https://example.test/aion/library/cortex-v1",
+  "evidence": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "evidence_id": "synthetic:library:evidence-1",
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "locator": "line-1",
+        "excerpt": "Invented library notebook entry 1 for GENESIS tests."
+      },
+      "kind": "observed",
+      "content": "Tampered synthetic content",
+      "metadata": {
+        "fixture": true,
+        "attribution": {
+          "format": "notebook"
+        }
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "evidence_id": "synthetic:library:evidence-2",
+        "source_id": "synthetic:library:notebook-b",
+        "source_record_id": "entry-2",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-2",
+          "content_sha256": "d9fc88c2263c1c75e67a04e7b3c02402d29a97d5ab78d35a6e652dbba14c541f"
+        },
+        "locator": "line-2",
+        "excerpt": "Invented library notebook entry 2 for GENESIS tests."
+      },
+      "kind": "observed",
+      "content": "Invented library notebook entry 2 for GENESIS tests.",
+      "metadata": {
+        "fixture": true,
+        "attribution": {
+          "format": "notebook"
+        }
+      }
+    }
+  ],
+  "entities": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:library:item",
+        "type_id": "https://example.test/aion/library/ReferenceBook",
+        "label": "Fixture Book"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:library:site-a",
+        "type_id": "https://example.test/aion/library/Branch",
+        "label": "Fixture site A"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "entity_id": "synthetic:library:site-b",
+        "type_id": "https://example.test/aion/library/Branch",
+        "label": "Fixture site B"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:library:claim-a",
+        "subject_id": "synthetic:library:item",
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:site-a"
+        },
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "evidence_ids": [
+          "synthetic:library:missing-evidence"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/library/cortex-v1"
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:library:claim-b",
+        "subject_id": "synthetic:library:item",
+        "predicate_id": "https://example.test/aion/library/heldAt",
+        "object": {
+          "kind": "entity",
+          "entity_id": "synthetic:library:item"
+        },
+        "source_id": "synthetic:library:notebook-b",
+        "source_record_id": "entry-2",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-2",
+          "content_sha256": "d9fc88c2263c1c75e67a04e7b3c02402d29a97d5ab78d35a6e652dbba14c541f"
+        },
+        "evidence_ids": [
+          "synthetic:library:evidence-2"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/library/cortex-v1",
+        "contradiction_ids": [
+          "synthetic:library:claim-a"
+        ]
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "1.0",
+        "claim_id": "synthetic:library:claim-literal",
+        "subject_id": "synthetic:library:item",
+        "predicate_id": "https://example.test/aion/library/pageCount",
+        "object": {
+          "kind": "literal",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "value": "128"
+        },
+        "source_id": "synthetic:library:notebook-a",
+        "source_record_id": "entry-1",
+        "source_fingerprint": {
+          "snapshot_id": "fixture-snapshot-1",
+          "content_sha256": "d400548c344c5a0c9d72e2d4d3538f218c9ad90a2d5b8738d68da4d10e315211"
+        },
+        "evidence_ids": [
+          "synthetic:library:evidence-1"
+        ],
+        "extraction_method": "synthetic.manual",
+        "epistemic_status": "reported",
+        "valid_time": {
+          "kind": "unknown"
+        },
+        "transaction_time": {
+          "recorded_at": "2026-01-06T12:00:00Z"
+        },
+        "ontology_version": "https://example.test/aion/library/cortex-v1"
+      },
+      "metadata": {
+        "normalizer": "synthetic-fixture"
+      }
+    }
+  ]
+}

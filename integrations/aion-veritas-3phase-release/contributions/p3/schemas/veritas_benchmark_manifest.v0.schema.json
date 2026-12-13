@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"aion-veritas-benchmark/v0",
+  "title":"VERITAS pinned workload manifest",
+  "description":"Benchmark input contract for fixed query IDs. D001 workloads are phase one; decision/PREVENT workloads remain phase two and require their approved contracts before execution.",
+  "type":"object",
+  "required":["api_version","dataset","ontology_pins","contract_pins","workloads"],
+  "properties":{
+    "api_version":{"const":"aion-veritas-benchmark/v0"},
+    "dataset":{"type":"object","required":["id","sha256"],"properties":{"id":{"type":"string","minLength":1},"sha256":{"type":"string","pattern":"^[a-fA-F0-9]{64}$"},"record_count":{"type":"integer","minimum":0}},"additionalProperties":false},
+    "ontology_pins":{"type":"object","minProperties":1,"additionalProperties":{"type":"string","minLength":1}},
+    "contract_pins":{"type":"object","minProperties":1,"additionalProperties":{"type":"string","minLength":1}},
+    "workloads":{"type":"array","minItems":1,"items":{"type":"object","required":["sample_id","phase","operation","params"],"properties":{"sample_id":{"type":"string","minLength":1},"phase":{"enum":["d001","veritas_prevent"]},"operation":{"enum":["modeled_exposures","assessment_evidence","decisions_for_evidence","decision_states"]},"params":{"type":"object"},"expected_row_count":{"type":"integer","minimum":0}},"additionalProperties":false}}
+  },
+  "additionalProperties":false
+}

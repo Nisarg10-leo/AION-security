@@ -1,0 +1,38 @@
+{
+  "d004a_archive_manifest_entries_by_packet": {
+    "aion-d004a-person-2.zip": 337,
+    "aion-d004a-person-3.zip": 345,
+    "aion-d004a-person-4.zip": 337,
+    "aion-d004a-person-5.zip": 359,
+    "aion-d004a-person-6.zip": 338,
+    "aion-d004a-unified.zip": 372
+  },
+  "d004a_matching_archives": 6,
+  "d004a_prevent_cutoff_5_edges": 2191,
+  "d004a_prevent_cutoff_5_exact_csv": [
+    "nodes.csv",
+    "edges.csv"
+  ],
+  "d004a_prevent_cutoff_5_nodes": 806,
+  "dashboard_1_exact_replays": {
+    "decisions": "EXACT",
+    "evaluate-block": "EXACT",
+    "evaluate-pass": "EXACT",
+    "graph": "EXACT",
+    "guardrails": "EXACT",
+    "historical-decision": "EXACT",
+    "load": "EXACT",
+    "mitigation": "EXACT",
+    "rejected-event": "EXACT",
+    "replay-accepted": "EXACT",
+    "reset": "EXACT"
+  },
+  "nexus_1_exact_replays": {
+    "combined-assessment": "EXACT",
+    "counterfactual": "EXACT",
+    "prevent-new": "EXACT",
+    "prevent-retirement": "EXACT"
+  },
+  "nexus_baseline_additive_paths": 26,
+  "unchanged_core_schema_files": 25
+}

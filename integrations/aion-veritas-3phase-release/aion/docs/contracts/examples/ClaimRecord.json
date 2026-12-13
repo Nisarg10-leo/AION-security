@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "claim_id": "synthetic:library:claim-a",
+  "subject_id": "synthetic:library:item",
+  "predicate_id": "https://example.test/aion/library/heldAt",
+  "object": {
+    "kind": "entity",
+    "entity_id": "synthetic:library:site-a"
+  },
+  "source_id": "synthetic:library:notebook-a",
+  "source_record_id": "entry-1",
+  "source_fingerprint": {
+    "snapshot_id": "fixture-snapshot-1"
+  },
+  "evidence_ids": [
+    "synthetic:library:evidence-1",
+    "synthetic:library:evidence-2"
+  ],
+  "extraction_method": "synthetic.manual",
+  "epistemic_status": "reported",
+  "valid_time": {
+    "kind": "unknown"
+  },
+  "transaction_time": {
+    "recorded_at": "2026-01-06T12:00:00Z"
+  },
+  "ontology_version": "https://example.test/aion/library/v1"
+}

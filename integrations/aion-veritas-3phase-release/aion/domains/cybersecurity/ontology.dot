@@ -1,0 +1,93 @@
+digraph "D001" {
+  graph [rankdir=TB, compound=true, newrank=true, bgcolor="white", pad=.24,
+         labelloc=t, fontsize=19, fontname="DejaVu Sans", nodesep=.32, ranksep=.65,
+         label="AION D001 · Cybersecurity ontology\nSolid: typed property    Blue dashed: SYNAPSE output    Gray dotted: subclass"];
+  node [shape=box, style="rounded,filled", fillcolor="white", color="#7893a7",
+        fontname="DejaVu Sans", fontsize=10, margin=".13,.08"];
+  edge [color="#526776", fontcolor="#233743", fontname="DejaVu Sans", fontsize=8, arrowsize=.59];
+  subgraph cluster_0 {
+    label="Software and inventory"; color="#b8cad8"; style="rounded,filled"; fillcolor="#f2f7fb";
+    IdentifiedThing [label="IdentifiedThing\lidentifier: string\l"];
+    SoftwareRepository [label="SoftwareRepository"];
+    SoftwareComponent [label="SoftwareComponent"];
+    Package [label="Package\lpackageEcosystem: string\lpackageName: string\l"];
+    PackageVersion [label="PackageVersion\lversionText: string\l"];
+    DependencyOccurrence [label="DependencyOccurrence"];
+    ConfigurationSetting [label="ConfigurationSetting\lsettingValue: string\l"];
+  }
+  subgraph cluster_1 {
+    label="Vulnerability intelligence"; color="#b8cad8"; style="rounded,filled"; fillcolor="#f2f7fb";
+    Vulnerability [label="Vulnerability"];
+    SecurityAdvisory [label="SecurityAdvisory"];
+    AdvisoryRevision [label="AdvisoryRevision\ladvisoryRevisionStatus: string\l"];
+    AffectedRange [label="AffectedRange\laffectedRangeListedVersion: string\lrangeType: string\l"];
+    RangeEvent [label="RangeEvent\lrangeEventKind: string\lrangeEventOrdinal: integer\lrangeEventVersion: string\l"];
+    Remediation [label="Remediation"];
+    Weakness [label="Weakness"];
+  }
+  subgraph cluster_2 {
+    label="Threat intelligence"; color="#b8cad8"; style="rounded,filled"; fillcolor="#f2f7fb";
+    AttackTechnique [label="AttackTechnique"];
+    TechniqueRevision [label="TechniqueRevision\ltechniqueDeprecated: boolean\ltechniqueRevoked: boolean\l"];
+    ExplicitTechniqueAssociation [label="ExplicitTechniqueAssociation\ltechniqueAssociationContext: string\l"];
+  }
+  subgraph cluster_3 {
+    label="Provenance projection"; color="#b8cad8"; style="rounded,filled"; fillcolor="#f2f7fb";
+    Source [label="Source"];
+    SourceSnapshot [label="SourceSnapshot"];
+    SourceRecord [label="SourceRecord"];
+    Evidence [label="Evidence"];
+    Claim [label="Claim"];
+    DerivationReference [label="DerivationReference"];
+  }
+  AdvisoryRevision -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  AffectedRange -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  AttackTechnique -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Claim -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  ConfigurationSetting -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  DependencyOccurrence -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  DerivationReference -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Evidence -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  ExplicitTechniqueAssociation -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Package -> SoftwareComponent [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  PackageVersion -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  RangeEvent -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Remediation -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  SecurityAdvisory -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  SoftwareComponent -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  SoftwareRepository -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Source -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  SourceRecord -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  SourceSnapshot -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  TechniqueRevision -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Vulnerability -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  Weakness -> IdentifiedThing [style=dotted, color="#96a5b1", arrowhead=empty, constraint=false];
+  AdvisoryRevision -> AffectedRange [label="advisory Defines\nAffected Range", tooltip="advisoryDefinesAffectedRange"];
+  SecurityAdvisory -> Vulnerability [label="advisory\nDescribes Vulnerability", tooltip="advisoryDescribesVulnerability"];
+  AffectedRange -> RangeEvent [label="affected Range Has Event", tooltip="affectedRangeHasEvent"];
+  AffectedRange -> Package [label="affected Range\nTargets Package", tooltip="affectedRangeTargetsPackage"];
+  Claim -> Evidence [label="claim Supported\nBy Evidence", tooltip="claimSupportedByEvidence"];
+  DependencyOccurrence -> DependencyOccurrence [label="dependency Has\nChild Occurrence", tooltip="dependencyHasChildOccurrence"];
+  DependencyOccurrence -> SoftwareRepository [label="dependency In Repository", tooltip="dependencyInRepository"];
+  DependencyOccurrence -> PackageVersion [label="dependency Resolves\nTo Version", tooltip="dependencyResolvesToVersion"];
+  DerivationReference -> Claim [label="derivation Supports Claim", tooltip="derivationSupportsClaim"];
+  Evidence -> SourceRecord [label="evidence Derived\nFrom Source Record", tooltip="evidenceDerivedFromSourceRecord"];
+  SoftwareRepository -> Vulnerability [label="potential\nRepository Exposure", tooltip="potentialRepositoryExposure", color="#2454a1", fontcolor="#2454a1", style=dashed, constraint=false];
+  AffectedRange -> PackageVersion [label="range Matches Version", tooltip="rangeMatchesVersion"];
+  AffectedRange -> AdvisoryRevision [label="range Recorded\nIn Revision", tooltip="rangeRecordedInRevision"];
+  SoftwareRepository -> SoftwareComponent [label="repository\nContains Component", tooltip="repositoryContainsComponent"];
+  SoftwareRepository -> DependencyOccurrence [label="repository Has Dependency", tooltip="repositoryHasDependency"];
+  SoftwareRepository -> DependencyOccurrence [label="repository Has\nTransitive Dependency", tooltip="repositoryHasTransitiveDependency", color="#2454a1", fontcolor="#2454a1", style=dashed, constraint=false];
+  AdvisoryRevision -> SecurityAdvisory [label="revision Of Advisory", tooltip="revisionOfAdvisory"];
+  TechniqueRevision -> AttackTechnique [label="revision Of Technique", tooltip="revisionOfTechnique"];
+  AdvisoryRevision -> AdvisoryRevision [label="revision\nSupersedes Revision", tooltip="revisionSupersedesRevision"];
+  SourceSnapshot -> Source [label="snapshot Of Source", tooltip="snapshotOfSource"];
+  SourceRecord -> SourceSnapshot [label="source Record\nBelongs To Snapshot", tooltip="sourceRecordBelongsToSnapshot"];
+  ExplicitTechniqueAssociation -> AttackTechnique [label="technique Association\nReferences Technique", tooltip="techniqueAssociationReferencesTechnique"];
+  ExplicitTechniqueAssociation -> Vulnerability [label="technique Association\nReferences Vulnerability", tooltip="techniqueAssociationReferencesVulnerability"];
+  TechniqueRevision -> TechniqueRevision [label="technique Revision\nReplaced By", tooltip="techniqueRevisionReplacedBy"];
+  PackageVersion -> Package [label="version Of Package", tooltip="versionOfPackage"];
+  Vulnerability -> PackageVersion [label="vulnerability\nAffects Version", tooltip="vulnerabilityAffectsVersion", color="#2454a1", fontcolor="#2454a1", style=dashed, constraint=false];
+  Vulnerability -> Remediation [label="vulnerability\nHas Remediation", tooltip="vulnerabilityHasRemediation"];
+  Vulnerability -> Weakness [label="vulnerability\nHas Weakness", tooltip="vulnerabilityHasWeakness"];
+}

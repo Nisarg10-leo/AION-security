@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "ontology_id": "https://example.test/aion/library/ontology",
+  "version": "https://example.test/aion/library/v1",
+  "entity_types": [
+    {
+      "type_id": "https://example.test/aion/library/Book"
+    },
+    {
+      "type_id": "https://example.test/aion/library/Branch"
+    }
+  ],
+  "predicates": [
+    {
+      "kind": "object",
+      "predicate_id": "https://example.test/aion/library/heldAt",
+      "domain": "https://example.test/aion/library/Book",
+      "range": "https://example.test/aion/library/Branch"
+    },
+    {
+      "kind": "datatype",
+      "predicate_id": "https://example.test/aion/library/pageCount",
+      "domain": "https://example.test/aion/library/Book",
+      "range": "http://www.w3.org/2001/XMLSchema#integer"
+    }
+  ]
+}

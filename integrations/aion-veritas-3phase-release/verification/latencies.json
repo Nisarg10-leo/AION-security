@@ -1,0 +1,159 @@
+{
+  "abstention": {
+    "controller_ms": 0.0,
+    "core_ms": 0.0,
+    "end_to_end_ms": 1.176221,
+    "resolution_ms": 1.133851
+  },
+  "admitted-event": {
+    "core_and_dispatch_ms": 880.170609
+  },
+  "analyst": {
+    "controller_ms": 0.9008370000000241,
+    "core_ms": 318.57347,
+    "end_to_end_ms": 1050.546751,
+    "resolution_ms": 6.53862
+  },
+  "blocked": {
+    "core_and_dispatch_ms": 1988.321699
+  },
+  "combined": {
+    "core_and_dispatch_ms": 472.150557
+  },
+  "graph-admitted": {
+    "end_to_end_ms": 505.782598,
+    "graph_ms": 142.147817
+  },
+  "graph-withdrawn": {
+    "end_to_end_ms": 460.447577,
+    "graph_ms": 78.460322
+  },
+  "guardrail-lifecycle": {
+    "core_and_dispatch_ms": 62445.710106
+  },
+  "historical-proof": {
+    "core_and_dispatch_ms": 452.28262
+  },
+  "history": {
+    "core_and_dispatch_ms": 465.11076
+  },
+  "history-again": {
+    "core_and_dispatch_ms": 380.861168
+  },
+  "initial": {
+    "core_and_dispatch_ms": 431.491821
+  },
+  "initial-again": {
+    "core_and_dispatch_ms": 498.146058
+  },
+  "local_http_repetitions": {
+    "method": "One warmup and three measured requests per action. HTTP includes local transport and response decoding. One local synthetic fixture.",
+    "results": {
+      "analyst": {
+        "medians_ms": {
+          "controller_ms": 0.866,
+          "core_ms": 198.691,
+          "end_to_end_ms": 202.8,
+          "http_round_trip_ms": 204.781,
+          "resolution_ms": 3.035
+        },
+        "samples": [
+          {
+            "controller_ms": 0.8664780000000007,
+            "core_ms": 242.520655,
+            "end_to_end_ms": 246.268662,
+            "http_round_trip_ms": 248.1133889814373,
+            "resolution_ms": 2.799804
+          },
+          {
+            "controller_ms": 1.2978909999999928,
+            "core_ms": 152.001024,
+            "end_to_end_ms": 156.42319,
+            "http_round_trip_ms": 158.95558998454362,
+            "resolution_ms": 3.034842
+          },
+          {
+            "controller_ms": 0.8514330000000143,
+            "core_ms": 198.690677,
+            "end_to_end_ms": 202.800487,
+            "http_round_trip_ms": 204.78081199689768,
+            "resolution_ms": 3.15896
+          }
+        ]
+      },
+      "gate": {
+        "medians_ms": {
+          "core_and_dispatch_ms": 2407.733,
+          "http_round_trip_ms": 2414.831
+        },
+        "samples": [
+          {
+            "core_and_dispatch_ms": 2443.414649,
+            "http_round_trip_ms": 2449.7824489953928
+          },
+          {
+            "core_and_dispatch_ms": 2328.557913,
+            "http_round_trip_ms": 2335.6045490072574
+          },
+          {
+            "core_and_dispatch_ms": 2407.733249,
+            "http_round_trip_ms": 2414.830992987845
+          }
+        ]
+      },
+      "graph": {
+        "medians_ms": {
+          "graph_ms": 30.865,
+          "http_round_trip_ms": 483.163
+        },
+        "samples": [
+          {
+            "graph_ms": 30.864631,
+            "http_round_trip_ms": 483.1632470013574
+          },
+          {
+            "graph_ms": 37.935862,
+            "http_round_trip_ms": 434.69606500002556
+          },
+          {
+            "graph_ms": 25.866458,
+            "http_round_trip_ms": 527.0099869812839
+          }
+        ]
+      }
+    }
+  },
+  "pass": {
+    "core_and_dispatch_ms": 2592.995672
+  },
+  "portfolio": {
+    "core_and_dispatch_ms": 9165.513122
+  },
+  "proof": {
+    "core_and_dispatch_ms": 376.213954
+  },
+  "quarantine": {
+    "core_and_dispatch_ms": 377.794636
+  },
+  "reset": {
+    "core_and_dispatch_ms": 518.491078
+  },
+  "source-withdrawal": {
+    "core_and_dispatch_ms": 1096.995974
+  },
+  "standby-replay": {
+    "core_and_dispatch_ms": 922.812447
+  },
+  "standby-withdrawal": {
+    "core_and_dispatch_ms": 885.687663
+  },
+  "tight-portfolio": {
+    "core_and_dispatch_ms": 2644.732622
+  },
+  "withdrawal-block": {
+    "core_and_dispatch_ms": 2670.642329
+  },
+  "withdrawn-proof": {
+    "core_and_dispatch_ms": 471.661955
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "freshness": {
+    "checked_utc": "2026-12-12T08:43:54Z",
+    "sources": {
+      "cwe": {
+        "checked_utc": "2026-12-12T08:44:13Z",
+        "is_stale": false,
+        "local": {
+          "catalog_date": "2026-10-28",
+          "catalog_version": "5.0",
+          "http_etag": null,
+          "http_last_modified": "Tue, 27 Oct 2026 19:46:06 GMT",
+          "xml_member_filename": "cwec_v5.0.xml",
+          "zip_size_bytes": 2119263
+        },
+        "remote": {
+          "content_length": "2119263",
+          "etag": null,
+          "last_modified": "Tue, 27 Oct 2026 19:46:06 GMT"
+        },
+        "snapshot_id": "20261212T071640Z",
+        "source": "cwe"
+      },
+      "mitre": {
+        "checked_utc": "2026-12-12T08:44:13Z",
+        "is_stale": false,
+        "local_domain_versions": {
+          "x-mitre-collection--1f5f1533-f617-4ca8-9ab4-6a02367fa019": "20.1",
+          "x-mitre-collection--90c00720-636b-4485-b342-8751d232bf09": "20.1",
+          "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858": "20.1"
+        },
+        "remote_latest_versions": {
+          "x-mitre-collection--1f5f1533-f617-4ca8-9ab4-6a02367fa019": "20.1",
+          "x-mitre-collection--90c00720-636b-4485-b342-8751d232bf09": "20.1",
+          "x-mitre-collection--dac0d2d7-8653-445c-9bff-82f934c1e858": "20.1"
+        },
+        "snapshot_id": "20261212T072502Z",
+        "source": "mitre",
+        "version_differences": {}
+      },
+      "nvd": {
+        "checked_utc": "2026-12-12T08:44:10Z",
+        "is_stale": false,
+        "local": {
+          "api_total_results": 445487,
+          "modified_last_modified": "2026-12-10T10:00:08-05:00",
+          "modified_sha256": "ee9c581a3e8e972559244d53dd85a0c5cea340aab42a9176a1f77203f1bdb536"
+        },
+        "remote": {
+          "api_total_results": 445487,
+          "modified_last_modified": "2026-12-10T10:00:08-05:00",
+          "modified_sha256": "ee9c581a3e8e972559244d53dd85a0c5cea340aab42a9176a1f77203f1bdb536"
+        },
+        "snapshot_id": "20261212T080957Z",
+        "source": "nvd"
+      },
+      "osv": {
+        "checked_utc": "2026-12-12T08:44:00Z",
+        "delta_scan_capped": false,
+        "is_stale": true,
+        "local": {
+          "all_zip_last_modified_utc": "2026-12-11T20:19:26Z",
+          "etag": "\"dbb69934b134bb1a60e8f1c04f340a3e\"",
+          "last_modified": "Fri, 11 Dec 2026 20:19:26 GMT",
+          "modified_csv_latest_entry": "2026-12-11T21:01:09.824523067Z",
+          "x_goog_generation": "1797020366153789"
+        },
+        "new_or_modified_entries_since_all_zip": 28974,
+        "new_or_modified_entries_since_modified_csv": 28662,
+        "remote": {
+          "content_length": "3344512292",
+          "etag": "\"cbebb2790ad17655b55cc8516a2fdb2d\"",
+          "last_modified": "Sat, 12 Dec 2026 08:34:31 GMT",
+          "modified_csv_latest_entry": "2026-12-12T08:30:09.695494056Z",
+          "modified_csv_x_goog_generation": "1797064415236238",
+          "x_goog_generation": "1797064471811682"
+        },
+        "snapshot_id": "20261211T202925Z",
+        "source": "osv"
+      }
+    }
+  },
+  "inventories": {
+    "d001_batch_counts": {
+      "claims": 130,
+      "entities": 28,
+      "evidence": 6
+    },
+    "veritas_batch_counts": {
+      "claims": 149,
+      "entities": 27,
+      "evidence": 3
+    }
+  },
+  "mode": "SOURCE_GROUNDED_P2",
+  "redistribution": "Lightweight handoff and source attribution only. Full normalized datasets are absent.",
+  "replayed_archive": true,
+  "reported_pipeline_counts": {
+    "ATT&CK": 31975,
+    "CWE": 1477,
+    "NVD": 444546,
+    "OSV": 2670858
+  },
+  "schemas": {
+    "instances_validated": 357,
+    "status": "PASS"
+  },
+  "transactions": [
+    {
+      "accepted_events": 165,
+      "file": "01-initial-ingestion.json",
+      "request_id": "p2:tx1:initial-baseline",
+      "sequence": 1,
+      "source_operations": {
+        "claim_recorded": 130,
+        "entity_registered": 28,
+        "evidence_recorded": 6,
+        "ontology_registered": 1
+      }
+    },
+    {
+      "accepted_events": 69,
+      "file": "02-evidence-correction.json",
+      "request_id": "p2:tx2:evidence-correction",
+      "sequence": 2,
+      "source_operations": {
+        "claim_recorded": 63,
+        "claim_retracted": 1,
+        "entity_registered": 4,
+        "evidence_revised": 1
+      }
+    },
+    {
+      "accepted_events": 12,
+      "file": "03-withdrawal-and-rejection.json",
+      "request_id": "p2:tx3:withdrawal-and-rejected-cve",
+      "sequence": 3,
+      "source_operations": {
+        "claim_recorded": 6,
+        "claim_retracted": 1,
+        "entity_registered": 3,
+        "evidence_recorded": 2
+      }
+    },
+    {
+      "accepted_events": 2,
+      "file": "04-duplicate-delivery.json",
+      "request_id": "p2:tx4:duplicate-delivery",
+      "sequence": 4,
+      "source_operations": {
+        "claim_recorded": 1,
+        "evidence_recorded": 1
+      }
+    },
+    {
+      "accepted_events": 180,
+      "file": "05a-veritas-baseline.json",
+      "request_id": "p2:tx5a:veritas-baseline",
+      "sequence": 5,
+      "source_operations": {
+        "claim_recorded": 149,
+        "entity_registered": 27,
+        "evidence_recorded": 3,
+        "ontology_registered": 1
+      }
+    },
+    {
+      "accepted_events": 14,
+      "file": "05b-same-scope-contradiction.json",
+      "request_id": "p2:tx5b:same-scope-contradiction",
+      "sequence": 6,
+      "source_operations": {
+        "claim_recorded": 8,
+        "disagreement_recorded": 1,
+        "entity_registered": 2,
+        "epistemic_status_changed": 1,
+        "evidence_recorded": 2
+      }
+    },
+    {
+      "accepted_events": 10,
+      "file": "06-unresolved-and-unsupported.json",
+      "request_id": "p2:tx6:unresolved-and-unsupported",
+      "sequence": 7,
+      "source_operations": {
+        "claim_recorded": 6,
+        "entity_registered": 3,
+        "evidence_recorded": 1
+      }
+    }
+  ],
+  "validation": {
+    "adapters": {
+      "d001_adapter": {
+        "cortex_outcome": "VALIDATED",
+        "facts_validated": true
+      },
+      "veritas_adapter": {
+        "cortex_outcome": "VALIDATED",
+        "facts_validated": true
+      }
+    },
+    "status": "PASS",
+    "v3_transactions_committed": [
+      "01-initial-ingestion.json",
+      "02-evidence-correction.json",
+      "03-withdrawal-and-rejection.json",
+      "04-duplicate-delivery.json",
+      "05a-veritas-baseline.json",
+      "05b-same-scope-contradiction.json",
+      "06-unresolved-and-unsupported.json"
+    ]
+  }
+}

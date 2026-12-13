@@ -1,0 +1,195 @@
+{
+  "acceptance": {
+    "U001": {
+      "check": "Frozen installation",
+      "evidence": "verification/core-tests.txt",
+      "observed": "Hash-locked local bootstrap, pip check and 432 Core tests",
+      "status": "PASS"
+    },
+    "U002": {
+      "check": "Core schema and contract parity",
+      "evidence": "verification/legacy-contracts.json",
+      "observed": "25 schemas, 11 dashboard and four NEXUS exact responses",
+      "status": "PASS"
+    },
+    "U003": {
+      "check": "P2 handoff validation",
+      "evidence": "verification/p2-replay.json",
+      "observed": "Two CORTEX batches and 357 checked schema instances",
+      "status": "PASS"
+    },
+    "U004": {
+      "check": "P2 temporal replay",
+      "evidence": "verification/p2-replay.json",
+      "observed": "Seven accepted envelopes and independently reconstructed log",
+      "status": "PASS"
+    },
+    "U005": {
+      "check": "P3 projection parity",
+      "evidence": "verification/graph-exact-ids.json",
+      "observed": "Fourteen original and seven additive live scopes, exact accepted keys",
+      "status": "PASS"
+    },
+    "U006": {
+      "check": "P3 historical evidence",
+      "evidence": "verification/graph-verification.json",
+      "observed": "11 archived states, 13 cutoff-4 proof IDs and 22 D004-A scoped evidence rows",
+      "status": "PASS"
+    },
+    "U007": {
+      "check": "P4 supported resolution",
+      "evidence": "verification/p4-tests.txt",
+      "observed": "57 public questions and 12 matching transcripts; live supported request",
+      "status": "PASS"
+    },
+    "U008": {
+      "check": "P4 ambiguity and abstention",
+      "evidence": "verification/integration-tests.txt",
+      "observed": "Resolver ambiguity, contradictory context and extra-selector tests",
+      "status": "PASS"
+    },
+    "U009": {
+      "check": "P4 to P5 dispatch",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Actual structured `assess_risk_decision` operation forwarded",
+      "status": "PASS"
+    },
+    "U010": {
+      "check": "P5 to frozen Core",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Live VERITAS checkout returned REVIEW_REQUIRED",
+      "status": "PASS"
+    },
+    "U011": {
+      "check": "Candidate quarantine",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Live fixture quarantine has no admitted receipts",
+      "status": "PASS"
+    },
+    "U012": {
+      "check": "Reviewed admission",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Exactly one reviewed fixture receipt at cutoff 6",
+      "status": "PASS"
+    },
+    "U013": {
+      "check": "Combined assessment",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Two findings and 13 supporting proof IDs at cutoff 6",
+      "status": "PASS"
+    },
+    "U014": {
+      "check": "PREVENT verdict",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Approved hypothetical removal blocked at cutoff 4",
+      "status": "PASS"
+    },
+    "U015": {
+      "check": "Guardrail retirement",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Verified standby yields pass and retired status at 14",
+      "status": "PASS"
+    },
+    "U016": {
+      "check": "Guardrail reactivation",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Standby withdrawal yields active status and block at 15",
+      "status": "PASS"
+    },
+    "U017": {
+      "check": "Historical proof",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "Cutoff 7 has no supported second proof; cutoff 6 proof exactly reconstructs",
+      "status": "PASS"
+    },
+    "U018": {
+      "check": "Feasible portfolio",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "250 synthetic units, 25 modeled parallel minutes",
+      "status": "PASS"
+    },
+    "U019": {
+      "check": "Infeasible portfolio",
+      "evidence": "verification/http-demonstration.json",
+      "observed": "100 units and 15 minutes produces NO_FEASIBLE_OPTION",
+      "status": "PASS"
+    },
+    "U020": {
+      "check": "Frontend uses live outputs",
+      "evidence": "verification/browser.json",
+      "observed": "Chromium rendered gate, graph, analyst and portfolio responses",
+      "status": "PASS"
+    },
+    "U021": {
+      "check": "Graph degradation",
+      "evidence": "verification/integration-tests.txt",
+      "observed": "Removed graph credentials; explicit degradation and working Core proof",
+      "status": "PASS"
+    },
+    "U022": {
+      "check": "Offline fallback",
+      "evidence": "verification/browser.json",
+      "observed": "Browser file opened offline with zero external resources",
+      "status": "PASS"
+    },
+    "U023": {
+      "check": "Reset and repeat",
+      "evidence": "verification/repetition.json",
+      "observed": "26 response steps matched ignoring durations; browser reset worked",
+      "status": "PASS"
+    },
+    "U024": {
+      "check": "Scope isolation",
+      "evidence": "verification/graph-verification.json",
+      "observed": "Separate P2/D004-A/D004-B/SENTINEL histories and zero cross-scope graph edges",
+      "status": "PASS"
+    },
+    "U025": {
+      "check": "Unauthorized writes",
+      "evidence": "verification/integration-tests.txt",
+      "observed": "Invalid action and skipped event rejected; authoritative log byte-identical",
+      "status": "PASS"
+    }
+  },
+  "engine": "ad9f36ead7b3c015eaebc865a8ac4b081e86124b",
+  "fresh_tests": {
+    "core": 432,
+    "integration": 10,
+    "p2": 34,
+    "p3": 20,
+    "p4": 96
+  },
+  "frozen_replay": {
+    "byte_identical_files": 52,
+    "nexus": "15/15",
+    "schema_instances": 73,
+    "sentinel": "12/12"
+  },
+  "independent_holdout": "DEFERRED",
+  "live_llm": "LOCAL OLLAMA SYNTHETIC ITEM SUGGESTION AND RATIONALE VERIFIED; NO FILE CHANGES; NO INDEPENDENT MODEL EVALUATION",
+  "repository_assessment": {
+    "integration_tests": "29 passed before account/UI implementation; not rerun afterward",
+    "p2_tests": "33 passed, 1 skipped",
+    "p3_tests": "20 passed; all supplied tests run after regenerating missing NEXUS reference outputs from the pinned AION engine",
+    "p3_person3_neo4j_workloads": "8 scoped read-only queries; 160 measured samples, 3 warmups/query, 8 PROFILE plans; combined median 2.56 ms, p95 5.75 ms",
+    "p3_nexus_neo4j_workloads": "4 scoped read-only queries; 80 measured samples, 3 warmups/query, 4 PROFILE plans; combined median 3.12 ms, p95 4.47 ms",
+    "p4_tests": "96 passed",
+    "core_lint_and_types": "Ruff passed; strict mypy passed for 98 files",
+    "ontology_validation": "RDFLib parsing and PySHACL conformance passed",
+    "neo4j": "Community 5.26.35 connectivity and 13-node/8-relationship write-read round-trip passed",
+    "local_llm": "Ollama qwen3.5:2b-q4_K_M available; one synthetic item suggestion and rationale generated and version-validated; changes_applied=false; no independent model evaluation",
+    "public_github_scan": "NOT COMPLETED: unauthenticated GitHub API returned HTTP 403 rate limit; no finding count claimed",
+    "cbom": "Sanitized inventory path verified; inventory only, no compliance or vulnerability inference",
+    "account_ui": "Local SQLite accounts, profile, session, GitHub OAuth and per-user history implemented; home and auth screens visually rendered; Python compilation, Ruff and JavaScript syntax passed; no account/OAuth end-to-end check run"
+  },
+  "p6_public_development_reproduction": {
+    "d001": "15/16 suite checks; the sole mismatch is Python 3.12.3 recorded in reference metadata versus host Python 3.12.4; all four underlying fixture runners passed with no other structural differences",
+    "d001_diagnostic": "verification/team-completion/d001-cross-domain-parity.json",
+    "veritas": "27/27 expected decisions and 5/5 expected abstentions for full and dependency-reassessment modes; eight measured samples; local synthetic fixture",
+    "prevent": "Eight measured samples per path; full update median 144.47 ms, incremental update median 190.99 ms",
+    "scaling": "Verified full/incremental parity through 58 decisions; 59 and 100 hit ground-fact limits, 250+ hit event/input limits",
+    "independent_holdout": "NOT RUN: sealed evaluator labels were not supplied",
+    "optional_llm_arm": "NOT RUN: separate from the local repository explanation feature"
+  },
+  "url": "http://127.0.0.1:8765/"
+}

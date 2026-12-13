@@ -1,0 +1,11 @@
+{
+  "scenario": "veritas-inventory-demo",
+  "services": [
+    {"id": "app-inventory", "packages": ["requests", "pillow"], "iam_role": "application-reader", "asset": "document-index", "controls": ["egress-proxy-waf"], "review_control": null},
+    {"id": "isolated-hr-portal", "packages": ["requests"], "iam_role": "hr-reader", "asset": "employee-records", "controls": ["hr-isolation"], "review_control": null},
+    {"id": "admin-preview", "packages": ["pillow"], "iam_role": "preview-reader", "asset": "document-index", "controls": ["preview-review-lock"], "review_control": "preview-review-lock"}
+  ],
+  "can_reach": [["review-ingress", "app-inventory"], ["review-ingress", "admin-preview"]],
+  "controls": [{"id":"egress-proxy-waf","status":"ACTIVE"},{"id":"preview-review-lock","status":"ACTIVE"},{"id":"hr-isolation","status":"ACTIVE"}],
+  "ingress": "review-ingress"
+}

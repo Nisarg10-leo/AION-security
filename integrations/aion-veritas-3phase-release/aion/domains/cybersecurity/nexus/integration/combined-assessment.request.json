@@ -1,0 +1,11 @@
+{
+  "query": {
+    "combined_id": "synthetic:veritas:nexus-combined-main",
+    "op": "assess_combined",
+    "scope": {
+      "through_sequence": 5,
+      "valid_at": "2026-02-15T12:00:00Z"
+    }
+  },
+  "schema_version": "nexus.1"
+}

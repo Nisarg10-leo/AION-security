@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "domain_id": "library",
+  "namespace": "https://example.test/aion/library/",
+  "provenance": {
+    "schema_version": "1.0",
+    "adapter_id": "synthetic:library:fixture",
+    "adapter_version": "1.0.0",
+    "ontology_id": "https://example.test/aion/library/ontology",
+    "ontology_version": "https://example.test/aion/library/cortex-v1",
+    "format": "turtle",
+    "ontology_sha256": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+    "synthetic": true
+  },
+  "protected_ids": [
+    "https://example.test/aion/library/Book",
+    "https://example.test/aion/library/heldAt"
+  ],
+  "required_cardinalities": [
+    {
+      "class_id": "https://example.test/aion/library/Book",
+      "predicate_id": "https://example.test/aion/library/heldAt",
+      "minimum": 1,
+      "maximum": 2
+    },
+    {
+      "class_id": "https://example.test/aion/library/Book",
+      "predicate_id": "https://example.test/aion/library/pageCount",
+      "minimum": 1,
+      "maximum": 1
+    }
+  ]
+}

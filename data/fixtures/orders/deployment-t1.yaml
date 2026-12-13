@@ -1,0 +1,10 @@
+# SYNTHETIC FIXTURE: fictional deployment metadata (T1 state).
+service: orders-api
+environment: production
+internet_facing: true
+business_asset: orders-db
+controls:
+  - cloudflare-waf-sqli-rule:
+      status: active
+      mitigates: CWE-89
+      blocks_params: [_connector, _negated]

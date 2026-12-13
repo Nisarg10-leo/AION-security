@@ -1,0 +1,477 @@
+{
+  "configuration": "CORTEX library and garden inputs with five temporal transactions, a deterministic clock, and one failed probe",
+  "event_export_sha256": {
+    "garden": "d5e38eb53fbf9f67db0ead9535dd7068d7ccd499755b9268865c0441a68c19c1",
+    "library": "803857cb60882920d55cb06a8739c2369f39a2ae8b5eb327105526f10a04916a"
+  },
+  "final_state_sha256": {
+    "garden": "e2945761bc216a4bf5de53d43c842a452a2489b767224225fa2643545c7e749a",
+    "library": "c9643246bce87b86f38403b59db39a9ad025dea5854997d0dd8c0c5c5d61f5ce"
+  },
+  "fixture_setup_seconds": 0.04235,
+  "fixture_sha256": {
+    "garden": {
+      "cortex-manifest.json": "b6e9cc3bb932aba94ee5a6e6ca07f89635408327d15e5775fdd074e0e4873200",
+      "ontology.ttl": "ba5ee002611aedbd52eb9c2219223fa52b918f14d78812c1f5ffb47cc7085f07",
+      "records.json": "cb5d28ea734a9c30c2dec8b289af1a20eab7459417c9b0529a894f76b32be072"
+    },
+    "library": {
+      "cortex-manifest.json": "d918bdd359a6b5e9b2df0f403f2906494ba0f8ef1a5b7bd52ea892d5cb3f6689",
+      "ontology.ttl": "82a517aedae3e67e00cb7c1d429d2a249d08f5fe19f33964219ca0efbc2dbfd3",
+      "records.json": "5699bc3e41bf51249505c3297def42f14b30e6e427b0ab25105c2d19f9dcfe3e"
+    }
+  },
+  "limitations": [
+    "Synthetic observations",
+    "Local wall-clock measurements",
+    "No source authenticity or downstream reasoning trial"
+  ],
+  "results": [
+    {
+      "elapsed_seconds": 0.005602,
+      "expected": {
+        "garden": {
+          "attempt": "2026-02-10T10:00:00+00:00",
+          "commit": "2026-02-10T10:00:01+00:00",
+          "modified": "2026-01-15T00:00:00+00:00",
+          "published": "2026-01-12T00:00:00+00:00",
+          "retrieved": "2026-01-21T00:00:00+00:00",
+          "valid_start": "2026-01-01T00:00:00+00:00"
+        },
+        "library": {
+          "attempt": "2026-02-10T10:00:00+00:00",
+          "commit": "2026-02-10T10:00:01+00:00",
+          "modified": "2026-01-15T00:00:00+00:00",
+          "published": "2026-01-12T00:00:00+00:00",
+          "retrieved": "2026-01-21T00:00:00+00:00",
+          "valid_start": "2026-01-01T00:00:00+00:00"
+        }
+      },
+      "experiment": "M001",
+      "observed": {
+        "garden": {
+          "attempt": "2026-02-10T10:00:00+00:00",
+          "commit": "2026-02-10T10:00:01+00:00",
+          "modified": "2026-01-15T00:00:00+00:00",
+          "published": "2026-01-12T00:00:00+00:00",
+          "retrieved": "2026-01-21T00:00:00+00:00",
+          "valid_start": "2026-01-01T00:00:00+00:00"
+        },
+        "library": {
+          "attempt": "2026-02-10T10:00:00+00:00",
+          "commit": "2026-02-10T10:00:01+00:00",
+          "modified": "2026-01-15T00:00:00+00:00",
+          "published": "2026-01-12T00:00:00+00:00",
+          "retrieved": "2026-01-21T00:00:00+00:00",
+          "valid_start": "2026-01-01T00:00:00+00:00"
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.021255,
+      "expected": {
+        "garden": {
+          "claims": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            3
+          ],
+          "evidence": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            4
+          ],
+          "ontology_versions": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        "library": {
+          "claims": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            3
+          ],
+          "evidence": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            4
+          ],
+          "ontology_versions": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      },
+      "experiment": "M002",
+      "observed": {
+        "garden": {
+          "claims": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            3
+          ],
+          "evidence": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            4
+          ],
+          "ontology_versions": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        "library": {
+          "claims": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            3
+          ],
+          "evidence": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            4
+          ],
+          "ontology_versions": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.014373,
+      "expected": {
+        "garden": {
+          "corrected_claim_applies_on_jan_3": false,
+          "correction_known_later": true,
+          "correction_leaked_early": false,
+          "old_known_then": true,
+          "original_visible_after": false
+        },
+        "library": {
+          "corrected_claim_applies_on_jan_3": false,
+          "correction_known_later": true,
+          "correction_leaked_early": false,
+          "old_known_then": true,
+          "original_visible_after": false
+        }
+      },
+      "experiment": "M003",
+      "observed": {
+        "garden": {
+          "corrected_claim_applies_on_jan_3": false,
+          "correction_known_later": true,
+          "correction_leaked_early": false,
+          "old_known_then": true,
+          "original_visible_after": false
+        },
+        "library": {
+          "corrected_claim_applies_on_jan_3": false,
+          "correction_known_later": true,
+          "correction_leaked_early": false,
+          "old_known_then": true,
+          "original_visible_after": false
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.014893,
+      "expected": {
+        "garden": {
+          "historical_evidence_events": 4,
+          "original_evidence_preserved": true,
+          "visible_after_withdrawal": false,
+          "visible_before_withdrawal": true
+        },
+        "library": {
+          "historical_evidence_events": 4,
+          "original_evidence_preserved": true,
+          "visible_after_withdrawal": false,
+          "visible_before_withdrawal": true
+        }
+      },
+      "experiment": "M004",
+      "observed": {
+        "garden": {
+          "historical_evidence_events": 4,
+          "original_evidence_preserved": true,
+          "visible_after_withdrawal": false,
+          "visible_before_withdrawal": true
+        },
+        "library": {
+          "historical_evidence_events": 4,
+          "original_evidence_preserved": true,
+          "visible_after_withdrawal": false,
+          "visible_before_withdrawal": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.005025,
+      "expected": {
+        "garden": {
+          "independent_visible": true,
+          "original_source_and_evidence": true,
+          "status": "reported"
+        },
+        "library": {
+          "independent_visible": true,
+          "original_source_and_evidence": true,
+          "status": "reported"
+        }
+      },
+      "experiment": "M005",
+      "observed": {
+        "garden": {
+          "independent_visible": true,
+          "original_source_and_evidence": true,
+          "status": "reported"
+        },
+        "library": {
+          "independent_visible": true,
+          "original_source_and_evidence": true,
+          "status": "reported"
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.187601,
+      "expected": {
+        "garden": {
+          "canonical_export_equal": true,
+          "equal_event_backed_diff": true,
+          "equivalent_snapshots": 18
+        },
+        "library": {
+          "canonical_export_equal": true,
+          "equal_event_backed_diff": true,
+          "equivalent_snapshots": 18
+        }
+      },
+      "experiment": "M006",
+      "observed": {
+        "garden": {
+          "canonical_export_equal": true,
+          "equal_event_backed_diff": true,
+          "equivalent_snapshots": 18
+        },
+        "library": {
+          "canonical_export_equal": true,
+          "equal_event_backed_diff": true,
+          "equivalent_snapshots": 18
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.013156,
+      "expected": {
+        "garden": {
+          "changed_citation_sets": 2,
+          "event_types_in_order": [
+            "evidence_revised",
+            "entity_registered",
+            "claim_recorded",
+            "claim_corrected",
+            "epistemic_status_changed",
+            "disagreement_recorded",
+            "evidence_revised",
+            "claim_recorded",
+            "claim_superseded",
+            "claim_retracted",
+            "ontology_registered"
+          ],
+          "every_transition_has_event_id": true,
+          "only_original_removed": true,
+          "only_superseding_added": true,
+          "scoped_replacement": true
+        },
+        "library": {
+          "changed_citation_sets": 2,
+          "event_types_in_order": [
+            "evidence_revised",
+            "entity_registered",
+            "claim_recorded",
+            "claim_corrected",
+            "epistemic_status_changed",
+            "disagreement_recorded",
+            "evidence_revised",
+            "claim_recorded",
+            "claim_superseded",
+            "claim_retracted",
+            "ontology_registered"
+          ],
+          "every_transition_has_event_id": true,
+          "only_original_removed": true,
+          "only_superseding_added": true,
+          "scoped_replacement": true
+        }
+      },
+      "experiment": "M007",
+      "observed": {
+        "garden": {
+          "changed_citation_sets": 2,
+          "event_types_in_order": [
+            "evidence_revised",
+            "entity_registered",
+            "claim_recorded",
+            "claim_corrected",
+            "epistemic_status_changed",
+            "disagreement_recorded",
+            "evidence_revised",
+            "claim_recorded",
+            "claim_superseded",
+            "claim_retracted",
+            "ontology_registered"
+          ],
+          "every_transition_has_event_id": true,
+          "only_original_removed": true,
+          "only_superseding_added": true,
+          "scoped_replacement": true
+        },
+        "library": {
+          "changed_citation_sets": 2,
+          "event_types_in_order": [
+            "evidence_revised",
+            "entity_registered",
+            "claim_recorded",
+            "claim_corrected",
+            "epistemic_status_changed",
+            "disagreement_recorded",
+            "evidence_revised",
+            "claim_recorded",
+            "claim_superseded",
+            "claim_retracted",
+            "ontology_registered"
+          ],
+          "every_transition_has_event_id": true,
+          "only_original_removed": true,
+          "only_superseding_added": true,
+          "scoped_replacement": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.008909,
+      "expected": {
+        "garden": {
+          "one_explicit_disagreement": true,
+          "recorded_versions_retained": true,
+          "registered_versions": 2,
+          "reviewed_status_separate": true
+        },
+        "library": {
+          "one_explicit_disagreement": true,
+          "recorded_versions_retained": true,
+          "registered_versions": 2,
+          "reviewed_status_separate": true
+        }
+      },
+      "experiment": "M008",
+      "observed": {
+        "garden": {
+          "one_explicit_disagreement": true,
+          "recorded_versions_retained": true,
+          "registered_versions": 2,
+          "reviewed_status_separate": true
+        },
+        "library": {
+          "one_explicit_disagreement": true,
+          "recorded_versions_retained": true,
+          "registered_versions": 2,
+          "reviewed_status_separate": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "elapsed_seconds": 0.026228,
+      "expected": {
+        "garden": {
+          "diagnostics": [
+            "unresolved_evidence"
+          ],
+          "event_log_unchanged": true,
+          "snapshot_unchanged": true
+        },
+        "library": {
+          "diagnostics": [
+            "unresolved_evidence"
+          ],
+          "event_log_unchanged": true,
+          "snapshot_unchanged": true
+        }
+      },
+      "experiment": "M009",
+      "observed": {
+        "garden": {
+          "diagnostics": [
+            "unresolved_evidence"
+          ],
+          "event_log_unchanged": true,
+          "snapshot_unchanged": true
+        },
+        "library": {
+          "diagnostics": [
+            "unresolved_evidence"
+          ],
+          "event_log_unchanged": true,
+          "snapshot_unchanged": true
+        }
+      },
+      "passed": true
+    }
+  ],
+  "versions": {
+    "pydantic": "2.14.4",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  }
+}

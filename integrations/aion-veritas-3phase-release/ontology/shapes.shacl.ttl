@@ -1,0 +1,43 @@
+@prefix a: <urn:aion:veritas-demo:> .
+@prefix ra: <urn:aion:repository-assessment#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+a:AdvisoryShape a sh:NodeShape ;
+    sh:targetClass a:Advisory ;
+    sh:property [ sh:path a:identifier ; sh:datatype xsd:string ; sh:pattern "^CVE-[0-9]{4}-[0-9]{4,}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:fromSnapshot ; sh:class a:Snapshot ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+a:SnapshotShape a sh:NodeShape ; sh:targetClass a:Snapshot ;
+    sh:property [ sh:path a:sha256 ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+a:ServiceShape a sh:NodeShape ;
+    sh:targetClass a:Service ;
+    sh:property [ sh:path a:identifier ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:usesPackage ; sh:class a:Package ] ;
+    sh:property [ sh:path a:canReach ; sh:class a:Service ] ;
+    sh:property [ sh:path a:reliesOn ; sh:class a:Control ] ;
+    sh:property [ sh:path a:usesRole ; sh:class a:IAMRole ] ;
+    sh:property [ sh:path a:protectsAsset ; sh:class a:Asset ] .
+
+a:ReviewProposalShape a sh:NodeShape ;
+    sh:targetClass a:ReviewProposal ;
+    sh:property [ sh:path a:reviewsAdvisory ; sh:class a:Advisory ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:reviewsService ; sh:class a:Service ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:action ; sh:in ("VERIFY_INVENTORY" "REVIEW_PATCH") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:excerpt ; sh:datatype xsd:string ; sh:minLength 1 ; sh:maxLength 250 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path a:sha256 ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ra:ManifestSnapshotShape a sh:NodeShape ; sh:targetClass ra:ManifestSnapshot ;
+    sh:property [ sh:path ra:path ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ra:contentSha256 ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ra:gitBlobSha ; sh:datatype xsd:string ; sh:pattern "^[0-9a-f]{40}$" ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ra:DependencyOccurrenceShape a sh:NodeShape ; sh:targetClass ra:DependencyOccurrence ;
+    sh:property [ sh:path ra:package ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ra:direct ; sh:datatype xsd:boolean ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ra:resolutionStatus ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ra:CryptographicAssetShape a sh:NodeShape ; sh:targetClass ra:CryptographicAsset ;
+    sh:property [ sh:path ra:assetType ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ra:propertiesJson ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] .
