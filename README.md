@@ -1,22 +1,24 @@
 # AION — VERITAS | Security Command Center & Person 5 Integration
 
-## Quickstart (Clone & Run)
+## Quickstart (Clone & Run Everything)
 
-Prerequisites: **Python 3.12** (`python3.12`) and **Git** (`git`).
+Prerequisites: **Git**, **macOS** (with Homebrew if Python 3.12 / Java / Ollama are not installed yet) or **Linux / Windows WSL2**.
 
 ```bash
 git clone https://github.com/Nisarg10-leo/AION-security.git
-cd AION-security/integrations/aion-veritas-3phase-release
-./bootstrap.sh
+cd AION-security
 ./start.sh
 ```
 
 Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/), create a local account, and scan any public GitHub repository URL.
 
-### Optional components (not required to run)
+On first launch, `./start.sh` automatically sets up the full local stack (so no extra commands are needed):
 
-- **Local LLM (Ollama)**: **Optional.** If Ollama is not installed or running on `127.0.0.1:11434`, repository scanning still works completely and automatically falls back to deterministic OSV remediation guidance (`status: OFFLINE`). To enable local LLM summaries, install [Ollama](https://ollama.com), run `ollama pull qwen3.5:2b-q4_K_M`, and start `ollama serve`.
-- **Neo4j Knowledge Graph**: **Optional for repository scans.** Scans validate the ontology and render the interactive knowledge graph in-memory even without Neo4j. To persist graphs and view SENTINEL Neo4j projections, install Java 21 and run `./scripts/provision-graph.sh` inside `integrations/aion-veritas-3phase-release/` before `./start.sh`.
+1. **Python 3.12 runtime**: Creates `.venv` and installs all pinned backend dependencies.
+2. **Neo4j 5.26.35 Knowledge Graph**: Provisions Java 21 (if missing), downloads and verifies Neo4j (`127.0.0.1:17687`), loads SENTINEL projections, and starts the graph database.
+3. **Local LLM (Ollama `qwen3.5:2b-q4_K_M`)**: Installs Ollama (if missing), starts loopback serving on `127.0.0.1:11434`, and pulls `qwen3.5:2b-q4_K_M` into `.models/ollama/`.
+
+If you want to pre-download everything before starting the server, run `./bootstrap.sh` first. If either Neo4j or Ollama cannot be installed in a restricted environment, the app still starts cleanly using its ontology-validated in-memory graph and deterministic OSV remediation guidance.
 
 ## Direction
 
